@@ -5425,37 +5425,6 @@
       ]
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-11-30",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "科技股延續 AI 拋售後反彈築底，QQQ 仍低於 50/200 日線；油價第四週下跌。",
-      "headlines": [
-        "[NEW] 🎯 NVDA — Jensen Huang 本週 GTC + 國會作證，AI trade 分水嶺",
-        "[NEW] 🎯 MCHP — 分拆數據中心部門尋 IPO",
-        "[NEW] ⚠️ OIL — OPEC+ 未能就 2027 產量目標達成協議",
-        "[NEW] 🎯 LINK-USD — Fidelity 提交 Chainlink 基金 S-1",
-        "[NEW] ⚠️ OIL — 胡塞稱襲擊沙特天然氣設施及吉達港"
-      ],
-      "opportunities": [
-        "NVDA: Jensen Huang 本週 GTC + 國會作證，-30% 後關鍵 catalyst",
-        "MCHP: 分拆數據中心部門尋 IPO，value unlock",
-        "LINK-USD: Fidelity Chainlink S-1 機構入場信號"
-      ],
-      "analysis": "科技股（QQQ $650.99）延續 AI 拋售後反彈築底；NVDA $150.49（-30% 由高位）；油價 USO $137.77 低於 50 日線。本週焦點：Jensen Huang GTC + 國會作證、OPEC+ 內訌、週五 NFP。",
-      "risks": [
-        "OPEC+ 配額內訌 = 供給紀律鬆動風險",
-        "胡塞襲沙特設施地緣升溫",
-        "BTC ETF 流出未止"
-      ],
-      "my_take": "NVDA 跌 30% 後，GTC + 國會作證係 AI trade 關鍵變數；市場已定價大量悲觀，強勁需求指引可能觸發報復性反彈。OPEC+ 內訌係結構性供給風險但油價已跌四週。Fidelity Chainlink S-1 係 crypto 熊市少有嘅機構 adoption 信號。",
-      "key_takeaways": [
-        "NVDA GTC + 國會作證係本週 AI trade 分水嶺",
-        "OPEC+ 內訌增油價下行壓力",
-        "Fidelity Chainlink S-1 = crypto 機構 adoption"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-11-30",
       "time": "08:33 HKT",
@@ -5480,6 +5449,66 @@
         "反彈未經 volume 確認"
       ],
       "my_take": "Friday 係 relief rally（QQQ +2.69%、VIX -15.8%），但成交薄、NVDA 滯後，反彈未確認。本週催化密集（Huang GTC、OPEC+、NFP、Dec 9 FOMC），短線謹慎偏多，真正 test 係 NVDA 能否帶 volume 反轉定又一個 dead-cat bounce。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-11-30",
+      "time": "20:04 HKT",
+      "status": "success",
+      "market_direction": "月尾 AI trade 反彈（tech 股勢升），但整月恐為 3 月以來最差；油價跌、BTC 跌、India 跑贏、西班牙右轉",
+      "headlines": [
+        "[NEW] ⚠️ NVDA — Huang 重掌 CEO 後赴國會作證，治理與國安風險升溫",
+        "[NEW] ⚠️ TSLA — SpaceX/Tesla 合併傳聞最快年尾成事",
+        "[NEW] 🎯 OIL — 油價 6月以來首次月度下跌，OPEC+ 內訌",
+        "[NEW] ⚠️ BTC-USD — 11月最差(2018年來)，ETF 流出近 $6B",
+        "[NEW] 🎯 AMZN — 推 AI 生產力套件挑戰 MSFT",
+        "[NEW] ⚠️ MACRO — United Fidelity Bank 被接管"
+      ],
+      "opportunities": [
+        "NVDA: Huang 重掌 CEO + S&P 降級觀察(治理/key man risk) + 國會國安質詢 + Trump 家族關係審查 — 治理危機是 AI trade 最大單一風險",
+        "TSLA: WSJ 指 SpaceX/Tesla 合併最快年尾，Musk 指股東投票「未必通過」— 重大 catalyst 但方向未定",
+        "OIL: 油價 6月以來首次月度下跌，Brent -7%，OPEC+ 因伊拉克配額內訌 — 伊朗風險溢價已完全消退",
+        "AMZN: 推 AI 文書/試算表套件正面挑戰 MSFT 生產力市場 — 新 TAM，early 但方向清晰"
+      ],
+      "analysis": "月尾 AI trade 反彈（FT：US tech stocks set to rise at end of bruising month；Bloomberg：Tech Comeback Trade Roaring Again），但整月恐為 3 月以來最差。最大矛盾：AI 龍頭 NVDA 同時陷入治理危機（Huang 短暫下台後重掌 CEO、S&P 降級觀察、國會國安質詢），而油價在伊朗衝突升溫（CENTCOM 打擊、Hormuz double-tap）下仍然下跌 — 供應過剩 + OPEC+ 內訌主導，地緣風險溢價已死。",
+      "risks": [
+        "NVDA 國會作證若爆出口管制炸彈或 S&P 實際降級，AI trade 下一個 leg 受挫",
+        "TSLA 合併若股東否決，投機倉位回吐",
+        "United Fidelity Bank 被接管 — 區域銀行信貸風險訊號"
+      ],
+      "my_take": "市場正處於有趣轉折：AI trade 月尾反彈，但最重要嘅 AI 股 NVDA 同時陷入治理危機（Huang 重掌 CEO + S&P 降級觀察 + 國安質詢）。油價係最清晰嘅 contrarian 訊號 — 伊朗衝突升溫但油價照跌，證明「供應中斷」narrative 已死，surplus + OPEC+ 內訌先係主線。關鍵觀察：若 Huang 本週作證順利（無出口管制炸彈），NVDA 治理 overhang 清除可推 AI trade 下一浪；風險偏向下行（S&P 真降級）。油/能源短倉或獲利是較乾淨嘅 directional read。",
+      "key_takeaways": [
+        "NVDA 治理危機 = AI trade 最大單一風險（Huang 重掌 + S&P 降級觀察）",
+        "油價無視伊朗升溫照跌 = 地緣溢價已死，surplus 主導",
+        "India 跑贏亞洲 1999年來最勁，RBI 或加息",
+        "United Fidelity Bank 被接管 = 區域銀行風險訊號"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-11-30",
+      "time": "20:36 HKT",
+      "status": "success",
+      "market_direction": "Neutral—cautious（反彈待確認，Fed 點名 AI 債務風險）",
+      "headlines": [
+        "NVDA 黃仁勳重掌 CEO 赴國會作證，治理+國安風險",
+        "TSLA SpaceX 合併傳聞最快年尾成事",
+        "油價 6月來首次月度下跌，OPEC+ 內訌",
+        "BTC 11月最差，ETF 流出近 $6B",
+        "Fed minutes 首度點名 AI 基建債務風險"
+      ],
+      "focus": [
+        "半導體/AI 硬體 — Fed AI 債務警號 vs 週五反彈，MRVL 業績係試金石",
+        "能源 — 油價弱勢，OPEC+ 內訌，directional bearish",
+        "NVDA — 個股壓力（作證/S&P 觀察）壓住龍頭"
+      ],
+      "analysis": "【Fed Context — 宏觀背景】\n\n利率現況：聯邦基金有效利率 3.88%（9 月中加息 25bp 後，Oct 27-28 會議按兵不動，之後一直 hold）。目標區間約 3.75–4.00%。\n\n上次 FOMC（Oct 27-28）minutes 喺 Nov 19 出爐，入面有個市場仲未完全定價嘅重磅訊號——**financial stability 章節首度明確點名 AI 基建債務**：off-balance-sheet leasing commitments、AI 公司之間嘅 circular financing、以及 hedge fund leverage，被列為最顯著嘅脆弱點。近乎全部 participants 都討論咗「AI 回報若令人失望會點」嘅情境，仲有人指出 AI 相關 exposure 正越嚟越集中喺少數幾間公司。呢個係比任何單一 headline 更重要嘅結構性陰影——Fed 公開質疑 AI capex 嘅融資結構。\n\n下次 FOMC：**Dec 8-9**（有 dot plot / SEP + press conference），而 CPI 喺 **Dec 10** 先出。Fed 今次係喺 CPI 之前開會，決策要靠對通脹嘅前瞻判斷——一個 awk 嘅日曆安排，令 dot plot 嘅 hawkish/dovish 訊號更加重要。\n\nKevin Warsh stance：今次 run 冇喺 news_summary 捕捉到 Warsh 嘅新 signal（冇新 Fed release），唔作猜測。\n\n對今日影響：AI trade 係市場過去兩年嘅核心 driver，而 Fed 而家公開質疑其融資結構——呢個對高估值 growth/semis 係結構性陰影。配合 10Y 升到 4.9%、VIX 企喺 23 以上、SPY 仍喺 50 日線同 200 日線之下，risk appetite 係脆嘅。今日唔應該盲目追週五嘅反彈。\n\n【今日重點頭條 — raw headlines】\n\n1. NVDA — 黃仁勳重掌 CEO 後赴國會作證，治理 + 國安風險升溫，S&P 列入降級觀察\n2. TSLA — SpaceX/Tesla 合併傳聞最快年尾成事，股東投票未定\n3. OIL — 油價 6 月以來首次月度下跌，OPEC+ 內訌，Brent 跌 7% 見 8 月底以來最低\n4. BTC — 11 月最差（2018 年來），ETF 流出近 $6B\n5. AMZN — 推 AI 生產力套件（文書/試算表）直接挑戰 MSFT\n6. MACRO — United Fidelity Bank 被接管（區域銀行壓力訊號）\n7. 西班牙右翼勝出（Sánchez 敗選），與 Trump 關係料 reset\n8. India GDP 7.9%，RBI 或加息\n9. OpenAI 反訴 Apple\n10. MRVL — 業績預覽（Dec 1 AMC 出），本週半導體第一個催化劑\n\n【隔夜市場】\n\nUS 收市（週五半日市）：SPY +1.62% 收 728.32、QQQ +2.69% 收 650.99、DIA +1.26% 收 507.60——tech/成長股月尾 window-dressing 強勁反彈。但成個 11 月係 3 月以來最差，呢個係 downtrend 內嘅 bounce，唔係反轉。\n\n債市：10Y 4.94%（升），T10Y2Y +0.25（正、略陡）——yield 持續上行壓估值，係高估值 growth 嘅最大敵。\n\n波動率：VIX 23.76，企喺 20 以上，市場依然緊張。\n\n外匯/商品：DXY 104.28；金價 $3,673（+0.9%，近高位，避險資金流入）；油 WTI $83（月內弱勢）。\n\n加密：BTC $59,316，11 月最差 + ETF 流出 $6B——risk-on 資產集體受壓，流動性收縮訊號。\n\n【昨日市場爆升／暴跌榜】（FMP，週五半日市）\n\n爆升榜全係 penny/micro-cap（PBK +2240%、CHAI +1778%、BFRG +538%），半日市低流動性 pump，無跟進價值，skip。\n\n暴跌榜（ZYN -76%、RYDE -58%）同樣係 micro-cap，無 signal。\n\n活躍榜先係重點：**SOXL +14.21%**（3x 半導體，等於底層半導體 +4.7%）、**ANT（Anthropic）+10.98%**、**NVDA +0.80%**（明顯跑輸板塊）、NIVF -21%。\n\nTheme：半導體反彈係 broad（SOXL 領頭），但龍頭 NVDA 落後——印證 Huang 作證 / S&P 觀察嘅個股壓力壓住龍頭。AI 硬體反彈 vs AI 龍頭滯後，呢個 divergence 要睇實。\n\n【今日重點事件】（macro_calendar.json — source of truth）\n\n今日（週一）macro 相對清淡，無 HIGH 事件：\n- Chicago PMI（10:45pm HKT，prev 55.3 / fcast 55）\n- Dallas Fed 製造業指數（11:30pm HKT，prev 13.4）\n\n本週 HIGH 重點（後半週先嚟料）：\n- Tue Dec 1 11:00pm HKT：ISM 製造業 PMI + JOLTs 職位空缺\n- Thu Dec 3 11:00pm HKT：ISM 服務業 PMI\n- Fri Dec 4 9:30pm HKT：**Non-Farm Payrolls + 失業率**（FOMC 前最後一份就業報告）\n- Fri Dec 4 11:00pm HKT：Michigan 消費者信心初值\n\n【Sector Watch】\n\n半導體/AI 硬體（兩面）：反彈強（SOXL +14%），但 Fed minutes 點名 AI 債務 + NVDA 個股陰影 + 10Y 高企。MRVL 業績（Dec 1）係第一個測試。\n\n能源（明確弱勢）：油價月內下跌、OPEC+ 內訌、伊朗溢價消退。directional bearish read，唔好撈底。\n\n銀行/金融：United Fidelity Bank 被接管係區域銀行壓力訊號；本週加拿大銀行群（RY/TD/BMO/BNS/CM）齊出業績，係檢視信貸質素嘅窗口。\n\n黃金/貴金屬（強）：金價近高位 = 避險資金流入，risk-off undercurrent 嘅印證。\n\n加密/高風險資產（弱）：BTC 11 月最差 + ETF 流出 = 流動性收縮訊號。\n\n【Pre-market Opportunities】（從 News Curator consolidate）\n\nACTION — OIL：能源弱勢 directional read。部署：唔好撈能源，等 OPEC+ 下個決議確認方向；underweight 能源。\n\nACTION — AMZN：AI 生產力套件挑戰 MSFT = 新 TAM。部署：觀察，方向清晰但未到盈利貢獻，等 adoption 數據先。\n\nWATCH — NVDA：Huang 國會作證 + S&P 觀察。部署：不確定性下唔加注，作證結果出嚟先定。\n\nWATCH — TSLA：SpaceX 合併傳聞。部署：股東投票未定，消息面主導、波動大，唔追。\n\nWATCH — CRM：業績前平價強勢（Dec 2 業績）。部署：業績前唔追，等結果先。\n\nWATCH — BTC：最差 11 月 + ETF 流出。部署：唔撈底，risk-off 未完。\n\n【未來一個月業績重點】\n\n本週：\n- Tue Dec 1：**MRVL**（$115B，est $0.79）🎯 — 半導體第一個催化劑，AI 硬件需求試金石\n- Wed Dec 2：**CRM**（$162B，est $2.41）— AI 軟件 monetization 參考；SNOW（$94B）同日出\n- Thu Dec 3：RY / TD / CM / BMO / BNS 加拿大銀行群 — 信貸質素 window\n\n下週：\n- Wed Dec 9：**AVGO**（$1.4T，est $3.45）🎯 — 同日撞正 FOMC！全年最波動嘅一日\n- Wed Dec 9：**ADBE**（$91B）🎯\n- Thu Dec 10：**COST**（$482B）＋ CPI\n- Mon Dec 14：**ORCL**（$314B）🎯\n\n【Today's Agenda】\n\n- 今日：低 macro，主要消化週五反彈 + Fed minutes 嘅 AI 債務警號\n- 本週催化劑：Tue ISM+JOLTS → Thu ISM services → Fri NFP\n- SPY key levels：現價 728 仍喺 50 日線（757）同 200 日線（733）之下；上方阻力先睇 733（200 日線）再睇 757；下方支撐 717（前收）。\n\n【My Take】\n\nOverall bias：Neutral—cautious（略偏謹慎）。週五反彈係月尾 window-dressing，唔係 trend reversal——SPY 仍喺 50 日線同 200 日線之下。Fed minutes 首度公開點名 AI 基建債務係結構性陰影，10Y 4.9% 壓估值，VIX 企 23 以上。本週 NFP + 下週 FOMC/dot plot 先係定調嘅 catalyst。\n\n今日最緊要睇實三樣：(1) 半導體反彈有冇 follow-through——MRVL 業績（Dec 1）前嘅資金部署；(2) NVDA 會唔會繼續跑輸（Huang 作證）；(3) 10Y 企唔企得穩 4.9%。\n\n改變 thesis 嘅 overnight signal：若 Fed minutes 嘅 AI 債務警號今日被認真定價（semis 回落、SOXL 吐返週五升幅），會確認 risk-off 未結束；若半導體再上、NVDA 補升，反彈先算有承接。",
+      "risks": [
+        "Fed 點名 AI 基建債務，高估值 growth/semis 有結構性陰影",
+        "10Y 4.9% 持續壓估值，VIX 企 23 以上",
+        "下週 FOMC(Dec 9) + CPI(Dec 10) + AVGO 業績同窗，波動極大"
+      ],
+      "my_take": "Neutral—cautious。週五反彈係 window-dressing 唔係反轉，SPY 仍喺 50/200 日線之下。Fed minutes 首度點名 AI 基建債務係最重磅嘅結構性陰影，配合 10Y 4.9% + VIX 23 以上，唔追反彈。睇實 MRVL 業績、NVDA 會否繼續跑輸、10Y 企唔企得穩。"
     }
   ],
   "news_curator": [
