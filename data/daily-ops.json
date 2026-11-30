@@ -5423,6 +5423,63 @@
         "網絡安全: PANW",
         "AI 信貸鏈風險: NVDA, SFTBY, MSTR"
       ]
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-11-30",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "科技股延續 AI 拋售後反彈築底，QQQ 仍低於 50/200 日線；油價第四週下跌。",
+      "headlines": [
+        "[NEW] 🎯 NVDA — Jensen Huang 本週 GTC + 國會作證，AI trade 分水嶺",
+        "[NEW] 🎯 MCHP — 分拆數據中心部門尋 IPO",
+        "[NEW] ⚠️ OIL — OPEC+ 未能就 2027 產量目標達成協議",
+        "[NEW] 🎯 LINK-USD — Fidelity 提交 Chainlink 基金 S-1",
+        "[NEW] ⚠️ OIL — 胡塞稱襲擊沙特天然氣設施及吉達港"
+      ],
+      "opportunities": [
+        "NVDA: Jensen Huang 本週 GTC + 國會作證，-30% 後關鍵 catalyst",
+        "MCHP: 分拆數據中心部門尋 IPO，value unlock",
+        "LINK-USD: Fidelity Chainlink S-1 機構入場信號"
+      ],
+      "analysis": "科技股（QQQ $650.99）延續 AI 拋售後反彈築底；NVDA $150.49（-30% 由高位）；油價 USO $137.77 低於 50 日線。本週焦點：Jensen Huang GTC + 國會作證、OPEC+ 內訌、週五 NFP。",
+      "risks": [
+        "OPEC+ 配額內訌 = 供給紀律鬆動風險",
+        "胡塞襲沙特設施地緣升溫",
+        "BTC ETF 流出未止"
+      ],
+      "my_take": "NVDA 跌 30% 後，GTC + 國會作證係 AI trade 關鍵變數；市場已定價大量悲觀，強勁需求指引可能觸發報復性反彈。OPEC+ 內訌係結構性供給風險但油價已跌四週。Fidelity Chainlink S-1 係 crypto 熊市少有嘅機構 adoption 信號。",
+      "key_takeaways": [
+        "NVDA GTC + 國會作證係本週 AI trade 分水嶺",
+        "OPEC+ 內訌增油價下行壓力",
+        "Fidelity Chainlink S-1 = crypto 機構 adoption"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-11-30",
+      "time": "08:33 HKT",
+      "status": "success",
+      "market_direction": "短線 relief rally（QQQ +2.69%、VIX -15.8%），但成交薄 + NVDA 滯後，反彈未確認",
+      "headlines": [
+        "半導體帶頭反彈：AMD +4.6%、MCHP +4.7%、AVGO +3.8%",
+        "MCHP 落實分拆數據中心部門尋 IPO",
+        "Fidelity 提交 Chainlink S-1",
+        "OPEC+ 內訌 + Iran 封鎖 Hormuz 推升油價風險"
+      ],
+      "opportunities": [
+        "NVDA: GTC + 國會作證本週，AI trade 分水嶺，滯後提供唔對稱空間",
+        "MCHP: spin-off 落實，數據中心 IPO catalyst",
+        "AVGO/AMD: 半導體復甦廣度，若 volume 確認或成輪動起點"
+      ],
+      "analysis": "## Fed Context — macro backdrop\n\n- 最新 FOMC：Oct 27-28 會議，minutes 已於 Nov 18-19 出爐，冇新 rate decision。下次 FOMC = **Dec 9**（2pm ET = Dec 10 03:00 HKT，連 dot plot + press conference）——仲有 9 日，係未來兩週最大 single risk event。\n- **Kevin Warsh（現任 Fed Chair）stance 轉鷹**：Nov 24-25 一連串頭條確立「想加息而唔係 pause」，AI boom + 通脹憂慮係佢鷹派主因。Dec 9 dot plot 將係 Warsh 首次向市場展示利率路徑預測，市場會極度敏感。\n- 本週 Fed 冇新 press release 影響市場（多屬行政性質：threshold 公告、discount rate minutes）。\n- Macro 對今日分析嘅影響：喺 Warsh 鷹派 + Dec 9 dot plot 懸頂之下，任何強勁 economic data（尤其 NFP、ISM、JOLTs）都可能被市場解讀為「更鷹」，壓制反彈空間。\n\n## 📰 今日重點頭條\n\n1. [CNBC] Nasdaq futures rise slightly as Wall Street tries to build on last week's bounce — 反彈試圖延續\n2. [Investing] Microchip Technology to spin off, seek IPO for data center unit (MCHP) — ✅ NC ACTION 命中\n3. [CNBC] China-U.S. AI gap could widen as Washington cracks down on chip access — 晶片管制升溫\n4. [FT] Iran hitting same ships twice to deter traffic from Strait of Hormuz — 地緣／油價風險\n5. [CNBC] Israel to allow initial pilot of International Stabilization Force into Gaza — 地緣緩和\n6. [Bloomberg/OilPrice] OPEC+ 內訌：未能就 2027 產量目標達成協議 (USO)\n7. [WaPo] Spain far-right victory, PM Sánchez ousted — 歐洲政局右轉\n8. [CoinDesk] Fidelity 提交 Chainlink 基金 S-1 (LINK-USD) — ✅ NC ACTION 命中\n9. [TradingView] NVDA bearish structure, premium retracement in focus — 技術面仍偏空\n\n## 📊 Market Recap（Friday Nov 27，Black Friday 半日市）\n\n- SPY $728.32（+1.62%）、QQQ $650.99（+2.69%）、DIA $507.60（+1.26%）\n- VIX 28.29 → 23.81（**-15.8%**）——高波動 regime 有緩和跡象，但 23 仍屬 elevated\n- 成交極薄（半日市）：SPY 40.4M vs 平均 73M、QQQ 35.5M vs 平均 80M —— 反彈未經 volume 確認\n- Tech 領漲（QQQ +2.69% 跑贏 DIA +1.26%），係 AI 拋售後 relief rally 嘅延續\n- SPY 收復 Wed 失地並創反彈新高，站上 $728\n\n## 🔥 Notable Movers（Friday vs Wed close）\n\n- 領漲：**AMD +4.56%**、**MCHP +4.70%**（spin-off 消息）、**AVGO +3.82%** —— 半導體帶頭反彈\n- **NVDA +0.80% 滯後**（$150.49），仍喺 50/200 日線（約 $203）下方、-38% off high —— 反彈主力唔係 NVDA，值得警惕\n- SMCI +1.93% 溫和\n- Sector 輪動訊號：反彈由 semi 二三線（AMD/MCHP/AVGO）帶頭而唔係 NVDA 領軍，反映資金仍避開最高估值、最深回調嘅 AI 龍頭\n\n## 📰 News That Mattered\n\n- Friday 反彈冇單一 catalyst —— 典型 holiday 半日市嘅技術性 relief rally\n- ✅ NC ACTION 命中：MCHP spin-off 消息週末落實（+4.7%）\n- ✅ NC ACTION 命中：Fidelity Chainlink S-1 確認（crypto 熊市入面嘅機構 adoption 訊號）\n- ⏳ NC ACTION 待驗證：NVDA GTC + 國會作證本週進行 —— AI trade 分水嶺\n- WATCH 持續：OPEC+ 內訌 + Houthi 襲沙特 + Iran 封鎖 Hormuz —— 油價供給風險升溫但已跌四週\n- 未 cover：Spain 選舉右轉（Sánchez 下台）—— 歐洲政局，對美股直接影響有限但反映全球反建制情緒\n\n## 🎯 Opportunities Carry Forward\n\n1. **NVDA**：本週 GTC Washington + 國會作證係 AI trade 最大催化。Friday 滯後（+0.8%）提供咗唔對稱空間 —— 若 Huang 交出強勁 Blackwell/next-gen 需求，報復性反彈空間大，市場已 price in 大量悲觀\n2. **MCHP**：spin-off + 數據中心 IPO 已落實，catalyst 明確，+4.7% 只係起步，追蹤 IPO 估值\n3. **半導體復甦廣度（AVGO/AMD）**：反彈由 semi 二三線帶頭，若週一 volume 確認，可能係 sector 輪動起點\n4. **OIL/USO**：OPEC+ 內訌係結構性供給風險，但油價已跌四週，若會議出咗減產協議可能反彈 —— 兩面睇\n\n## ⚠️ Risks / Watchlist\n\n- **今晚（Nov 30）**：Chicago PMI（10:45pm HKT）、Dallas Fed Manufacturing（11:30pm HKT）\n- **明日（Dec 1）**：ISM Manufacturing PMI + JOLTs Job Openings（11pm HKT，雙 HIGH）\n- **週五（Dec 4）**：NFP forecast 90k vs prev 165k —— 預期急劇放緩，若確認會加劇 Warsh 鷹派 narrative\n- **Dec 9 FOMC + dot plot**：Warsh 首次 dot plot，最大單一 risk\n- **油價地緣風險**：Iran 封鎖 Hormuz + Houthi 襲沙特 —— overnight tail risk\n- **反彈未經 volume 確認**：半日市薄成交，週一開市先見真章\n\n## 💡 My Take\n\nFriday 係 textbook relief rally —— QQQ +2.69%、VIX -15.8%，但成交薄、NVDA 滯後，反彈未確認。本週催化密集：Jensen Huang GTC + 國會作證（AI trade 分水嶺）、OPEC+（油）、週五 NFP（預期急降）、Dec 9 FOMC + dot plot（Warsh 鷹派懸頂）。Bias：短線謹慎偏多，但真正 test 係 NVDA 能否帶動 volume 確認反轉，定係又一個 dead-cat bounce 迎向 FOMC。",
+      "risks": [
+        "Dec 9 FOMC + dot plot（Warsh 鷹派）",
+        "週五 NFP forecast 90k 急降",
+        "油價地緣風險（Hormuz/Houthi）",
+        "反彈未經 volume 確認"
+      ],
+      "my_take": "Friday 係 relief rally（QQQ +2.69%、VIX -15.8%），但成交薄、NVDA 滯後，反彈未確認。本週催化密集（Huang GTC、OPEC+、NFP、Dec 9 FOMC），短線謹慎偏多，真正 test 係 NVDA 能否帶 volume 反轉定又一個 dead-cat bounce。"
     }
   ],
   "news_curator": [
