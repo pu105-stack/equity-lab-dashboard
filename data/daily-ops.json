@@ -5511,38 +5511,6 @@
       "my_take": "Neutral—cautious。週五反彈係 window-dressing 唔係反轉，SPY 仍喺 50/200 日線之下。Fed minutes 首度點名 AI 基建債務係最重磅嘅結構性陰影，配合 10Y 4.9% + VIX 23 以上，唔追反彈。睇實 MRVL 業績、NVDA 會否繼續跑輸、10Y 企唔企得穩。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-01",
-      "time": "08:06 HKT",
-      "status": "success",
-      "market_direction": "AI 板塊反彈，資金回流 mega-cap + memory/storage；網絡安全股抽升；油價多月低位；Trump 系 crypto 崩跌",
-      "headlines": [
-        "[NEW] 🎯 AI: GOOGL +7.4% / ANT +16% — November selloff 後資金回流 AI",
-        "[NEW] 🎯 MEMORY: MU +8% / STX +10.6% / SNDK +5% — 記憶體全面反彈",
-        "[NEW] 🎯 BE: SpaceX $24B 數據中心訂單 +18%",
-        "[NEW] ⚠️ CRWD +8.3%: Anthropic 破解加密新聞推升網絡安全",
-        "[NEW] ⚠️ DJT/BTC: WLFI 腰斬、DJT 沽比特幣還債"
-      ],
-      "opportunities": [
-        "MU/STX/SNDK: 記憶體反彈由 Huang 國會作證 + Seagate buyback 催化，但仍低於50日線",
-        "BE: SpaceX $24B 訂單係明確 catalyst",
-        "GOOGL/ANT: AI 資金回流，但係技術性反彈需確認"
-      ],
-      "analysis": "AI 板塊由 November 深度回調反彈。資金由 NVDA (+1.4%) 輪動去 AI 供應鏈 — 記憶體/儲存/數據中心能源。記憶體股 (MU/STX/SNDK/SK Hynix) 全面抽升，Seagate 加碼 buyback。Anthropic 破解量子加密新聞推升網絡安全股 (CRWD)。特朗普 crypto 系崩跌 ($1.8B 損失)。油價多月低位，Iraq 威脅退出 OPEC 被沙特否認。",
-      "risks": [
-        "NVDA 董事會大改組 + 中國醜聞，治理風險升溫",
-        "Trump WLFI token 崩跌拖累 crypto 情緒",
-        "記憶體反彈仍低於50日線，可能係 dead-cat bounce"
-      ],
-      "my_take": "Memory/storage 反彈係市場對 NVDA 噪音嘅答案：資金輪動去 AI 供應鏈賺 beta。Iraq 退出 OPEC 係 bearish（增產），唔係 geopolitic risk。",
-      "key_takeaways": [
-        "記憶體/儲存板塊係今次 US session 最重要 fresh move",
-        "AI 反彈由 November selloff 深跌起步，非新高",
-        "Anthropic 加密破解新聞驅動 CRWD +8.3%",
-        "Trump crypto 系崩跌係 crypto 情緒 overhang"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-01",
       "time": "08:33 HKT",
@@ -5569,6 +5537,65 @@
         "區域銀行 KRE -1.3% + United Fidelity 接管 = 金融 stress"
       ],
       "my_take": "AI 反彈確認但係 rotation 唔係 reversal：NVDA 滯後、small caps 無跟、breadth 唔 confirm。短期 AI supply chain momentum carry，但 STX/BE/RCAT 已 extended 唔追高。今晚 ISM+JOLTs 係 Fed narrative 第一關，真正審判日係 Dec 8-9 FOMC + Dec 10 CPI。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-01",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 反彈嘗試 — S&P 期貨於三連跌後靠穩，NVDA 國會作證前反彈 +1.4%；惟油、金仍深陷 50 日均線下方，避險與地緣溢價結構性退潮",
+      "headlines": [
+        "[NEW] ACTION: SNAP — Wells Fargo PT $7 + 盈利轉捩點，+2.9%",
+        "[NEW] ACTION: UUUU — 重稀土釓/鋱里程碑，關鍵礦物主題",
+        "[NEW] ACTION: OIL — Rystad 2027 年 500 萬桶/日過剩，長線偏淡",
+        "[NEW] WATCH: NVDA — Huang 國會作證今日進行 + Nemotron 4",
+        "[NEW] WATCH: F — 結束百年德國生產",
+        "[NEW] WATCH: MACRO — 歐元區通脹 3.7% 但加息陰霾"
+      ],
+      "opportunities": [
+        "SNAP: 目標價上調 + 盈利轉捩點，股價 +2.9% 但仍在 $5 低位區",
+        "UUUU: 重稀土供應鏈自主主題，中美晶片/出口緊張的延伸",
+        "OIL: Rystad 過剩預測 vs 伊朗油輪襲擊的溢價敘事 — 市場 trade 過剩，唔係戰爭"
+      ],
+      "analysis": "本日亞洲/歐洲時段焦點：① Jensen Huang 國會作證今日正式進行（AI trade 分水嶺事件），同日 Nvidia 發佈 Nemotron 4。② 油市出現敘事分裂 — 伊朗加緊襲擊油輪推升短期溢價，但 Rystad 警告 2027 年 500 萬桶/日過剩，USO 今日仍 -0.2% 且較高位跌 20%，證明市場 trade 過剩唔係戰爭。③ 黃金「靠穩」係誤導 — 較高位仍跌 35%，避險敘事結構性退潮。④ 歐元區通脹回落至 3.7% 但仍高於目標，加息陰霾未散。",
+      "risks": [
+        "伊朗油輪襲擊若升級，短期油價可能反覆",
+        "Huang 國會作證若揭露更嚴重國安問題，AI 板塊可能再受壓",
+        "歐元區若加息，歐洲風險資產承壓"
+      ],
+      "my_take": "伊朗油輪「油價升」係 framing 陷阱 — USO 今日 -0.2%、較高位 -20%，Rystad 仲警告 2027 年過剩。地緣溢價結構性死咗，市場 trade 過剩唔係戰爭。黃金避險敘事同樣耗盡（高位 -35%）。真正結構性故事：① Huang 國會作證係整個 AI trade 嘅 binary catalyst（NVDA $152 vs 高位 $243）；② 重稀土/關鍵礦物（UUUU）喺中美出口緊張下靜靜 build up；③ BTC 考驗 $60K 能否守穩（2018 年來最差月度）。",
+      "key_takeaways": [
+        "NVDA 國會作證今日進行，AI trade 分水嶺",
+        "油市 trade 過剩（Rystad 2027 過剩）而非戰爭溢價",
+        "黃金避險敘事結構性退潮",
+        "歐元區通脹 3.7% 但加息陰霾未散"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-01",
+      "time": "20:34 HKT",
+      "status": "success",
+      "market_direction": "Neutral-to-cautiously-constructive — 超賣反彈企圖，未係趨勢反轉",
+      "headlines": [
+        "S&P 500 連跌三個月後期貨反彈企圖",
+        "NVDA Huang 國會作證（AI trade binary catalyst）",
+        "UUUU 重稀土釓/鋱雙里程碑",
+        "Anthropic (ANT) 首發覆蓋：HSBC Hold + Baird Outperform",
+        "歐元區通脹回落至 3.7% 但加息陰霾未散"
+      ],
+      "focus": [
+        "Semis (SOXL/NVDA/MRVL/AVGO) — 反彈主力 + 業績潮",
+        "UUUU — 重稀土結構性題材",
+        "NFP 週五 — 本週最重要 catalyst"
+      ],
+      "analysis": "【Fed Context】\n本週無 FOMC 利率決定。最新一份 FOMC 文件係 10月27-28日 會議 minutes（11月19日公佈），近 7 日嘅 Fed 新聞全屬監管性質（truth-in-lending 門檻、按揭估值豁免、貼現率會議記錄），無新政策 signal。宏觀焦點完全落喺 data 上——今日 ISM 製造業 + JOLTs，週五 NFP。市場目前嘅 Fed 定價係「數據轉弱 → 減息預期升」，所以 JOLTs 若跌破 7.45M forecast 會係 risk-on 催化；反之 ISM 製造業企穩 55 以上，減息預期收窄，反彈動力會被抽走。\n\n【📰 今日重點頭條】\n1. [CNBC] S&P 500 連跌三個月後，期貨反彈企圖 — 今日最重要 context：trend 仍 down，但出現第一支反彈腳\n2. [Investing] Energy Fuels (UUUU) 重稀土釓/鋱雙里程碑 — 關鍵礦物供應鏈，中美出口緊張下結構性 build up\n3. [Investing] Snap (SNAP) Wells Fargo PT $7 — 盈利轉捩點題材，engagement 仍有隱憂\n4. [Investing] Anthropic (ANT) — HSBC Hold $90 + Baird Outperform 首發覆蓋 — AI 新 IPO 登場\n5. [CNBC] 歐元區通脹由三年高位回落至 3.7% — 但加息陰霾未散，全球貨幣政策分歧\n6. [Bloomberg] 內部人士增持自家股份 — contrarian bullish 訊號\n7. [Investing] Needham 削 Vicor PT $350→$250 — 半導體 power 零件估值壓縮\n8. [NYT] Binance 高層涉毒販案 — crypto 監管風險\n9. [Investing] JPMorgan 推自願股東投票計劃\n\n【🌍 隔夜市場】\n- SPY $732.92 (+0.63%) — 企喺 200dMA ($733.60) 邊緣，但仍低於 50dMA ($756.63)，52週高位 $781.62\n- QQQ $658.15 (+1.10%) — 反彈最強，但離 50dMA ($704) 仍有 7% 距離，科技股係超賣反彈主角\n- DIA $507.43 (-0.03%) — 道指最弱，value/防禦板塊跑輸\n- VIX $20.51（5日 -6.6%）— 恐慌降溫但仍喺 20 樓上，未到「all clear」\n- 油 $83.74 (+1.63%) / 金 $3693 (+0.75%) — 但兩者都喺 50dMA 下方，地緣+避險溢價結構性退潮\n\n【📈 昨日爆升/暴跌榜】\n爆升榜幾乎全係 penny/micro-cap（SLGL +254%、CIRC +163%、RETO +116%、BGL +98%、DDC +97%），只有 SMMT (+92%, Summit Therapeutics) 有實質生技題材——但呢啲 movers 冇 common sector，係 single-event driven，唔值得跟。真正有意義係活躍榜：SOXL +8.29%（半導體槓桿 ETF，semis 係反彈主力）、ANT (Anthropic) +15.86%（AI 新上市首發覆蓋潮）、NVDA +1.37%（Huang 國會作證前反彈）。暴跌榜清一色 microcap（-44% 至 -95%），係流動性蒸發，唔係市場恐慌。\n\n【📡 今日重點事件】(macro_calendar.json)\n- 🟡 23:00 HKT — ISM 製造業就業 (prev 52.4, fcast 52.5)\n- 🔴 23:00 HKT — ISM 製造業 PMI (prev 55.5, fcast 55)\n- 🔴 23:00 HKT — JOLTs 職位空缺 (prev 7.523M, fcast 7.45M)\n- 🟡 05:30 HKT — API 原油庫存 (prev 0.126, fcast -0.41)\n本週：週四 ISM 服務業、週五 NFP + 失業率 + Michigan 消費者信心（全部 HIGH）\n\n【🔥 Sector Watch】\n- Semis 領漲：SOXL +8.29% + NVDA +1.37% — 反彈嘅 alpha 來源，但 AVGO (12/9) 業績先係真考驗\n- Comm Services +3.24% 領跑、Industrials +2.78% 第二 — 呢兩個係昨日真實領漲 sector\n- 防禦板塊資金流出：Consumer Defensive -1.58%、Healthcare -1.51%、Real Estate -0.98% — classic risk-on rotation，驗證反彈質素\n- 風險：Technology sector -0.10% 跑輸 QQQ +1.10%，顯示資金集中指數權重股，breadth 窄\n\n【🎯 Pre-market Opportunities】\n- UUUU (ACTION)：重稀土釓/鋱雙里程碑，中美關鍵礦物緊張下係結構性故事。今日部署：睇實 follow-through，唔好追高\n- NVDA (WATCH)：Huang 國會作證係今日 AI trade 嘅 binary catalyst。$152 vs 高位 $243（-37%）。作證釋放需求正面訊號 → semis 反彈加速；若被質疑 capex 見頂 → 反彈腳斷\n- MRVL (🎯 tracked)：今晚 AMC 業績，係 semis 業績潮前哨，read-through 到 AVGO 下週\n- SNAP (ACTION)：Wells Fargo PT $7，轉捩點題材但 engagement 隱憂，低信心，僅觀察\n- OIL (ACTION bearish)：Rystad 警告 2027 年 500萬桶/日過剩，長線偏淡，地緣溢價已死\n\n【📅 未來一個月業績重點】\n本週：12/1 MRVL 🎯 AMC（半導體/AI 基建風向標）、12/2 CRM AMC（SaaS/AI agent 需求）、12/2 SNOW AMC（data cloud AI 變現）、12/3 RY/TD/CM BMO（加拿大銀行利率敏感）\n下週：12/9 AVGO 🎯 AMC ($1.49T — AI capex thesis 最重要 single data point)、12/9 ADBE 🎯 AMC（軟體 AI 變現）、12/10 COST AMC（消費韌性）、12/14 ORCL 🎯 AMC（雲基建需求）\n\n【📋 Today's Agenda】\n- 今晚 23:00 HKT：ISM + JOLTs（反彈能否企穩嘅第一個考驗）\n- 今晚 MRVL 業績 AMC\n- NVDA Huang 國會作證（今日進行）\n- 週五 NFP — 本週最重要 catalyst\n- SPY 關鍵位：support 200dMA $733.60（跌破睇 $728 昨日 low）；resistance 50dMA $756.63\n\n【💡 My Take】\nBias：Neutral-to-cautiously-constructive。三個月連跌 + 全指數低於 50dMA 係明確 downtrend，但今日有真實超賣反彈（semis 領漲、防禦板塊流出、VIX 降溫）。呢個唔係 trend reversal，係 relief rally。今日最緊要睇實兩樣：① Huang 作證會催化 semis 反彈加速定崩；② ISM + JOLTs 有冇俾市場減息理由。兩者都正面 → 反彈可延續到週五 NFP；任何一個失守 → 反彈腳即斷。今日唔追高，等 catalyst 落地先出手。",
+      "risks": [
+        "Huang 作證失望 → semis rollover",
+        "ISM/NFP 顯示 stagflation（通脹黏 + 就業轉弱）",
+        "三個月連跌 trend down，反彈或遭沽售"
+      ],
+      "my_take": "超賣反彈企圖，非趨勢反轉。semis (SOXL/NVDA/AVGO) 係反彈主力，但成個 AI trade 命運押喺 Huang 國會作證 + MRVL/AVGO 業績。今日先睇 ISM+JOLTs 有冇減息理由，再睇 NFP。唔追高，等 catalyst 落地。"
     }
   ],
   "news_curator": [
