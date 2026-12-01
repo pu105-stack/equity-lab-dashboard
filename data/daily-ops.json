@@ -5509,6 +5509,66 @@
         "下週 FOMC(Dec 9) + CPI(Dec 10) + AVGO 業績同窗，波動極大"
       ],
       "my_take": "Neutral—cautious。週五反彈係 window-dressing 唔係反轉，SPY 仍喺 50/200 日線之下。Fed minutes 首度點名 AI 基建債務係最重磅嘅結構性陰影，配合 10Y 4.9% + VIX 23 以上，唔追反彈。睇實 MRVL 業績、NVDA 會否繼續跑輸、10Y 企唔企得穩。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-01",
+      "time": "08:06 HKT",
+      "status": "success",
+      "market_direction": "AI 板塊反彈，資金回流 mega-cap + memory/storage；網絡安全股抽升；油價多月低位；Trump 系 crypto 崩跌",
+      "headlines": [
+        "[NEW] 🎯 AI: GOOGL +7.4% / ANT +16% — November selloff 後資金回流 AI",
+        "[NEW] 🎯 MEMORY: MU +8% / STX +10.6% / SNDK +5% — 記憶體全面反彈",
+        "[NEW] 🎯 BE: SpaceX $24B 數據中心訂單 +18%",
+        "[NEW] ⚠️ CRWD +8.3%: Anthropic 破解加密新聞推升網絡安全",
+        "[NEW] ⚠️ DJT/BTC: WLFI 腰斬、DJT 沽比特幣還債"
+      ],
+      "opportunities": [
+        "MU/STX/SNDK: 記憶體反彈由 Huang 國會作證 + Seagate buyback 催化，但仍低於50日線",
+        "BE: SpaceX $24B 訂單係明確 catalyst",
+        "GOOGL/ANT: AI 資金回流，但係技術性反彈需確認"
+      ],
+      "analysis": "AI 板塊由 November 深度回調反彈。資金由 NVDA (+1.4%) 輪動去 AI 供應鏈 — 記憶體/儲存/數據中心能源。記憶體股 (MU/STX/SNDK/SK Hynix) 全面抽升，Seagate 加碼 buyback。Anthropic 破解量子加密新聞推升網絡安全股 (CRWD)。特朗普 crypto 系崩跌 ($1.8B 損失)。油價多月低位，Iraq 威脅退出 OPEC 被沙特否認。",
+      "risks": [
+        "NVDA 董事會大改組 + 中國醜聞，治理風險升溫",
+        "Trump WLFI token 崩跌拖累 crypto 情緒",
+        "記憶體反彈仍低於50日線，可能係 dead-cat bounce"
+      ],
+      "my_take": "Memory/storage 反彈係市場對 NVDA 噪音嘅答案：資金輪動去 AI 供應鏈賺 beta。Iraq 退出 OPEC 係 bearish（增產），唔係 geopolitic risk。",
+      "key_takeaways": [
+        "記憶體/儲存板塊係今次 US session 最重要 fresh move",
+        "AI 反彈由 November selloff 深跌起步，非新高",
+        "Anthropic 加密破解新聞驅動 CRWD +8.3%",
+        "Trump crypto 系崩跌係 crypto 情緒 overhang"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-01",
+      "time": "08:33 HKT",
+      "status": "success",
+      "market_direction": "AI 反彈確認，但窄而集中（rotation 非 reversal）",
+      "headlines": [
+        "GOOGL +7.4% AI 反彈龍頭",
+        "STX +10.6% buyback catalyst（memory/storage 輪動）",
+        "CRWD +8.3% Anthropic 加密破解新聞",
+        "NVDA +1.4% 跑輸板塊，黃仁勳赴國會",
+        "Trump crypto 崩跌：WLFI 腰斬、損失 $1.8B、DJT 沽 BTC 還債",
+        "BE +18% SpaceX $24B 數據中心訂單"
+      ],
+      "opportunities": [
+        "MU/STX/SNDK/RBRK: memory/storage 輪動，HBM 直接受惠",
+        "BE/VST/CEG: AI 數據中心能源需求 story",
+        "MRVL: 今晚業績，半導體反彈第一催化劑"
+      ],
+      "analysis": "【Fed Context — 宏觀背景】\n\n今週無新 Fed press release（只有 Nov 24 出爐嘅 Oct 19/28 discount rate minutes）。下次 FOMC 係 Dec 8-9，有 dot plot/SEP + press conference，而 CPI 要 Dec 10 先出——即係 Fed 喺 CPI 之前開會，決策靠前瞻判斷，呢個 awkward 日曆令 dot plot 嘅 hawkish/dovish 訊號更加重要。Kevin Warsh 今次 run 無新 signal，唔作猜測。\n\n最重要嘅結構性背景仍然係 Morning Scan 已點出嘅嘢：Fed minutes 首度公開點名 AI 基建債務（off-balance-sheet leasing、circular financing、hedge fund leverage），列為最顯著脆弱點。呢個陰影懸喺今日反彈嘅 AI trade 頭上。10Y 今日 4.92%（企喺高位）、DXY 104.42（+0.4%）、VIX 雖由 23.81 跌到 21.96 但仍喺 20 之上——risk appetite 有回暖但未修復。\n\n【📰 今日重點頭條（raw headlines from news_summary DB）】\n\n1. GOOGL — AI 反彈龍頭，+7.4%（NC 捕捉到 ACTION）\n2. STX — Seagate +10.6%，buyback catalyst（NC ACTION）\n3. CRWD — Anthropic「破解加密」新聞推升網絡安全股 +8.3%（NC WATCH）\n4. NVDA — 黃仁勳赴國會作證、董事會大改組 + 中國醜聞，僅 +1.4% 跑輸板塊（NC WATCH）\n5. BTC/DJT — Trump 系 crypto 崩跌：WLFI 腰斬、投資者損失 $1.8B、DJT 沽比特幣還 $1B 債（NC WATCH）\n6. BE — SpaceX $24B 德州數據中心訂單 +18%（NC ACTION）\n7. Rubrik (RBRK) — Q3 業績 beat 但 Q4 outlook 拖累股價，收市 +3.4%（raw 先見，NC 未 cover）\n8. 墨西哥南部強震，Pemex 停部分煉油廠（raw，影響油供給）\n9. Iraq 威脅退出 OPEC，沙特否認——油價多月低位（NC WATCH）\n10. Anthropic 延遲下一代模型（安全理由）+ 破解加密新聞並列（raw + NC）\n\n【📊 Market Recap】\n\n週一反彈確認，但係「窄而集中」——S&P +0.65%（7,344.73）、Nasdaq +1.45%（24,479）、Dow +0.10%（50,823）、VIX -7.8% 跌到 21.96。留意 breadth 唔靚：IWM -0.07%、DIA -0.03%——小型股同價值股完全無跟。Sector 領頭係半導體（SMH +2.08%）、通訊（XLC +1.66%）、科技（XLK +1.06%）、能源（XLE +0.89%）；輸家係必需消費（XLP -1.59%）、區域銀行（KRE -1.32%）、REITs（XLRE -1.02%）、金融（XLF -0.51%）。防守股同區域銀行領跌 = 資金係 rotate 去 AI supply chain，唔係 broad risk-on。\n\n【🔥 Notable Movers】\n\n贏家：RCAT +23.4%（無人機）、BE +18.0%（SpaceX 數據中心訂單）、STX +10.6%（buyback）、CRWD +8.3%（加密破解）、GOOGL +7.4%、MU +6.7%、MRVL +3.1%（業績前）、RBRK +3.4%（beat 但 outlook 弱）。\n輸家：BTC -1.0%（$59,370）、油 -0.8%（$82.44）、區域銀行 KRE -1.3%。\n\nNVDA +1.4% 係關鍵 tell——板塊 SMH +2.08%，龍頭明顯跑輸，正正印證 Morning Scan 已點出嘅「NVDA 會否繼續跑輸」。資金無離場，而係由 NVDA 輪動去 AI 供應鏈（記憶體/儲存/數據中心能源），賺「鏟子同金礦」嘅 beta。\n\n【📰 News That Mattered】\n\nMorning Scan 嘅 thesis 係「Neutral-cautious，反彈待確認，唔追」。結果：反彈確認咗，但確認咗嘅係「rotation 反彈」唔係「broad 反轉」——NVDA 滯後、small caps 無跟，正正係 Morning Scan 警告嘅「window-dressing vs 反轉」分野。NC 嘅 calls 今次命中率高：GOOGL/MU/STX/BE 嘅 ACTION 全部中，CRWD 同 Trump crypto 嘅 WATCH 都中。唯一 raw 先見到而 NC 未 cover 嘅係 Rubrik（data storage 業績，同 memory/storage theme 相關）——反映 NC 對個別 earnings 名 capture 仍有盲點。\n\n【🎯 Opportunities Carry Forward】\n\n- **Memory/Storage 輪動** {MU, STX, SNDK, RBRK} — SK Hynix +9%、Micron +8%、Seagate +10.6%，HBM/storage 係 AI capex 最直接受惠，但 STX +10.6% 已 extended，追高要小心。\n- **數據中心能源/基建** {BE, VST, CEG} — BE +18%（SpaceX 訂單）印證 AI 電力需求 story，值得 follow-up。\n- **MRVL 業績（今晚 Dec 1 AMC）** — 半導體反彈嘅第一個硬催化劑，睇 guidance 會否 confirm memory/ASIC 需求。\n- **CRWD 網絡安全** — 加密破解新聞係單一 catalyst，要睇係咪一日行情定 trend。\n\n【⚠️ Risks / Watchlist】\n\n今晚（Dec 1 11pm HKT）有兩個 HIGH 事件——ISM 製造業 PMI + JOLTs 職位空缺（連同 ISM 就業、車銷售）。JOLTs 若顯示勞工市場快速降溫，係 dovish 訊號但同時引爆「soft landing vs recession」爭論；ISM 製造業測試 growth narrative。10Y 4.92% 若 ISM 強勁續升，會再次壓高估值 AI。\n\n結構性風險仍然係 Fed 點名嘅 AI 基建債務——今日反彈無解決呢個陰影。區域銀行 KRE -1.3% + United Fidelity 被接管係金融 stress 訊號，要睇實。Trump crypto 崩跌（$1.8B 損失）目前局限喺 crypto，唔算系統性，但係 sentiment stain。油價多月低位 + Iraq OPEC 威脅係 deflationary tailwind（利好債券/消費者），但 bearish energy——NC 講得啱，唔好當 geopolitics 買油。\n\n【💡 My Take】\n\n今日 AI trade 反彈確認，但係「賣龍頭、買鏟子」嘅 late-stage rotation，唔係 broad risk-on——NVDA 滯後 + small caps 無跟 + VIX 仍企 20 以上，breadth 唔 confirm。短期 AI supply chain（memory/storage/datacenter energy）momentum 可以 carry，但 STX/BE/RCAT 已 extended，唔追高。今晚 ISM + JOLTs 係 Fed narrative 嘅第一關，之後一路睇到 Dec 8-9 FOMC + Dec 10 CPI——嗰度先係 AI trade 嘅真正審判日。明日 bias：Neutral，睇實 MRVL 業績同 ISM/JOLTs 點定調。",
+      "risks": [
+        "今晚 ISM 製造業 PMI + JOLTs 職位空缺（HIGH）",
+        "10Y 4.92% 高位，ISM 若強會再壓高估值 AI",
+        "Fed 點名 AI 基建債務 = 結構性陰影未解決",
+        "區域銀行 KRE -1.3% + United Fidelity 接管 = 金融 stress"
+      ],
+      "my_take": "AI 反彈確認但係 rotation 唔係 reversal：NVDA 滯後、small caps 無跟、breadth 唔 confirm。短期 AI supply chain momentum carry，但 STX/BE/RCAT 已 extended 唔追高。今晚 ISM+JOLTs 係 Fed narrative 第一關，真正審判日係 Dec 8-9 FOMC + Dec 10 CPI。"
     }
   ],
   "news_curator": [
