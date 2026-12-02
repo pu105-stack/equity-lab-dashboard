@@ -5598,37 +5598,6 @@
       "my_take": "超賣反彈企圖，非趨勢反轉。semis (SOXL/NVDA/AVGO) 係反彈主力，但成個 AI trade 命運押喺 Huang 國會作證 + MRVL/AVGO 業績。今日先睇 ISM+JOLTs 有冇減息理由，再睇 NFP。唔追高，等 catalyst 落地。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-02",
-      "time": "08:04 HKT",
-      "status": "success",
-      "market_direction": "AI 半導體三連升，資金回流 AI infra；Buffett 逝世但 BRK.B 平盤",
-      "headlines": [
-        "[RECENT] ACTION: AI 半導體 (MRVL/CBRS/IREN) — November selloff 見底，資金回流",
-        "[RECENT] WATCH: NVDA — 作證完結 CFO 打氣，但政治風險未清",
-        "[NEW] WATCH: OIL — WTI 反彈 5%，結構性過剩未變",
-        "[NEW] WATCH: OKTA — 指引遜預期 -4.6%",
-        "[RECENT] NOTE: BRK.B — Buffett 逝世，接班已定"
-      ],
-      "opportunities": [
-        "MRVL/CBRS/IREN: AI 半導體資金回流，GTC 前 momentum",
-        "NVDA: 醜聞敘事若落幕，$156 仍較高位 -35%，收復空間大"
-      ],
-      "analysis": "US session 復甦格局：AI 半導體三連升（MRVL +6%、CBRS +17%、NVDA +2.7%），November selloff 有見底跡象。Warren Buffett 逝世係最大單一事件，但 BRK.B 平盤顯示接班（Greg Abel）早已 priced in，屬 non-actionable。油價 5% 反彈係地緣溢價 + 庫存技術面，Rystad 警告 2027 供應過剩未變。金價連續第三月下跌，12 月 Fed 加息預期壓制。",
-      "risks": [
-        "NVDA 醜聞政治風險未清（Lutnick 缺席作證）",
-        "油價反彈或為地緣噪音，結構性供應過剩",
-        "金價 12 月加息預期壓制"
-      ],
-      "my_take": "今個 session 係復甦 + 延續。AI 半導體三連升係最 actionable 主題，November selloff 見底跡象，GTC 係下個 catalyst。Buffett 逝世係歷史事件但 non-actionable（接班已定）。NVDA 醜聞未落幕，Lutnick 缺席作證係新變數。油價反彈警惕地緣噪音。",
-      "key_takeaways": [
-        "AI 半導體資金回流，三連升確認轉勢",
-        "Buffett 逝世 non-actionable，BRK.B 平盤",
-        "油價 5% 反彈 vs 結構性過剩",
-        "金價第三月跌 + 12 月 Fed hike"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-02",
       "time": "08:32 HKT",
@@ -5655,6 +5624,70 @@
         "AI semis 三連升短期超買，追高回調風險"
       ],
       "my_take": "超賣反彈確認：AI 半導體三連升、VIX 跌破 20、breadth 擴散至 IWM/XLI。但考驗喺 data——今晚 ADP、聽晚 ISM 服務業、週五 NFP 一條龍。cautiously bullish，唔追高 semis，等 AVGO 12/9 業績做終極確認。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-02",
+      "time": "20:07 HKT",
+      "status": "success",
+      "market_direction": "Fed 加息預期主導，10Y 企穩 5% 上方；今日 SPY +0.8%、QQQ +1.8% 反彈（跌勢中 relief bounce）",
+      "headlines": [
+        "[RECENT] ⚠️ MACRO: Fed 加息預期升溫，10Y > 5%",
+        "[RECENT] ⚠️ NVDA: Trump 考慮政府入股 + 閉門作證未完",
+        "[RECENT] ⚠️ OIL: Hormuz 威脅升級 rally 延續",
+        "[NEW] 🎯 GFI: $28B 收購 Northern Star 遭拒，金礦 M&A",
+        "[NEW] 🎯 ENERGY: BAAJA 許可法案送 Trump 簽署"
+      ],
+      "opportunities": [
+        "GFI: 金礦 M&A 板塊底部訊號",
+        "ENERGY: 能源基建/許可改革催化",
+        "VWDRY: 美風電訂單加速",
+        "AI(C3.ai): 沽空 26.7% + 業績在即，short squeeze"
+      ],
+      "analysis": "主導 macro 主題係 Fed 加息預期（10Y > 5%），壓制金價與高估值科技。個股層面有結構性機會：金礦 M&A（GFI/Northern Star）、能源許可改革（BAAJA）、風電回暖（Vestas）。NVDA 政府入股訊號但閉門作證未完，風險未完。",
+      "risks": [
+        "Fed 加息預期壓制高估值科技",
+        "NVDA 閉門作證 + 加州 AG 調查未了",
+        "OIL rally 脆弱，Rystad 2027 供應過剩",
+        "金價 $3,600 支持告急，或跌向 $3,500"
+      ],
+      "my_take": "主導 macro 主題係 Fed 加息預期升溫（10Y > 5%），壓制金價同高估值科技。但個股層面有結構性機會：金礦 M&A、能源許可改革、風電回暖。NVDA 政府入股係「救命」訊號但加深國有化疑慮，閉門作證未完 = 不宜接刀。",
+      "key_takeaways": [
+        "Fed 加息預期係主導 macro 主題",
+        "金礦 M&A 升溫（GFI $28B 收購 Northern Star）",
+        "能源許可改革 + 風電回暖",
+        "NVDA 政府入股 = bailout 訊號但風險未完"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-02",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Neutral-Bearish — 跌勢中嘅 relief bounce",
+      "headlines": [
+        "油價 +4.4%：Gulf shipping 受襲，Hormuz 風險溢價升溫",
+        "Trump：美國唔需要同伊朗deal 嚟結束戰爭",
+        "Vestas +5%：BofA 唱好美風電訂單加速",
+        "Amazon 推免費 AI coding tool Ergo 挑戰 Anthropic",
+        "金價技術面轉弱（bearish breakdown）",
+        "Dec 8-9 FOMC（dot plot）成未來一週最大 macro event"
+      ],
+      "focus": [
+        "ENERGY — BAAJA 許可法案 + 油價 rally 雙順風",
+        "半導體 SOXL/NVDA — 反彈主力但 NVDA 有國有化疑慮",
+        "GFI — 金礦 M&A 獨立催化",
+        "VWDRY — 風電訂單回暖結構性轉向",
+        "AVGO（Dec 9 業績）— 最大 AI 業績，半導體定調之作"
+      ],
+      "analysis": "【Fed Context — 宏觀背景】\n\n利率現況：Fed 9 月中加息 25bp（聯邦基金有效利率 3.88%，目標區間 3.75–4.00%），10 月 27-28 會議按兵不動。近 7 日冇新 FOMC statement——最新一份「monetary」文件只係 discount rate minutes（Nov 24），屬監管性質，非政策 signal。\n\n下次 FOMC = Dec 8-9（連 SEP/dot plot + press conference），rate decision 喺 Dec 10 凌晨 3AM HKT。呢個係未來一週最大 macro event，仲重要過星期五嘅 NFP。\n\n核心 macro 矛盾：10Y 企穩 ~5%（FRED 數據 Nov 30 報 4.93%，News Curator 指已企穩 5% 上方，趨勢向上）。市場正在定價「通脹再加速 → 聯儲局要繼續加息」，而唔係再減息。呢個背景直接壓制金價（GLD -0.46%）同高估值科技——高 duration asset 最受加息 hurt。Dec 8-9 個 dot plot 係關鍵，如果 dots 上移（signal 更多加息），今日呢個 relief bounce 好快會嘔返出嚟。\n\n📰 今日重點頭條（Raw Headlines）\n\n按市場 impact 排序：\n\n1. 【Investing】Oil extends rally as attacks on Gulf shipping mount —— 油輪持續受襲，Hormuz 風險溢價升溫（USO +4.4%）\n2. 【CBS】Trump says U.S. doesn't need a deal with Iran to end the war —— 中東戰事升級，油價、避險資產直接受影響\n3. 【Investing】Vestas shares jump 4% as BofA sees U.S. wind orders gathering pace —— 風電訂單回暖（VWDRY +5%）\n4. 【CoinDesk】Amazon releases free coding AI tool Ergo that takes on Anthropic —— 巨頭 AI 內卷加劇（AMZN）\n5. 【TradingView】Gold bearish breakdown to ~$3,500 —— 金價技術面轉弱，賣方主導（GLD）\n6. 【CNBC】Rubio warns Ukraine war 'metastasizing' across Europe —— 烏克蘭戰事外溢，地緣風險升溫\n7. 【BBC】UK to sanction 'Russia's answer' to Starlink satellite system —— 太空資產成新制裁戰場\n8. 【247wallst】Warren Buffett expected Berkshire to rise after his death —— BRK.B 繼任主題再受關注\n9. 【Seeking Alpha】US stocks flatten at inflection point, commodities continue lead —— 商品 vs 股市嘅輪動訊號\n10. 【Investing】Playtika 15% workforce reduction —— 消費科技持續收縮\n\n🌍 隔夜市場\n\n美股隔夜反彈：SPY +0.84%（$739.05）、QQQ +1.80%（$670.01）、DIA +0.34%（$509.16）、IWM +0.70%（$275.52）。呢個係跌勢中嘅 relief bounce，唔係 trend reversal。\n\n關鍵位置：SPY 現價 $739 仍低於 50 日線（$756.63）但高於 200 日線（$733.60）——卡喺兩條均線中間，方向未明。QQQ 同樣低於 50 日線（$704.47）高於 200 日線（$683.98）。\n\nVIX 由 28.29 回落至 21.96（Nov 30），波動率壓縮中——市場恐慌情緒緩和，但呢種「跌完企穩」格局最怕一個新 catalyst 再引爆。\n\nCommodities：油價 +4.4%（Hormuz 風險），金價 -0.46%（Fed 加息預期壓制）。呢個「油升金跌」組合係典型嘅加息 + 地緣風險格局。\n\n📈 昨日爆升／暴跌榜\n\n爆升榜（前一日）多屬 penny/micro-cap 炒作，質素低，唔值得追：\n• JEM +658%、OMH +162%、AMBR +122% —— 全部係無基本面嘅 pump，避開。\n\n真正嘅 signal 喺活躍榜：\n• SOXL（半導體 3x） +15.33% —— 半導體板塊強勁反彈，係今次 bounce 嘅主力\n• NVDA +2.70% —— AI 龍頭領漲，但閉門作證未完，反彈脆弱\n• ANT（Anthropic）+4.05% —— AI 新貴持續受追捧\n• TPST（Tempest）+56% —— 生科單一事件炒作\n\n暴跌榜：WHLR -43%、BGL -41%、LRE -40% —— 房地產/SPAC 類 micro-cap 崩盤，同 macro 無關，屬個股質素問題。\n\nSector theme：半導體領漲反彈、能源受惠油價、高估值科技受 10Y 5% 壓制。呢個係「成長 vs 價值」輪動嘅延續。\n\n📡 今日重點事件（macro_calendar.json — SOURCE OF TRUTH）\n\n今日（Dec 2）HKT 時間：\n• 09:15PM HKT 🟡 ADP Employment Change (Nov) — prev=86, fcast=80 —— 就業市場前瞻，NFP 前哨\n• 11:30PM HKT 🟡 EIA Crude Oil Stocks — prev=1.109M, fcast=1M —— 油價敏感，配合 Hormuz 風險\n\n本週 HIGH impact：\n• Thu Dec 3 11:00PM HKT 🔴 ISM Services PMI (Nov)\n• Fri Dec 4 09:30PM HKT 🔴 Non Farm Payrolls (Nov) + Unemployment Rate —— 週五重磅\n• Fri Dec 4 11:00PM HKT 🔴 Michigan Consumer Sentiment Prel (Dec)\n• Wed Dec 9 11:00PM HKT 🔴 Existing Home Sales (Nov)\n• Thu Dec 10 03:00AM HKT 🔴 Interest Rate Decision (Dec 8-9 FOMC) —— 本週/下週最大事件\n\n🔥 Sector Watch\n\n• 能源（momentum ↑）：油價 +4.4% + BAAJA 許可法案送 Trump 簽署，能源基建加速。短期最強 sector。\n• 半導體（bounce ↑）：SOXL +15%、NVDA 領漲，但 NVDA 有政府入股/國有化疑慮，反彈唔穩。\n• 風電/可再生能源（回暖 ↑）：VWDRY +5%，美風電訂單加速，政策順風。\n• 黃金/礦業（分化）：金價受壓但金礦 M&A 升溫（GFI 收購 Northern Star），屬個股事件機會。\n• 高估值科技（risk ↓）：10Y 5% 係最大殺手，反彈係逃命機會多過加倉機會。\n\n🎯 Pre-market Opportunities（News Curator Consolidate）\n\n1. ENERGY（BAAJA 法案 + 油價 rally）—— 能源基建係今日最直接嘅順風。BAAJA 許可改革法案送 Trump 簽署，配合 Hormuz 油價溢價，油服/基建/上游一齊受惠。部署：睇實 EIA 庫存（今晚 11:30PM）同油價有冇 follow-through。\n\n2. GFI（Gold Fields）—— $28B 收購 Northern Star 遭拒，金礦 M&A 升溫。就算金價受 Fed 壓制，M&A premium 係獨立催化。部署：等回調，唔好追高，M&A 主題波動大。\n\n3. VWDRY（Vestas）—— BofA 唱好美風電訂單 +4%，股價 +5% 確認。風電政策順風 + 訂單加速係結構性轉向。部署：跟 momentum，但呢隻 ADR 流動性一般，小注。\n\n4. NVDA —— Trump 考慮政府入股係「救命」訊號但加深國有化疑慮，閉門作證未完 = 不宜接刀。部署：觀望，等作證結果 + Dec 8-9 FOMC 過後再定。\n\n5. OIL —— Hormuz 威脅升級 rally 延續，但脆弱（一停火就回吐）。部署：唔追，等回調。\n\n📅 未來一個月業績重點\n\n本週（Dec 2-8）：\n• Dec 2（今日）CRM $159B AMC、SNOW $103B AMC —— 軟件股，SNOW 虧損收窄係看點\n• Dec 3：RY $260B、TD $189B、CM $95B —— 加拿大銀行，宏觀利率敏感\n• Dec 8：SNPS $82B、AZO $53B —— 半導體 EDA + 汽車零件\n\n下週（Dec 9-15）：\n• Dec 9 🎯 AVGO $1548B AMC —— 本季最大 AI 業績，半導體板塊定調之作\n• Dec 9 🎯 ADBE $88B AMC —— 軟件龍頭，AI 貨幣化進度\n• Dec 10 COST $478B AMC —— 消費景氣溫度計\n• Dec 14 🎯 ORCL $334B AMC —— 雲 + AI 基建需求\n\n再下週（Dec 16-18）：\n• Dec 17 🎯 MU $782B AMC —— 記憶體週期，HBM 需求\n• Dec 17 🎯 ACN $159B、🎯 NKE $54B —— 諮詢 + 消費\n\n重點：AVGO（Dec 9）係 tracked ticker 兼最大 mcap，佢嘅 AI 營收指引會直接影響成個半導體 + AI 板塊。MU（Dec 17）係 HBM/記憶體週期嘅風向標。呢兩隻值得提前部署 watch。\n\n📋 Today's Agenda\n\n• 今日：ADP 就業（9:15PM）、EIA 庫存（11:30PM）、CRM/SNOW 業績（AMC）\n• 本週 catalyst：Thu ISM Services → Fri NFP + Unemployment（週五最大）\n• 下週大事件：Dec 8-9 FOMC（dot plot）+ Dec 9 AVGO/ADBE 業績\n• Key levels：SPY 支持 $733（200 日線）/$725，阻力 $756（50 日線）/$740（今日高位）。企穩 $740 先確認反彈有效，跌穿 $733 即重返跌勢。\n\n💡 My Take\n\nOverall bias：Neutral-Bearish（跌勢中嘅 relief bounce，唔係 trend change）。\n\n今日最緊要睇實：NFP 前嘅 ADP 今晚 9:15PM —— 如果就業數據 strong，會進一步推高加息預期，10Y 升穿 5% 就壓死今日反彈。而真正嘅主戰場係 Dec 8-9 FOMC dot plot，呢個星期嘅所有反彈都係喺「唔知 Fed 會唔會繼續加息」嘅陰影下進行。\n\nOvernight signal 改變 thesis 嘅地方：油價 +4.4%（Hormuz）係一個新嘅通脹 tailwind——油價升會直接 push 通脹預期，進一步 support 加息故事。呢個對 duration asset（金 + 高估值科技）係利淡，但對能源板塊係利好。所以今日嘅部署方向好清晰：跟能源順風 + 避開高估值科技，等 FOMC 過後先重新評估成長股。",
+      "risks": [
+        "10Y 升穿 5% 壓死反彈（Fed 加息預期）",
+        "NVDA 閉門作證未完，政府入股加深國有化疑慮",
+        "油價 rally 脆弱，一停火即回吐",
+        "NFP strong 會推高加息預期，duration asset 受壓"
+      ],
+      "my_take": "Fed 加息預期主導（10Y ~5%），今日反彈係跌勢中嘅 relief bounce。部署方向：跟能源順風（BAAJA + 油價），避開高估值科技，金礦 M&A 係獨立機會。真正主戰場係 Dec 8-9 FOMC dot plot，之前所有反彈都係喺加息陰影下進行。"
     }
   ],
   "news_curator": [
