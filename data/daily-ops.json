@@ -5596,6 +5596,65 @@
         "三個月連跌 trend down，反彈或遭沽售"
       ],
       "my_take": "超賣反彈企圖，非趨勢反轉。semis (SOXL/NVDA/AVGO) 係反彈主力，但成個 AI trade 命運押喺 Huang 國會作證 + MRVL/AVGO 業績。今日先睇 ISM+JOLTs 有冇減息理由，再睇 NFP。唔追高，等 catalyst 落地。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-02",
+      "time": "08:04 HKT",
+      "status": "success",
+      "market_direction": "AI 半導體三連升，資金回流 AI infra；Buffett 逝世但 BRK.B 平盤",
+      "headlines": [
+        "[RECENT] ACTION: AI 半導體 (MRVL/CBRS/IREN) — November selloff 見底，資金回流",
+        "[RECENT] WATCH: NVDA — 作證完結 CFO 打氣，但政治風險未清",
+        "[NEW] WATCH: OIL — WTI 反彈 5%，結構性過剩未變",
+        "[NEW] WATCH: OKTA — 指引遜預期 -4.6%",
+        "[RECENT] NOTE: BRK.B — Buffett 逝世，接班已定"
+      ],
+      "opportunities": [
+        "MRVL/CBRS/IREN: AI 半導體資金回流，GTC 前 momentum",
+        "NVDA: 醜聞敘事若落幕，$156 仍較高位 -35%，收復空間大"
+      ],
+      "analysis": "US session 復甦格局：AI 半導體三連升（MRVL +6%、CBRS +17%、NVDA +2.7%），November selloff 有見底跡象。Warren Buffett 逝世係最大單一事件，但 BRK.B 平盤顯示接班（Greg Abel）早已 priced in，屬 non-actionable。油價 5% 反彈係地緣溢價 + 庫存技術面，Rystad 警告 2027 供應過剩未變。金價連續第三月下跌，12 月 Fed 加息預期壓制。",
+      "risks": [
+        "NVDA 醜聞政治風險未清（Lutnick 缺席作證）",
+        "油價反彈或為地緣噪音，結構性供應過剩",
+        "金價 12 月加息預期壓制"
+      ],
+      "my_take": "今個 session 係復甦 + 延續。AI 半導體三連升係最 actionable 主題，November selloff 見底跡象，GTC 係下個 catalyst。Buffett 逝世係歷史事件但 non-actionable（接班已定）。NVDA 醜聞未落幕，Lutnick 缺席作證係新變數。油價反彈警惕地緣噪音。",
+      "key_takeaways": [
+        "AI 半導體資金回流，三連升確認轉勢",
+        "Buffett 逝世 non-actionable，BRK.B 平盤",
+        "油價 5% 反彈 vs 結構性過剩",
+        "金價第三月跌 + 12 月 Fed hike"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-02",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "AI 半導體三連升，VIX 跌破 20，超賣反彈轉向擴散",
+      "headlines": [
+        "Warren Buffett 逝世 (BRK.B) — 主導頭條但平盤，接班已 priced in",
+        "NVDA 作證落幕，CFO 稱「一切 intact」但 Lutnick 缺席",
+        "MRVL 上調指引 +6%、CBRS 夥拍 Nvidia +17%、IREN +6% — AI infra 三連升",
+        "WTI 原油 5% 反彈，結構性供應過剩未變",
+        "Okta Q3 指引遜預期 -4.6%"
+      ],
+      "opportunities": [
+        "SMH/MRVL/AVGO: AI 半導體 carry forward，AVGO 12/9 業績係終極 catalyst",
+        "NVDA: 作證落幕但政治風險未清，維持 WATCH 唔追",
+        "CBRS/IREN: AI infra 受惠，但 CBRS 已 +17% 追高風險大",
+        "USO: 油反彈，今晚 EIA 庫存定真偽，唔當結構性反轉"
+      ],
+      "analysis": "【Fed Context】\n本週無 FOMC 利率決定。近 7 日 Fed 新聞全屬監管性質（truth-in-lending 門檻、按揭估值豁免、銀行中介結算規則），無政策 signal，Warsh 亦無新表態。最新一份係 10月27-28日 FOMC minutes（已消化）。市場 Fed 定價仍係「數據轉弱 → 減息預期升」——焦點完全落喺 data 上：今晚 ADP、聽晚 ISM 服務業、週五 NFP。ADP 若低於預期（估 ~14 萬）會係 risk-on 延續催化；反之 ADP 強 → 減息預期收窄 → 反彈動力被抽走。\n\n【📰 今日重點頭條】(raw headlines from news_summary DB)\n1. [NYT/CBS/ABC/NPR/Investing] Warren Buffett 逝世享壽 96 歲 (BRK.B) — 主導全球頭條，但 BRK.B 平盤 -0.07%，接班 (Greg Abel) 早已 priced in，屬 non-actionable 事件\n2. [Investing] Nvidia CFO 稱「一切 intact」，Huang 否認洩密 (NVDA) — 國會作證落幕，但 Lutnick 缺席係未清變數\n3. [Investing] Okta Q3：營收 beat、RPO 突破 $5B、指引遜預期 (OKTA) — 盤後 -4.6%\n4. [TradingView] WTI 原油 5% 反彈——油價真轉勢定係噪音？(USO)\n5. [CBS] 眾議院通過許可改革法案（能源/基建）— 民主黨內部分裂\n6. [Investing] Cadence (CDNS) AI 工具提升成長 — UBS 科技會議\n7. [TechCrunch] Claude 登陸 Apple Watch (AAPL)\n8. [Bloomberg] Empower CEO 談私募資產納入 401K\n\nNC 捕捉到：Buffett、NVDA、OKTA、油、MRVL/CBRS/IREN、BLK。NC 漏咗：許可改革法案（基建催化）、Cadence AI 工具。\n\n【📊 Market Recap】\n- S&P 500 +0.81% (7,404) — 收復 200dMA 之上，連三日反彈\n- Nasdaq (QQQ) +1.80% (670.01) — 反彈最強，科技/半導體主導\n- Dow (DIA) +0.34% (509.16) — 最弱，value 板塊拖累\n- Russell (IWM) +0.70% (275.52) — 小型股跟升，breadth 改善\n- VIX -12.3% 跌至 19.26 — 跌破 20，恐慌結構性退潮，係今日最重要嘅 breadth signal\n\nSector 贏家：XLK +2.28%、XLI +1.84%、XLC +1.49%、XLE +1.40%、XLY +0.93%\nSector 輸家：XLV -1.37%、XLP -0.76%、XLRE -0.30%、XLB -0.27%、XLF -0.05%\n\nHealth/Staples 跑輸 + Tech/Industrials 領跑 = classic risk-on rotation。今次同昨日唔同：IWM 同 XLI 都跟升，breadth 由「窄而集中」轉向「擴散」，反彈質素升級。\n\n【🔥 Notable Movers】\n爆升：\n- CBRS +17.29% — 夥拍 Nvidia，AI infra 直接受惠，但 single-event spike，小心獲利回吐\n- MRVL +6.03% — 上調指引，semis 業績潮前哨，read-through 到 AVGO (12/9)\n- IREN +5.98% — AI data center 能源題材反彈\n- NVDA +2.70% — 作證落幕 + CFO「一切 intact」\n- SMH +3.99% — 半導體 ETF 領漲，AI 主題連續三日係 alpha 來源\n\n爆跌：\n- OKTA -4.59% — 指引遜預期，SaaS 估值壓力\n- XLV -1.37% — 防禦板塊資金流出\n\n【🎯 Opportunities Carry Forward】\n1. AI 半導體 (SMH/MRVL/AVGO) — 連續三日反彈 + VIX 跌破 20，November selloff 見底跡象愈來愈實。MRVL 上調指引係最強 read-through。下一個 catalyst：AVGO 12/9 業績。呢個係 carry forward 嘅核心主題。\n2. NVDA — 作證落幕、CFO 撐住，但 Lutnick 缺席 + 政治風險未清，維持 WATCH 唔係 ACTION。$156.67 vs 高位 $243（-35%）。\n3. CBRS/IREN — AI infra 直接受惠，但 CBRS 已 +17%，追高風險大，等 pullback。\n4. 油 (USO +4.4%) — 反彈但結構性供應過剩未變，今晚 EIA 庫存係真偽試金石。唔當結構性反轉，除非 EIA 顯示庫存大減。\n\n【⚠️ Risks / Watchlist】\n今晚 (12/2 HKT)：\n- 🟡 21:15 HKT — ADP 就業 (Nov) — 週五 NFP 前哨，若強於預期會收窄減息預期\n- 🟡 23:30 HKT — EIA 原油庫存 — 油反彈嘅真偽試金石\n\n聽日 (12/3 HKT)：\n- 🔴 23:00 HKT — ISM 服務業 PMI (Nov) — HIGH importance\n- 🟡 21:30 HKT — 初領失業金人數\n- 🟡 23:00 HKT — 工廠訂單\n\n週五：NFP + 失業率 + Michigan 消費者信心（全部 HIGH）\n\n主要風險：\n1. 就業數據 stagflation（通脹黏 + 就業轉弱）— Morning Scan 已 flag，今晚 ADP 開始驗證\n2. NVDA 政治風險未清（Lutnick 缺席作證）— 醜聞敘事未完\n3. 油反彈或屬地緣噪音，EIA 若證庫存高企 → 反彈回吐\n4. AI semis 已連升三日，短期超買，追高有回調風險\n\n【💡 My Take】\nMorning Scan 嘅「超賣反彈企圖」thesis 今日獲得驗證——AI 半導體連續三日領漲，VIX 跌破 20，breadth 由窄擴散至 IWM/XLI。但真正嘅考驗喺 data 上：今晚 ADP → 聽晚 ISM 服務業 → 週五 NFP 係一條龍。反彈要變趨勢，需要就業數據唔好打斷減息預期。明日 bias：cautiously bullish，唔追高 semis，等 AVGO 12/9 業績做終極確認。",
+      "risks": [
+        "就業數據 stagflation（今晚 ADP → 週五 NFP）",
+        "NVDA 政治風險未清（Lutnick 缺席）",
+        "油反彈或屬地緣噪音（今晚 EIA 試金石）",
+        "AI semis 三連升短期超買，追高回調風險"
+      ],
+      "my_take": "超賣反彈確認：AI 半導體三連升、VIX 跌破 20、breadth 擴散至 IWM/XLI。但考驗喺 data——今晚 ADP、聽晚 ISM 服務業、週五 NFP 一條龍。cautiously bullish，唔追高 semis，等 AVGO 12/9 業績做終極確認。"
     }
   ],
   "news_curator": [
