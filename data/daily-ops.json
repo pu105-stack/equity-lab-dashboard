@@ -5690,38 +5690,6 @@
       "my_take": "Fed 加息預期主導（10Y ~5%），今日反彈係跌勢中嘅 relief bounce。部署方向：跟能源順風（BAAJA + 油價），避開高估值科技，金礦 M&A 係獨立機會。真正主戰場係 Dec 8-9 FOMC dot plot，之前所有反彈都係喺加息陰影下進行。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-03",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "美股 mixed — Nasdaq 由 NVDA 中國晶片醜聞 + Fed 鷹派（10Y >5%、市場預期12月起3次加息）拖累，AI 板塊業績分化（SNOW/MRVL 爆升 vs CRM/C3.ai 大跌）",
-      "headlines": [
-        "[NEW] ACTION: SNOW — Q3 產品營收 +45%，上調全年指引，AI 數據基建贏家",
-        "[NEW] ACTION: MRVL — 破紀錄營收 + 上調展望，AI 定製晶片贏家",
-        "[NEW] WATCH: CRM — Q4 指引遜預期，AI 顛覆衝擊 SaaS，股價 -10~13%",
-        "[RECENT] WATCH: NVDA — Huang 承認晶片走私中國 + DOJ 傳票 + Trump 擬政府入股",
-        "[RECENT] WATCH: MACRO — 10Y 突破 5%，市場預期 12 月起 3 次加息",
-        "[NEW] WATCH: LHX — 被指 FAA 空管中斷元兇，Duffy 要求加強監管"
-      ],
-      "opportunities": [
-        "SNOW: AI 數據層贏家，Q3 產品營收 +45%，Azure deal 擴展 + 新 CFO",
-        "MRVL: AI 定製晶片（custom silicon）破紀錄營收，上調展望",
-        "NVDA: 政府入股 potential + 公開作證 catalyst，但政治/監管風險未消"
-      ],
-      "analysis": "AI 板塊業績開始嚴重分化：數據基建（SNOW +45%、ANET AI fabric 倍增、MRVL 定製晶片）贏家爆升，而傳統 SaaS（CRM -10~13%）同 AI 概念（C3.ai 營收 -29%）被市場懲罰。宏觀方面 Fed 鷹派加劇（10Y >5%、3 次加息預期）持續壓制高估值 AI 股。NVDA 政治風險升級（DOJ 傳票 + Huang 承認走私 + Trump 擬政府入股），今日公開作證係關鍵 catalyst。",
-      "risks": [
-        "Fed 鷹派：10Y 突破 5%，市場預期 12 月起 3 次加息，壓制高估值",
-        "NVDA 監管/政治風險：DOJ 傳票 + 中國晶片走私醜聞 + 國會審查",
-        "AI 概念去偽存真：C3.ai 營收 -29% 撤回指引，squeeze 破滅"
-      ],
-      "my_take": "今日最關鍵嘅信號係 AI 貿易「去偽存真」加速：資金由「AI 概念」轉向「AI 有真實營收」嘅公司。SNOW/MRVL/ANET 贏家 vs CRM/C3.ai 輸家嘅分化會成為 12 月主旋律。同時 Fed 鷹派（3 次加息預期）係懸喺所有高估值 AI 股頭上嘅刀。NVDA 今日公開作證係催化劑 — 若 Trump 政府入股落實，反而可能係政治風險嘅「托底」。",
-      "key_takeaways": [
-        "AI 業績分化：數據基建贏家（SNOW/MRVL/ANET）vs 傳統 SaaS/AI 概念輸家（CRM/C3.ai）",
-        "Fed 鷹派加劇：10Y >5%，JPM 預期 12 月起 3 次加息",
-        "NVDA 公開作證今日進行，DOJ 傳票 + 政府入股傳聞並存"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-03",
       "time": "08:33 HKT",
@@ -5749,6 +5717,69 @@
         "油價 $90（Hormuz）通脹 tailwind 支撑加息故事"
       ],
       "my_take": "AI「去偽存真」加速：盤後 SNOW/MRVL（真營收）升 vs CRM/C3.ai（被顛覆）崩，係 12 月主旋律。但 Fed 鷹派（10Y 5% + 3 次加息預期）係天花板。Bias Neutral，重點睇 ISM Services + NFP，真正戰場 Dec 8-9 FOMC dot plot。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-03",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 分化 — AI/科技受壓（NVDA 聽證會 + CRM -13%），資金輪動防守（金銀/道指/能源），10Y 破 5% 因 Fed 加息預期，比特幣量子恐慌崩盤 $100B 蒸發",
+      "headlines": [
+        "[NEW] 🔥 BTC-USD — 量子恐慌崩盤，$100B 蒸發",
+        "[NEW] ⚠️ NVDA — 公開聽證會，律師口供與 CEO 矛盾",
+        "[RECENT] ⚠️ CRM — AI 顛覆憂慮，-13%",
+        "[RECENT] ⚠️ MACRO — NFP 明日 + FOMC 料加息",
+        "[RECENT] ⚠️ OIL — Iran 攻擊 Hormuz，Brent 破 $96"
+      ],
+      "opportunities": [
+        "BTC-USD: 量子恐慌係 narrative 而非技術漏洞，但疊加 Fed 加息 + 10Y>5%，跌勢未確認見底；MSTR 貼近 book value",
+        "NVDA: 政治風險升溫，聽證會未完；等政治塵埃落定先判斷 buy the dip",
+        "CRM: 唔好接飛刀，AI 蠶食 SaaS 係結構性 narrative",
+        "MACRO: Warsh 鷹派下市場由減息轉加息定價，AI 高估值股最受壓"
+      ],
+      "analysis": "今日市場講緊 AI 交易嘅分化：Snowflake +10%（AI 數據基建贏家）vs Salesforce -13%（AI 顛覆受害者），同一日業績、相反反應 — 市場開始區分「賣鏟」同「被取代」。疊加 NVDA 政治風險、Fed 加息、比特幣量子崩盤，risk-off 明顯，資金輪動去防守。",
+      "risks": [
+        "比特幣量子恐慌蔓延，加密槓桿清算潮未完",
+        "NVDA 聽證會政治風險，DOJ 傳票 + 會計質疑",
+        "Fed 12/9 若加息 50bps，AI 高估值股進一步去槓桿"
+      ],
+      "my_take": "今日係 AI 交易分化嘅分水嶺：同一日業績，Snowflake +10%（數據基建）vs Salesforce -13%（軟件被 AI 顛覆）。市場開始區分「賣鏟」同「被取代」。比特幣量子恐慌係 narrative 觸發而非技術漏洞，$52K 附近 forced selling 可能係中期買入區，但等 Fed 12/9 決策落地先確定宏觀方向。",
+      "key_takeaways": [
+        "比特幣 -10% 量子恐慌，$100B 蒸發",
+        "NVDA 公開聽證會，律師口供矛盾",
+        "Snowflake vs Salesforce：AI 贏家輸家分化",
+        "NFP 明日 + FOMC 12/9 料加息"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-03",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Bearish (defensive rotation, hawkish Fed repricing)",
+      "headlines": [
+        "比特幣 -10% 跌穿 $52K，NSA 量子警告觸發崩盤",
+        "NVDA 公開聽證會 live，Teter 口供與 Huang 矛盾，DOJ 已發傳票",
+        "CRM -13%：業績 beat 但指引遜，分析師集體下調目標價",
+        "SNOW +10%：產品營收 +45% 爆升",
+        "10Y Treasury 升穿 5%，市場定價 FOMC 12/9 加息",
+        "Iran 攻擊 Hormuz 美軍無人機，Brent 破 $96"
+      ],
+      "focus": [
+        "SNOW — 數據基建「賣鏟」贏家，AI trade 分化",
+        "AVGO/ADBE (Dec 9) — AI 硬體/軟體下一個風向標",
+        "Healthcare/Industrials — 防守輪動相對強勢",
+        "NVDA — 聽證會政治風險，唔接飛刀",
+        "NFP 明日 (90K vs 165K) — 加息 narrative 反轉 trigger"
+      ],
+      "analysis": "# 🌅 Morning Scan — 2026年12月3日\n\n## Fed Context — 鷹派 repricing 係今日主軸\n\n**冇新 FOMC statement** — 最新 statement 仍然係 Oct 27-28（前幾次 Morning Scan 已分析）。下次 FOMC 係 **Dec 8-9，帶 SEP（dot plot）+ press conference**，利率決定 Dec 9 14:00 ET 公布（Dec 10 03:00 HKT）。\n\n但 macro 底色已經變咗天：**市場由「減息」轉為「加息」定價**。News Curator 引述 market 正 price in FOMC 12/9 加 25bp 至 4.25%（vs 早前一路係減息 narrative）。10Y Treasury 已升穿 **5.06%**。Warsh 鷹派 regime 下，高估值、長 duration 資產（AI／半導體／SaaS／加密）係最受壓嘅一環。呢個唔係單日 blip，係 regime shift — 喺 Dec 8-9 塵埃落定之前，duration 敏感資產都唔會有好日子過。\n\n## 🌍 隔夜市場\n\n美股前收：SPY 738.86（-0.03%，近乎平）、QQQ 666.26（**-0.56%**）、DIA 512.61（**+0.68%**）。經典 risk-off rotation — 科技／成長受壓，資金輪去道指價值股。\n\n- VIX 期貨（VIXY）跌 2.5%，恐慌其實未爆 — 呢個係「有序輪動」唔係「恐慌拋售」\n- 10Y Treasury 5.06%，美元強\n- 黃金 GLD +1.45%（現貨 ~$3,650），銀 $46 — 避險＋金礦 M&A 升溫（Elliott 逼 Northern Star 開 $26bn 收購談判）\n- 油 USO +1.33%，Brent >$96（Iran 攻擊 Hormuz 美軍無人機），但庫存增加壓制，油價升勢有分歧\n- 比特幣崩盤 -10% 至 $52K，NSA 量子警告觸發 17 年 dormant 錢包移動 + $1B 清算\n\n## 📈 昨日爆升／暴跌榜\n\n**爆升榜** — 全係 microcap pump-and-dump（EZGO +329%、VGAS +209%、RETO +177%、TWG +147%），冇 sector theme，散戶妖股，唔值得跟。\n\n**暴跌榜** — 同樣 microcap 垃圾（AMOD -73%、IMCC -65%、OMH -64%），冇 reference 意義。\n\n**活躍榜先係重點：**\n- **SOXL -7.82%**（3x 半導體）＋ **NVDA -3.00%** — AI／半導體係真正被沽嘅地方\n- ANT（Anthropic）+0.92% — 相對抗跌\n\n**Sector theme：** 真正訊號唔喺 gainer/loser 妖股度，而係喺 rotation — NASDAQ Industrials +2.19%、Healthcare +1.79%、Consumer Defensive +0.60%、Real Estate +0.62% 領漲；Communication Services -1.48%、Energy -0.995% 領跌。防守 > 成長，清晰嘅 risk-off 輪動。\n\n## 📡 今日重點事件（macro_calendar.json）\n\n- **09:30pm HKT** — Initial Jobless Claims（fcast 195 vs prev 189，🟡 MED）\n- **11:00pm HKT** — ISM Services PMI（Nov，fcast 54.5 vs prev 54.5，🔴 HIGH）\n- **11:00pm HKT** — Durable Goods Orders Ex-Transp、Factory Orders MoM（fcast 0.4 vs prev 1.8）\n\n**明日（Dec 4）重頭戲：NFP** — forecast 90K vs 前值 165K，若真係大幅 miss，可能反向壓抑加息 narrative；失業率 + Michigan Consumer Sentiment 同步。\n\n**下週 FOMC Dec 9**（Dec 10 03:00 HKT 公布利率）＋ CPI Dec 10。\n\n## 🔥 Sector Watch\n\n- **防守升勢明確：** Healthcare、Industrials、Consumer Defensive、Real Estate — 資金避風港。Healthcare 係今週最強（+1.79%）。\n- **受壓：** 半導體（SOXL -8%）、通訊服務（-1.48%）、高估值 SaaS（CRM -13%）。\n- **Rotation signal：** 成長 → 價值／防守，疊加利率走高，呢個輪動有宏觀支持（10Y>5%），唔係一日 noise。\n\n## 🎯 Pre-market Opportunities（News Curator 整合）\n\n**[ACTION] SNOW（Snowflake）** — 產品營收 +45% 爆升，股價 +10%。今日 AI trade 分化嘅贏家：「賣鏟」數據基建 vs 「被取代」軟件。SNOW 係前者。今日點部署：睇 QQQ 弱勢下 SNOW 能否守住 +10% 突破，若資金繼續流入數據基建呢個係少有嘅 growth 亮點。\n\n**[WATCH] NVDA** — 公開聽證會 live，總法律顧問 Teter 口供同 Huang 矛盾，DOJ 已發傳票。昨 -4%、YTD -16%。政治風險升溫，唔好接飛刀，等塵埃落定。\n\n**[WATCH] CRM** — 業績 beat 但指引遜，分析師集體下調目標價，-10~13%。「AI 蠶食 SaaS」係結構性 narrative，唔好撈底。\n\n**[WATCH] BTC-USD / MSTR** — 量子恐慌觸發崩盤，MSTR 盤前 -13%。量子係 narrative 唔係技術漏洞，$52K forced selling 可能係中期買入區，但等 Fed 12/9 落地先確認。今日唔追空亦唔接刀。\n\n**[WATCH] OIL** — Iran/Hormuz 地緣溢價真實，但庫存增加壓制，追高小心。\n\n## 📅 未來一個月業績重點\n\n**本週：**\n- **AVGO（Dec 9，🎯，$1.6T）** — 半導體巨頭，AI 數據中心業務係市場檢驗 AI capex 會否見頂嘅關鍵。喺 NVDA 政治風險下，AVGO 業績係 AI 交易嘅下一個風向標。\n- **ADBE（Dec 9，🎯）** — 高估值 SaaS，喺 CRM 示警後，ADBE 業績會係「AI 蠶食 SaaS」narrative 嘅再一次考驗。\n- **COST（Dec 10）** — 消費防守，防禦性業績。\n\n**下週：**\n- **ORCL（Dec 14，🎯）** — 雲基建＋AI 數據中心，「賣鏟」陣營代表。\n- **MU（Dec 17，🎯，$829B）** — 記憶體，AI HBM 需求檢驗。\n- **ACN（Dec 17，🎯）**、**NKE（Dec 17，🎯）**。\n\n**今週重點係 AVGO + ADBE** — 兩者分別代表 AI 硬體同軟體，喺 SNOW 爆升 vs CRM 暴跌嘅分化背景下，佢哋嘅業績會定義 AI trade 下一階段。\n\n## 📋 Today's Agenda\n\n- 今晚：Jobless Claims + ISM Services PMI（數據若強 → 加劇加息 narrative，壓 AI）\n- 明日：NFP（forecast 90K vs 165K — 大 miss 可能逆轉）\n- 下週：FOMC Dec 8-9（SEP + press conf，加息定價待驗證）+ CPI Dec 10\n- 持續：NVDA 聽證會餘波、比特幣量子恐慌\n\n## 💡 My Take\n\n**Bias：Defensive / Bearish on growth.**\n\n今日主軸係 **鷹派 Fed repricing（10Y>5%、加息定價）對高估值 growth 嘅擠壓**，呢個係 regime 級別，唔係一日 noise。喺 Dec 8-9 FOMC 之前，duration 敏感資產（AI／半導體／SaaS／加密）會持續跑輸，防守（Healthcare、Industrials、Consumer Staples、黃金）係相對強勢。\n\n但要注意兩點反轉 trigger：\n1. **NFP 明日 forecast 90K（vs 165K）** — 若大幅 miss，可能反向壓抑加息 narrative，令高估值資產反彈。\n2. **AI 交易分化** — SNOW +10% vs CRM -13% 顯示市場開始區分「賣鏟」同「被取代」，唔係一刀切沽 AI。資金會湧向有實際 AI 營收增長嘅數據基建（SNOW、後續 ORCL），遠離被顛覆嘅傳統 SaaS（CRM、ADBE 觀察）。\n\n**今日最緊要睇實：** ISM Services（11pm HKT）若強勁，會坐實加息 narrative，進一步壓 AI；AVGO/ADBE 業績前嘅 positioning；NVDA 聽證會嘅頭條。\n",
+      "risks": [
+        "ISM Services 若強勁 → 坐實加息 narrative，進一步壓 AI",
+        "NFP 明日若意外強 → 加息定價加劇，growth 再跌",
+        "NVDA 聽證會若爆出會計/出口管制實質指控 → 半導體板塊連鎖下挫",
+        "比特幣量子恐慌若持續 → 流動性連鎖清算波及風險資產"
+      ],
+      "my_take": "鷹派 Fed repricing（10Y>5%、加息定價）係 regime 級別嘅主軸，喺 Dec 8-9 FOMC 前 duration 敏感資產（AI/半導體/SaaS/加密）持續跑輸，防守（Healthcare/Industrials/黃金）相對強勢。反轉 trigger：NFP 明日若大幅 miss（90K vs 165K）可壓抑加息 narrative；AI trade 開始分化（SNOW 賣鏟 vs CRM 被取代）。"
     }
   ],
   "news_curator": [
