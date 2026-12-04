@@ -5782,38 +5782,6 @@
       "my_take": "鷹派 Fed repricing（10Y>5%、加息定價）係 regime 級別嘅主軸，喺 Dec 8-9 FOMC 前 duration 敏感資產（AI/半導體/SaaS/加密）持續跑輸，防守（Healthcare/Industrials/黃金）相對強勢。反轉 trigger：NFP 明日若大幅 miss（90K vs 165K）可壓抑加息 narrative；AI trade 開始分化（SNOW 賣鏟 vs CRM 被取代）。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-04",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "Risk-off 分化但科技反彈：量子恐慌轉向（crypto 崩 vs cyber/quantum 爆升），Nasdaq 靠 chip rally 反彈，NVDA 政治壓力升溫，Fed 受 Trump 政治施壓（FOMC 12/9 + NFP 明日）",
-      "headlines": [
-        "[RECENT] NVDA: Warren 指控 Huang「向國會撒謊=重罪」+ Trump 支持調查",
-        "[RECENT] 網絡安全: NSA 量子警告引爆 cyber(CRWD/PANW) + quantum(RGTI/IonQ) 資金輪動",
-        "[RECENT] BTC/MSTR: Strategy 跌穿平均買入價 -15%，量子 fix 排 Jan 2027",
-        "[NEW] MACRO: Trump 與 Warsh 通電話 + 轟 Fed「inflation yips」",
-        "[NEW] MU: 17% FCF yield + 業績將至",
-        "[NEW] DASH: DoorDash-Instacart 被指違法"
-      ],
-      "opportunities": [
-        "網絡安全 CRWD/PANW/S: NSA 量子警告 = 結構性 cyber spending catalyst，Banks 亦準備 multibillion cyber overhaul",
-        "MU: 17% FCF yield，記憶體上行週期 + 業績 catalyst 將至"
-      ],
-      "analysis": "量子恐慌係本輪 US session 單一最大主題，但市場反應分三路：crypto 崩（BTC -12%、MSTR -15% 跌穿平均買入價）、cyber 爆升（CRWD/PANW/S）、quantum-computing 爆升（RGTI/IonQ）。呢個係資金輪動而唔係單向 risk-off。NVDA 聽證會後 Warren 升級到「重罪」指控 + Trump 支持調查，政治風險未散。Fed 層面 Trump 公開施壓 Warsh 減息，NFP 明日 + FOMC 12/9 係 macro 焦點。",
-      "risks": [
-        "NVDA 政治/監管風險持續升溫（Warren felony 指控、DOJ 傳票、chip smuggling probe）",
-        "Strategy (MSTR) 槓桿倉位 + 量子恐慌 = 強制平倉風險",
-        "Fed 政治化：Trump 公開施壓 Warsh，獨立性受挑戰"
-      ],
-      "my_take": "量子恐慌係 narrative trigger 多過技術漏洞（Binance/Bitcoin Core 都話無即時威脅），但佢成功將資金由 crypto 趕去 cyber/quantum 兩個「抗量子」主題。真正 structural 機會係 cyber spending（NSA mandate + 銀行 overhaul）同 quantum-computing 基建，而唔係接 crypto 飛刀。MSTR 跌穿平均買入價係危險信號——如果 BTC 再跌，Saylor 嘅槓桿倉位可能觸發強制平倉，形成負反饋。NVDA 政治風險係最大不確定性，但 $150 相對 $243 高位已大幅回調，等塵埃落定先諗。",
-      "key_takeaways": [
-        "量子恐慌 = 資金輪動（crypto→cyber/quantum），唔係單向 risk-off",
-        "MSTR 跌穿 Saylor 平均買入價，槓桿平倉風險係 hidden tail risk",
-        "NVDA 政治風險升級（Warren 重罪指控 + Trump 調查）",
-        "Fed 政治化：Trump 施壓 Warsh，NFP 明日 + FOMC 12/9"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-04",
       "time": "08:32 HKT",
@@ -5839,6 +5807,64 @@
         "NVDA 政治風險連鎖半導體"
       ],
       "my_take": "今日市場做咗 crypto→cyber/quantum 主題輪動，Morning Scan 嘅「防守輪動」thesis 被推翻。Cyber spending 係結構性機會（NSA mandate + 銀行 overhaul），量子股已超買。NFP 今晚 + FOMC 下週係 macro gate，10Y 5.07% 鷹派 repricing 未緩和。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-04",
+      "time": "20:06 HKT",
+      "status": "success",
+      "market_direction": "Risk-off — OpenAI 業績 miss 引爆 AI/tech selloff（Nasdaq futures -2%），撞正今晚 NFP + 下週 FOMC。美元走強、金價回吐、加密貨幣兩年低位。",
+      "headlines": [
+        "[RECENT] ⚠️ AI CapEx — OpenAI Q4 營收 miss 近 20% 引爆全球 AI/tech selloff",
+        "[RECENT] ⚠️ BTC-USD — 兩年低位 $50K，量子恐慌轉向 Satoshi 錢包",
+        "[RECENT] 🔥 MEME — 量子抗性 L1 輪動：Algorand +40%、Starknet +44%",
+        "[NEW] ⚠️ NVDA — Trump 暗示「好易改變主意」+ GOP 盟友憂彈劾",
+        "[NEW] ⚠️ MACRO — NFP 今晚 21:30（90K vs 165K）+ FOMC 12/9 + CPI 12/10（3.9% YoY）"
+      ],
+      "opportunities": [
+        "TXN: 工業營收 +40%，半導體需求擴闊至 AI 以外，analog/工業 semis 回暖",
+        "AMZN: 破紀錄 120 發射 / 144 枚 New Glenn 綁定 Blue Origin，太空基建結構性訊號",
+        "RIVN/F: Morgan Stanley 上調 Rivian（R2 需求）+ Ford（$15），汽車板塊",
+        "ALGO-USD/STRK-USD: 量子抗性 L1 在 BTC 崩跌中跑贏，Viper 短線 momentum"
+      ],
+      "analysis": "今晚 Asia/Europe session 由單一 catalyst 主導：OpenAI Q4 營收 miss 近 20%（WSJ 率先報導），引爆全球 AI/tech selloff，Nasdaq futures -2%，NVDA/AVGO/ORCL/AMD 齊跌。事件屬 private company 估值訊號，但正外溢到 public AI 基建股。撞正今晚 NFP（預期 90K vs 165K 前值，大幅放緩）+ 下週 FOMC（料加息至 4.25%）+ CPI（3.9% YoY 加溫），risk asset 冇 bid。加密貨幣續探兩年低位 $50K，量子恐慌由「未來升級」轉向「Satoshi 未動錢包」，但量子抗性 L1（Algorand/Starknet）逆市跑贏，係 crypto tape 內唯一相對強勢。NVDA 政治面 Trump 語氣轉軟，但 GOP 盟友私下憂彈劾，雙向波動。金價 -2.98% 回吐、FTSE 100 破頂（資金輪出美股轉英股價值）。",
+      "risks": [
+        "AI capex 敘事若因 OpenAI miss 而裂開 → Mag7 + semis 全面下修",
+        "NFP 若遠遜預期（<60K）→ 衰退定價，risk-off 加深",
+        "FOMC 12/9 加息 + CPI 3.9% → 10Y 再上，壓制估值",
+        "BTC 若失守 $50K → 加密市場連鎖爆倉風險"
+      ],
+      "my_take": "市場正將 OpenAI 單一 private company 嘅營收 miss 當成整個 AI capex cycle 嘅判決 — 呢個係 overreaction 風險。真正需求訊號係 hyperscaler capex（MSFT/GOOGL/AMZN/META），仲未裂。但 timing 差：NFP 今晚 + FOMC 下週 + 鷹派 Fed = risk 冇 bid。Contrarian setup 正在形成，但我要等 NFP 清場先考慮接 AI-capex 跌浪。量子抗性 L1（Algorand/Starknet）係崩跌 tape 中唯一相對強勢，Viper 應該盯實。",
+      "key_takeaways": [
+        "OpenAI 營收 miss ~20% 係今晚唯一主導 catalyst，pre-market 反應劇烈",
+        "NFP 今晚 21:30 HKT，預期大放緩（90K vs 165K）",
+        "量子抗性 L1 逆市跑贏，係 crypto 內唯一相對強勢",
+        "NVDA 政治面 Trump 語氣轉軟，但兩黨壓力未減"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-04",
+      "time": "20:31 HKT",
+      "status": "success",
+      "market_direction": "Bearish — OpenAI miss + NFP/FOMC 前夕 risk-off",
+      "headlines": [
+        "OpenAI Q4 營收 miss ~20% 引爆 AI selloff",
+        "NFP 今晚 21:30（90K vs 165K）",
+        "FOMC 12/9 + CPI 12/10 疊加"
+      ],
+      "focus": [
+        "AVGO — 12/9 業績係 AI capex 真正 demand 訊號",
+        "AMZN/TXN — 非 AI 需求 + 太空催化",
+        "量子抗性 L1 — 崩跌 tape 唯一強勢"
+      ],
+      "analysis": "🌅 Morning Scan — 2026-12-04（週五）\n\n【隔夜市場】\nSPY 739.18 (+0.04%)、QQQ 672.16 (+0.89%)、DIA 511.73 (-0.17%)。VIX 20.04 (+8.6%)，risk-off 情緒升溫但未失控。指數表面平靜，結構分化明顯：納指靠大型科技企穩，道指走弱反映價值／週期股轉弱。美元走強、金價 -2.98% 抹去反彈（GLD 21 MA 3,669 係關鍵位）、加密貨幣兩年低位。FTSE 100 破頂 — 資金輪出美股轉英股價值。\n\n【今日重點頭條】\n1. OpenAI Q4 營收 miss ~20% → 引爆 AI/tech selloff（Nasdaq futures 一度 -2%），NVDA/AVGO/ORCL/AMD 齊受壓。呢個係今日 tape 嘅主導因子。\n2. NFP 今晚 21:30 HKT — forecast 90K vs prev 165K，市場預期大幅降溫。Unemployment 4.1% 持平。\n3. FOMC 12/8-9 — 下週二至三，12/9 決策（SEP + 記者會）。鷹派風險主導。\n4. CPI 12/10 — 市場憂 3.9% YoY 偏高，通脹數據將決定 Fed 嘅語氣。\n5. NVDA — Trump 暗示「好易改變主意」+ GOP 盟友憂彈劾，政策不確定性升溫。\n6. AMZN — 破紀錄 120 發射 / 144 枚 New Glenn 綁定 Blue Origin，太空資產重估。\n7. Morgan Stanley 上調 RIVN + F（R2 需求信心）；TSLA 股東會通過董事薪酬。\n8. S (SentinelOne) +14% — 網絡安全喺加密警告下反彈，但分析師警告 revenue boost 未必跟。\n\n【昨日爆升／暴跌榜】\n📈 Gainers：多為 micro-cap 異動（INV +440%、AUID +160%、CCTG +146%、FGL +123%、QXL +109%）。QXL (Quantum X Labs) 值得注意 — 量子主題擴散到 L1/量子硬件。冇大型股爆升，反映呢啲係 flow-driven 唔係基本面。\n📉 Losers：JEM -94%、RETO -67% 等 micro-cap 崩跌 + IBIT (Bitcoin ETF) -12% 最觸目 — 加密資金出逃係實質 risk-off 訊號。\n📊 Most Active：INV、IBIT、NVDA、RKT。IBIT -12% 成交激增 = 加密去槓桿。NVDA -0.76% 成交活躍 = AI 賣壓集中喺龍頭。\nSector theme：單一事件驅動（加密崩、AI miss），冇 broad sector 爆升。量子抗性 L1（Algorand +40%、Starknet +44%）係唯一相對強勢主題。\n\n【今日重點事件（macro_calendar.json）】\n🔴 21:30 HKT Non Farm Payrolls (Nov) — prev 165K, fcast 90K\n🔴 21:30 HKT Unemployment Rate (Nov) — prev 4.1%, fcast 4.1%\n🟡 21:30 HKT Average Hourly Earnings MoM — prev 0.4%, fcast 0.3%\n🟡 21:30 HKT Participation Rate — prev 61.9%\n🔴 23:00 HKT Michigan Consumer Sentiment Prel (Dec) — prev 51, fcast 53\n下週 HIGH：12/9 Existing Home Sales、12/10 CPI（Core + Headline MoM/YoY）、12/10 03:00 HKT 利率決策。\n\n【Sector Watch】\n風險：AI/半導體（OpenAI miss 連鎖）、加密資產（IBIT -12%）、週期股（道指轉弱）。\n相對強勢：量子抗性 L1（crypto）、太空資產（AMZN/RKLB）、英股價值（FTSE 破頂）。\nRotation：資金由高 beta AI + crypto 輪出，轉向防守 + 價值 + 海外。今晚 NFP 若大幅 miss，會加速 risk-off。\n\n【Pre-market Opportunities】\n🎯 AMZN — Blue Origin 破紀錄發射 + 144 枚 New Glenn 綁定，太空資產獨立於 AI capex 嘅敘事。今日可觀察資金有冇將 AMZN 由「AI capex 受害」重新定位做「太空龍頭」。係 risk-off 中少數有正向 catalyst 嘅 mega-cap。\n🎯 TXN — 工業營收 +40%，半導體需求擴闊至 AI 以外。若 AI miss 拖累板塊，TXN 係受惠於「非 AI 需求」嘅對沖品種。\n⚠️ NVDA/AVGO/ORCL — OpenAI miss 令 AI capex 敘事被質疑，但 AVGO 12/9 業績先係真正 demand 訊號。今晚唔好急接刀，等 NFP + AVGO 清場。\n⚠️ BTC-USD / IBIT — 兩年低位 $50K，量子恐慌轉向 Satoshi 錢包。去槓桿未完，唔好撈底。\n🔥 MEME/量子 L1 — Algorand +40%、Starknet +44% 係崩跌 tape 中唯一強勢，但 flow-driven，Viper 應該盯實而唔係追高。\n\n【未來一個月業績重點】\n本週：12/8 SNPS ($82B)、AZO ($51B)；12/9 AVGO ($1625B) 🎯 + ADBE ($87B) 🎯；12/10 COST ($483B)。\n下週：12/14 ORCL ($324B) 🎯；12/17 MU ($815B) 🎯 + ACN ($157B) 🎯 + NKE ($53B) 🎯。\n重點：AVGO 12/9 係 AI 半導體本季第一個重磅業績 — 直接驗證「AI capex 有冇裂」。ADBE 同晚報告，軟件端 AI 需求。ORCL 12/14 係雲/AI infra 嘅訊號。MU 12/17 記憶體定價 = 半導體週期溫度計。呢個 earnings calendar 疊住 FOMC + CPI，波動會放大。\n\n【My Take】\n整體 bias：Bearish（短期）。OpenAI 營收 miss 被市場當成整個 AI capex cycle 嘅判決，但真正需求訊號係 hyperscaler capex（MSFT/GOOGL/AMZN/META），仲未裂 — 呢個係 overreaction。問題係 timing：NFP 今晚 + FOMC 下週 + 鷹派 Fed = risk 冇 bid。Contrarian setup 正在形成，但我唔會喺 NFP 前接 AI-capex 跌浪。\n今日最緊要睇實：21:30 NFP。若 NFP 大幅 miss（<50K）會加速 risk-off 並提高 Fed 鴿派機率，反而可能係 AI 龍頭嘅撈底窗口；若 NFP 持平或超預期，鷹派 Fed + AI miss 雙殺，繼續觀望。\n改變 thesis 嘅訊號：AVGO 12/9 業績若 datacenter/AI 指引仍強勁 → AI capex 敘事反彈，轉 bullish。若指引轉弱 → AI capex 見頂確認，全面轉防守。",
+      "risks": [
+        "AI capex 敘事遭質疑",
+        "加密資產去槓桿未完",
+        "NFP 大幅 miss 加速 risk-off"
+      ],
+      "my_take": "Bearish（短期）。OpenAI 營收 miss 被過度解讀成 AI capex 見頂，但真正需求訊號（hyperscaler capex）未裂。Timing 差：NFP 今晚 + FOMC 下週 + 鷹派 Fed = risk 冇 bid。等 NFP 清場先考慮接 AI 跌浪；AVGO 12/9 業績係改寫 thesis 嘅關鍵。量子抗性 L1 係崩跌 tape 中唯一相對強勢，Viper 盯實而唔係追高。"
     }
   ],
   "news_curator": [
