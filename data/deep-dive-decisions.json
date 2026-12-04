@@ -1,4 +1,75 @@
 {
-  "decisions": [],
-  "last_synced": "2026-11-28T12:13:54.069673+08:00"
+  "decisions": [
+    {
+      "ticker": "MU",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "記憶體上行週期 + HBM 需求，17% FCF yield，12/17 業績催化。係 AI 供應鏈少數有真實 FCF 同結構性需求（HBM）嘅「賣鏟」標的，唔係純 sentiment。上週深潛確認 61% 營收來自 compute 相關。",
+      "source": "🎯 機會"
+    },
+    {
+      "ticker": "AMZN",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "太空資產重估（破紀錄 120 發射 + Blue Origin 144 枚 New Glenn 綁定）+ AI 生產力套件新 TAM。多元化業務喺 AI selloff 中提供防守，太空敘事獨立於 AI capex，係 risk-off 中少數有正向 catalyst 嘅 mega-cap。",
+      "source": "🎯 機會"
+    },
+    {
+      "ticker": "NVDA",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "本週絕對主角。政治/法律風險（Warren 重罪指控、DOJ 傳票、Trump 政府入股疑慮、S&P 降級觀察）vs 深度回調（$150 vs $243 高位，-38%）+ Data Center 佔 90% 基本面強勁。等 FOMC 12/9 + 政治塵埃落定先判斷 buy the dip。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "SNOW",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "AI 數據基建「賣鏟」贏家（Q3 產品營收 +45%、上調全年指引、Azure deal 擴展），係 CRM/C3.ai 被 AI 顛覆嘅鮮明對照。但高估值喺鷹派 Fed（10Y>5%）下 multiple 收縮風險，且業績後已 +10% pop。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "GOOGL",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "AI 反彈龍頭（+7.4%），hyperscaler capex 係真正 demand 訊號（仍未裂）。但 Fed minutes 點名 AI 基建債務為最顯著脆弱點，高估值 growth 喺加息環境最受壓，雙向賭注。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "GLD",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "金礦 M&A 升溫（Gold Fields $28B 收購 Northern Star、Elliott 逼談判）+ 避險 vs 5% 實質利率壓制金價（-2.98% 抹去反彈）。二元賭注：FOMC 若意外偏鴿會劇烈反彈，否則續弱。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "MSTR",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "BTC 跌穿 Saylor 平均買入價 -15.5%，量子恐慌 + 加息雙殺。槓桿倉位若 BTC 再跌可能觸發強制平倉形成負反饋，hidden tail risk，冇 near-term catalyst。",
+      "source": "⚠️ 風險"
+    },
+    {
+      "ticker": "CRM",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "AI 顛覆 SaaS 最強確認（Q4 指引遜、股價 -10~13%、分析師集體下調目標價）。「被取代」而唔係「賣鏟」，AI 蠶食 SaaS 係結構性 narrative，唔好接飛刀。",
+      "source": "⚠️ 風險"
+    },
+    {
+      "ticker": "USO",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "Hormuz 地緣溢價 vs Rystad 2027 年 500 萬桶/日過剩。地緣溢價結構性死咗，市場 trade 過剩而唔係戰爭，USO 較高位 -20%，追高要小心。",
+      "source": "⚠️ 風險"
+    },
+    {
+      "ticker": "CRWD",
+      "status": "deep_dive",
+      "updated_at": "2026-12-04",
+      "reasoning": "NSA post-quantum mandate 引爆結構性 cyber spending（銀行 multibillion overhaul）。量子恐慌嘅真正受益者係 cyber/quantum 而唔係 crypto，結構性 catalyst 而非一次性反彈。",
+      "source": "🎯 機會"
+    }
+  ],
+  "last_synced": "2026-12-05T06:02:11.170215+08:00"
 }

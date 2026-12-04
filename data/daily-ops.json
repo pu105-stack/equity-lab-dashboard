@@ -5865,6 +5865,38 @@
         "NFP 大幅 miss 加速 risk-off"
       ],
       "my_take": "Bearish（短期）。OpenAI 營收 miss 被過度解讀成 AI capex 見頂，但真正需求訊號（hyperscaler capex）未裂。Timing 差：NFP 今晚 + FOMC 下週 + 鷹派 Fed = risk 冇 bid。等 NFP 清場先考慮接 AI 跌浪；AVGO 12/9 業績係改寫 thesis 嘅關鍵。量子抗性 L1 係崩跌 tape 中唯一相對強勢，Viper 盯實而唔係追高。"
+    },
+    {
+      "pipeline": "每週篩選",
+      "date": "2026-12-05",
+      "time": "06:02 HKT",
+      "status": "success",
+      "market_direction": "Bearish — OpenAI miss + 鷹派 Fed（10Y>5%）+ 加密量子恐慌，risk-off 但結構分化（cyber/太空/記憶體相對強勢）",
+      "opportunities": [
+        "🎯 機會 MU: 記憶體上行週期 + HBM 需求，17% FCF yield，12/17 業績催化。係 AI 供應鏈少數有真實 FCF 同結構性需求（HBM）嘅「賣鏟」標的，唔係純 sentiment。上週深潛確認 61% 營收來自 compute 相關。",
+        "🎯 機會 AMZN: 太空資產重估（破紀錄 120 發射 + Blue Origin 144 枚 New Glenn 綁定）+ AI 生產力套件新 TAM。多元化業務喺 AI selloff 中提供防守，太空敘事獨立於 AI capex，係 risk-off 中少數有正向 catalyst 嘅 mega-cap。",
+        "🎯 機會 CRWD: NSA post-quantum mandate 引爆結構性 cyber spending（銀行 multibillion overhaul）。量子恐慌嘅真正受益者係 cyber/quantum 而唔係 crypto，結構性 catalyst 而非一次性反彈。"
+      ],
+      "watches": [
+        "📡 值得關注 NVDA: 本週絕對主角。政治/法律風險（Warren 重罪指控、DOJ 傳票、Trump 政府入股疑慮、S&P 降級觀察）vs 深度回調（$150 vs $243 高位，-38%）+ Data Center 佔 90% 基本面強勁。等 FOMC 12/9 + 政治塵埃落定先判斷 buy the dip。",
+        "📡 值得關注 SNOW: AI 數據基建「賣鏟」贏家（Q3 產品營收 +45%、上調全年指引、Azure deal 擴展），係 CRM/C3.ai 被 AI 顛覆嘅鮮明對照。但高估值喺鷹派 Fed（10Y>5%）下 multiple 收縮風險，且業績後已 +10% pop。",
+        "📡 值得關注 GOOGL: AI 反彈龍頭（+7.4%），hyperscaler capex 係真正 demand 訊號（仍未裂）。但 Fed minutes 點名 AI 基建債務為最顯著脆弱點，高估值 growth 喺加息環境最受壓，雙向賭注。",
+        "📡 值得關注 GLD: 金礦 M&A 升溫（Gold Fields $28B 收購 Northern Star、Elliott 逼談判）+ 避險 vs 5% 實質利率壓制金價（-2.98% 抹去反彈）。二元賭注：FOMC 若意外偏鴿會劇烈反彈，否則續弱。"
+      ],
+      "risks": [
+        "⚠️ 風險 MSTR: BTC 跌穿 Saylor 平均買入價 -15.5%，量子恐慌 + 加息雙殺。槓桿倉位若 BTC 再跌可能觸發強制平倉形成負反饋，hidden tail risk，冇 near-term catalyst。",
+        "⚠️ 風險 CRM: AI 顛覆 SaaS 最強確認（Q4 指引遜、股價 -10~13%、分析師集體下調目標價）。「被取代」而唔係「賣鏟」，AI 蠶食 SaaS 係結構性 narrative，唔好接飛刀。",
+        "⚠️ 風險 USO: Hormuz 地緣溢價 vs Rystad 2027 年 500 萬桶/日過剩。地緣溢價結構性死咗，市場 trade 過剩而唔係戰爭，USO 較高位 -20%，追高要小心。"
+      ],
+      "analysis": "每週篩選 — 2026-12-05\n\n## 宏觀背景\n鷹派 Fed 主導：市場由「減息」轉「加息」定價，10Y 突破 5%，FOMC 12/9 料加 25bp，CPI 12/10（3.9% YoY）。Fed minutes 首度點名 AI 基建債務為最顯著脆弱點。OpenAI Q4 營收 miss ~20% 引爆 AI selloff，但真正需求訊號（hyperscaler capex）未裂。加密量子恐慌 + 兩年低位。\n\n## 🎯 機會\n- MU — 記憶體上行週期 + HBM 需求，17% FCF yield，12/17 業績催化。係 AI 供應鏈少數有真實 FCF 同結構性需求（HBM）嘅「賣鏟」標的，唔係純 sentiment。上週深潛確認 61% 營收來自 compute 相關。（催化：12/17 業績 + HBM 記憶體週期）\n- AMZN — 太空資產重估（破紀錄 120 發射 + Blue Origin 144 枚 New Glenn 綁定）+ AI 生產力套件新 TAM。多元化業務喺 AI selloff 中提供防守，太空敘事獨立於 AI capex，係 risk-off 中少數有正向 catalyst 嘅 mega-cap。（催化：Blue Origin 144 枚 New Glenn + 120 發射紀錄）\n- CRWD — NSA post-quantum mandate 引爆結構性 cyber spending（銀行 multibillion overhaul）。量子恐慌嘅真正受益者係 cyber/quantum 而唔係 crypto，結構性 catalyst 而非一次性反彈。（催化：NSA 量子指引 + 銀行 cyber overhaul）\n\n## 📡 值得關注\n- NVDA — 本週絕對主角。政治/法律風險（Warren 重罪指控、DOJ 傳票、Trump 政府入股疑慮、S&P 降級觀察）vs 深度回調（$150 vs $243 高位，-38%）+ Data Center 佔 90% 基本面強勁。等 FOMC 12/9 + 政治塵埃落定先判斷 buy the dip。（催化：FOMC 12/9 + 政治塵埃落定）\n- SNOW — AI 數據基建「賣鏟」贏家（Q3 產品營收 +45%、上調全年指引、Azure deal 擴展），係 CRM/C3.ai 被 AI 顛覆嘅鮮明對照。但高估值喺鷹派 Fed（10Y>5%）下 multiple 收縮風險，且業績後已 +10% pop。（催化：Azure deal 擴展 + 全年指引上調）\n- GOOGL — AI 反彈龍頭（+7.4%），hyperscaler capex 係真正 demand 訊號（仍未裂）。但 Fed minutes 點名 AI 基建債務為最顯著脆弱點，高估值 growth 喺加息環境最受壓，雙向賭注。（催化：hyperscaler capex 需求訊號）\n- GLD — 金礦 M&A 升溫（Gold Fields $28B 收購 Northern Star、Elliott 逼談判）+ 避險 vs 5% 實質利率壓制金價（-2.98% 抹去反彈）。二元賭注：FOMC 若意外偏鴿會劇烈反彈，否則續弱。（催化：Gold Fields $28B 收購 + 12/9 FOMC）\n\n## ⚠️ 風險\n- MSTR — BTC 跌穿 Saylor 平均買入價 -15.5%，量子恐慌 + 加息雙殺。槓桿倉位若 BTC 再跌可能觸發強制平倉形成負反饋，hidden tail risk，冇 near-term catalyst。（催化：BTC 量子恐慌 + Saylor 槓桿強平）\n- CRM — AI 顛覆 SaaS 最強確認（Q4 指引遜、股價 -10~13%、分析師集體下調目標價）。「被取代」而唔係「賣鏟」，AI 蠶食 SaaS 係結構性 narrative，唔好接飛刀。（催化：AI 顛覆 SaaS + 分析師下調 PT）\n- USO — Hormuz 地緣溢價 vs Rystad 2027 年 500 萬桶/日過剩。地緣溢價結構性死咗，市場 trade 過剩而唔係戰爭，USO 較高位 -20%，追高要小心。（催化：Rystad 2027 過剩 + Hormuz 溢價消退）",
+      "my_take": "宏觀主軸係鷹派 Fed + 10Y>5% 壓制所有高估值 long-duration 資產（AI/semis/SaaS/crypto）。本週真正 structural 機會唔喺 AI 龍頭，而喺三個有獨立催化嘅板塊：記憶體（MU，真 FCF + HBM）、太空（AMZN，獨立於 AI capex）、網絡安全（CRWD，NSA mandate）。AI trade 本身正「去偽存真」——資金由概念轉向有真實營收嘅公司（SNOW/MRVL vs CRM/C3.ai）。NVDA 係最大二元賭注：政治風險 vs -38% 深度回調，等 FOMC 12/9 塵埃落定先動手。兩大 hidden tail risk 要避開：MSTR 槓桿強平 + USO 地緣溢價死咗。Timing 結論：NFP 今晚 + FOMC 下週 = risk 冇 bid，保持防守，等 12/9 決策落地先加 risk。",
+      "focus": [
+        "記憶體: MU",
+        "太空: AMZN",
+        "網絡安全/量子: CRWD",
+        "AI 半導體: NVDA",
+        "AI 數據基建: SNOW"
+      ]
     }
   ],
   "news_curator": [
