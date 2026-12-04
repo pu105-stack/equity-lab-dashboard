@@ -5780,6 +5780,65 @@
         "比特幣量子恐慌若持續 → 流動性連鎖清算波及風險資產"
       ],
       "my_take": "鷹派 Fed repricing（10Y>5%、加息定價）係 regime 級別嘅主軸，喺 Dec 8-9 FOMC 前 duration 敏感資產（AI/半導體/SaaS/加密）持續跑輸，防守（Healthcare/Industrials/黃金）相對強勢。反轉 trigger：NFP 明日若大幅 miss（90K vs 165K）可壓抑加息 narrative；AI trade 開始分化（SNOW 賣鏟 vs CRM 被取代）。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-04",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 分化但科技反彈：量子恐慌轉向（crypto 崩 vs cyber/quantum 爆升），Nasdaq 靠 chip rally 反彈，NVDA 政治壓力升溫，Fed 受 Trump 政治施壓（FOMC 12/9 + NFP 明日）",
+      "headlines": [
+        "[RECENT] NVDA: Warren 指控 Huang「向國會撒謊=重罪」+ Trump 支持調查",
+        "[RECENT] 網絡安全: NSA 量子警告引爆 cyber(CRWD/PANW) + quantum(RGTI/IonQ) 資金輪動",
+        "[RECENT] BTC/MSTR: Strategy 跌穿平均買入價 -15%，量子 fix 排 Jan 2027",
+        "[NEW] MACRO: Trump 與 Warsh 通電話 + 轟 Fed「inflation yips」",
+        "[NEW] MU: 17% FCF yield + 業績將至",
+        "[NEW] DASH: DoorDash-Instacart 被指違法"
+      ],
+      "opportunities": [
+        "網絡安全 CRWD/PANW/S: NSA 量子警告 = 結構性 cyber spending catalyst，Banks 亦準備 multibillion cyber overhaul",
+        "MU: 17% FCF yield，記憶體上行週期 + 業績 catalyst 將至"
+      ],
+      "analysis": "量子恐慌係本輪 US session 單一最大主題，但市場反應分三路：crypto 崩（BTC -12%、MSTR -15% 跌穿平均買入價）、cyber 爆升（CRWD/PANW/S）、quantum-computing 爆升（RGTI/IonQ）。呢個係資金輪動而唔係單向 risk-off。NVDA 聽證會後 Warren 升級到「重罪」指控 + Trump 支持調查，政治風險未散。Fed 層面 Trump 公開施壓 Warsh 減息，NFP 明日 + FOMC 12/9 係 macro 焦點。",
+      "risks": [
+        "NVDA 政治/監管風險持續升溫（Warren felony 指控、DOJ 傳票、chip smuggling probe）",
+        "Strategy (MSTR) 槓桿倉位 + 量子恐慌 = 強制平倉風險",
+        "Fed 政治化：Trump 公開施壓 Warsh，獨立性受挑戰"
+      ],
+      "my_take": "量子恐慌係 narrative trigger 多過技術漏洞（Binance/Bitcoin Core 都話無即時威脅），但佢成功將資金由 crypto 趕去 cyber/quantum 兩個「抗量子」主題。真正 structural 機會係 cyber spending（NSA mandate + 銀行 overhaul）同 quantum-computing 基建，而唔係接 crypto 飛刀。MSTR 跌穿平均買入價係危險信號——如果 BTC 再跌，Saylor 嘅槓桿倉位可能觸發強制平倉，形成負反饋。NVDA 政治風險係最大不確定性，但 $150 相對 $243 高位已大幅回調，等塵埃落定先諗。",
+      "key_takeaways": [
+        "量子恐慌 = 資金輪動（crypto→cyber/quantum），唔係單向 risk-off",
+        "MSTR 跌穿 Saylor 平均買入價，槓桿平倉風險係 hidden tail risk",
+        "NVDA 政治風險升級（Warren 重罪指控 + Trump 調查）",
+        "Fed 政治化：Trump 施壓 Warsh，NFP 明日 + FOMC 12/9"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-04",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "主題輪動（crypto→cyber/quantum），大盤平但內部 dispersion 極大",
+      "headlines": [
+        "Warren 指控 Huang 向國會撒謊＝重罪，NVDA 守住 $150",
+        "NSA 量子警告引爆 cyber/quantum 輪動（HACK +9.8%）",
+        "MSTR -15.5% 跌穿 Saylor 平均買入價，BTC -12%",
+        "Trump-Warsh 通話，FOMC 前政治施壓",
+        "MU 17% FCF yield + 記憶體上行週期"
+      ],
+      "opportunities": [
+        "CRWD/PANW/HACK: NSA post-quantum mandate 結構性 cyber spending",
+        "MU: 17% FCF yield + 業績 catalyst",
+        "RGTI/IONQ: 量子高 beta，超買等 pullback"
+      ],
+      "analysis": "# 🌙 Evening Review — 2026年12月4日（回顧12月3日美股）\n\n## 📰 今日重頭條\n\n1. **[Guardian] Elizabeth Warren 指控 Jensen Huang「向國會撒謊＝重罪」** — 參議員炮轟後 NVDA 由低位 $146 反彈收 $150.57（-0.76%）。政治風險未散，但跌勢已喘定。（NC ✅）\n2. **[CNBC] NSA 量子警告引爆 cyber + quantum 資金輪動** — CRWD/PANW 爆升，RGTI/IONQ 跳漲。結構性 catalyst，非一次性。（NC ✅）\n3. **[CNBC] Strategy (MSTR) 跌穿 Saylor 平均買入價 -15.5%，Bitcoin -12%** — 槓桿平倉風險係 hidden tail risk。（NC ✅）\n4. **[CNBC/NYT] Trump 與 Warsh 通電話 + 轟 Fed「inflation yips」** — FOMC 前政治施壓升溫。（NC ✅）\n5. **[Investing] SentinelOne Q3 爆升：record margins + ARR** — cyber SaaS 受惠量子主題。（NC ✅）\n6. **[Investing] DoorDash-Instacart 合併被參院民主黨指「違法」** — 反壟斷風險升溫。（NC ✅）\n7. **[Seeking Alpha] Micron：17% FCF yield + 業績將至** — 記憶體上行週期。（NC ✅）\n8. **[Investing] Samsara Q3 ARR 破 $2.3B、DocuSign record margins** — SaaS 業績分化延續。（raw 補強）\n9. **[TradingView] Top picks 2027: PANW/HACK/SOXX** — 機構背書 cyber/semis theme。（raw-only）\n10. **[Investing] Guidewire beat 但盤後跌、Veeva beat 但下滑** — SaaS growth mix 隱憂。（raw-only）\n\n## 📊 Market Recap\n\nSPY +0.04%（平）、QQQ +0.89%（科技反彈）、DIA -0.17%。VIX 18.46 仍低 — 有序輪動，唔係恐慌。\n\n但呢個「平」字好誤導 — 內部 dispersion 極大：\n- **贏家：** Cyber（HACK +9.8%）、半導體（SOXX +4.4%）、科技（XLK +1.8%）、材料（+1.2%）、工業（+0.8%）\n- **輸家：** 通訊服務（-1.75%）、能源（-1.27%）、金融（-1.07%）、醫療（-0.72%）\n\n**關鍵逆轉：** Morning Scan 今日嘅「防守輪動」thesis 錯咗。噚日 Healthcare/Industrials/Consumer Defensive 領漲，今日 Healthcare 反而 -0.72%，科技/半導體/cyber 反攻。市場唔係 risk-off，而係 **crypto → cyber/quantum 嘅主題內部輪動**。\n\n10Y Treasury 5.07%（噚日 4.85%）、2Y 4.86% — 鷹派 repricing 冇緩和，仲喺升。呢個 macro 壓力仍壓住高估值資產，但今日科技靠主題 momentum 頂住咗。\n\n## 🔥 Notable Movers\n\n**爆升（catalyst 明確）：**\n- IONQ +20.3%、RGTI +16.1% — 量子計算，NSA post-quantum mandate 直接受益\n- PANW +14.2%、CRWD +13.5% — cyber，結構性 spending catalyst\n- SOXL +13.1%、SOXX +4.4% — 半導體反彈\n- MU +5.8% — 記憶體上行週期 + 業績將至\n\n**暴跌：**\n- MSTR -15.5% — 跌穿 Saylor 平均買入價，槓桿平倉風險\n- SNOW -5.1%、CRM -4.9% — 高估值 SaaS 持續被沽\n\n**點評：** 爆升全部有明確 catalyst（NSA mandate / 記憶體週期），唔係 microcap 妖股。呢個係真 theme，唔係 noise。\n\n## 📰 News That Mattered\n\n**今日 confirmed catalysts：**\n1. **NSA 量子警告** → cyber/quantum 資金輪動（結構性）\n2. **NVDA 聽證會** → Warren 指控升級，政治風險\n3. **Trump-Warsh 通話** → Fed 獨立性受挑戰，FOMC 前施壓\n\n**NC calls 回顧：**\n- ✅ NSA cyber/quantum WATCH — 中晒，CRWD/PANW/IONQ/RGTI 全部爆升\n- ✅ MSTR/BTC 槓桿風險 WATCH — MSTR -15.5% 跌穿平均買入價，驗證咗\n- ✅ MU 17% FCF yield WATCH — MU +5.8%，資金開始流入記憶體\n- ⚠️ NVDA 政治風險 — 守住 $150、由低位反彈，未爆但壓力仍在\n- ⚠️ DASH 反壟斷 — 只跌 -0.66%，市場未有大反應\n\n**NC 漏咗（raw 先見到）：**\n- TradingView「Top picks 2027 PANW/HACK/SOXX」— 機構背書 cyber/semis theme 嘅訊號\n- SaaS 分化更深：Samsara ARR $2.3B、DocuSign record margins vs Guidewire/Veeva beat 但跌\n\n## 🎯 Opportunities Carry Forward\n\n1. **Cyber security（結構性首選）** — CRWD/PANW/HACK/SOXX。NSA post-quantum mandate + 銀行 multibillion cyber overhaul 係多年 spending cycle，唔係一日行情。HACK +9.8% 但估值仍合理（vs 量子股已超買）。\n2. **MU（業績 catalyst）** — 17% FCF yield + AI HBM 需求 + 記憶體上行週期，業績將至。今日 +5.8% 確認資金開始流入。\n3. **Quantum computing（高 beta momentum）** — RGTI/IONQ 已 +16~20%，短線超買，唔好追高，等 pullback。\n4. **半導體反彈** — SOXX +4.4%、SOXL +13%，但 NVDA 政治風險係 overhang，唔好全面看多。\n\n## ⚠️ Risks / Watchlist\n\n**今晚（macro_calendar.json）：**\n- 🔴 09:30pm HKT — Non Farm Payrolls（Nov）+ 失業率（forecast 90K vs prev 165K）— 今晚最重要\n- 🔴 11:00pm HKT — Michigan Consumer Sentiment Prel\n- 🟡 09:30pm HKT — Average Hourly Earnings MoM/YoY\n\n**NFP 係今晚 swing factor：** 若大幅 miss（90K vs 165K）→ 可壓抑加息 narrative，利好高估值科技；若強 → 鷹派 repricing 加劇，AI/半導體再受壓。\n\n**下週 FOMC Dec 8-9（SEP dot plot + press conference）** — 真正 regime 定調。Trump 施壓 + Warsh 鷹派，市場已 price in 加息。塵埃落定前 duration 敏感資產難有大行情。\n\n**Overnight risk：**\n- MSTR/BTC 槓桿平倉 — 若 BTC 再跌，Saylor 倉位可能強制平倉，負反饋\n- NVDA 政治風險 — Warren 指控升級，若有實質法律後果，半導體連鎖下挫\n\n## 💡 My Take\n\n今日最關鍵嘅 insight 唔係「科技反彈」，而係市場搵到一個 **新主題 leadership（cyber/quantum）去承接 crypto 流出嘅資金**。Morning Scan 嘅「防守輪動」thesis 今日被推翻 — 市場係做主題輪動，唔係全面 risk-off。\n\n真正 structural 機會係 cyber spending（NSA mandate + 銀行 overhaul），量子股係高 beta 但已超買，crypto 飛刀唔好接。\n\n明日 bias：**neutral-to-cautious**。cyber theme 有 momentum，但今晚 NFP + 下週 FOMC 係 macro gate，鷹派 repricing（10Y 5.07%）未緩和，高估值科技隨時再受壓。NFP 大幅 miss 先係 risk-on 嘅反轉 trigger。",
+      "risks": [
+        "NFP 今晚 09:30pm HKT（forecast 90K vs 165K）— 若強鷹派加劇",
+        "FOMC Dec 8-9（SEP+presser）— regime 定調",
+        "MSTR/BTC 槓桿平倉負反饋風險",
+        "NVDA 政治風險連鎖半導體"
+      ],
+      "my_take": "今日市場做咗 crypto→cyber/quantum 主題輪動，Morning Scan 嘅「防守輪動」thesis 被推翻。Cyber spending 係結構性機會（NSA mandate + 銀行 overhaul），量子股已超買。NFP 今晚 + FOMC 下週係 macro gate，10Y 5.07% 鷹派 repricing 未緩和。"
     }
   ],
   "news_curator": [
