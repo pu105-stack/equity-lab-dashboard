@@ -20,16 +20,25 @@ export async function getStaticProps({ params }) {
   return { props: { day, prev, next } }
 }
 
-// 重要地點 bold + 可點擊聚焦地圖
+// 通用字（唔應該單獨 highlight）
+const GENERIC_ZH = new Set(['機場', '碼頭', '超市', '民宿', '餐廳', '莊園', '市場', '公墓', '書店', '森林', '公園', '玫瑰園', '起點', '鎮中心', '觀景台', '巴士站', '巴士總站', '大冰川'])
+
+// 重要地點 bold + 可點擊聚焦地圖（只 match 具體景點/住宿，唔 match 國家/地區名）
 function highlightPoints(text, points, onFocus) {
   if (!text) return null
   if (!points || !points.length) return text
   const termToIdx = {}
   const terms = []
   points.forEach((p, idx) => {
-    const add = (t) => { if (t && t.length >= 3 && !termToIdx[t]) { termToIdx[t] = idx; terms.push(t) } }
-    add(p.name)
-    p.name.split(/[\s,，()（）/、]+/).forEach(add)
+    const clean = (p.name || '').replace(/[（(][^）)]*[）)]/g, '').trim()
+    const add = (t) => {
+      t = (t || '').trim()
+      if (t.length >= 2 && !GENERIC_ZH.has(t) && !termToIdx[t]) { termToIdx[t] = idx; terms.push(t) }
+    }
+    add(clean)
+    // 中文 run (2+ 字) + 英文多字詞組（唔拆散做單字）
+    const runs = clean.match(/[\u4e00-\u9fff]{2,}|[A-Za-zÀ-ÿ]+(?:[ .'’][A-Za-zÀ-ÿ]+)*/g) || []
+    runs.forEach(add)
   })
   if (!terms.length) return text
   terms.sort((a, b) => b.length - a.length)
@@ -156,7 +165,7 @@ export default function DayDetail({ day, prev, next }) {
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
       </Head>
       <div className="sa-page">
-        <div className="sa-day-top" style={{ background: day.color }}>
+        <div className="sa-day-top" style={{ backgroundColor: day.color, backgroundImage: `linear-gradient(rgba(0,0,0,.52), rgba(0,0,0,.42)), url('${day.hero}')`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
           <Link href="/sa-trip-plan" className="sa-back">← 返回總覽</Link>
           <div className="sa-day-top-inner">
             <div className="sa-day-top-date">{shortDate(day.date)} <span>{dayOfWeek(day.date)}</span></div>
