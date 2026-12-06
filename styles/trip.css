@@ -73,3 +73,19 @@
 /* ===== 貨幣 ===== */
 .sa-cur { display:flex; gap:8px; flex-wrap:wrap; padding:0 16px 8px; }
 .sa-cur-item { font-size:.85rem; background:#f1f5f9; padding:5px 12px; border-radius:20px; }
+
+/* ===== 每日地圖仔 ===== */
+.sa-map-mini { height:220px; min-height:180px; margin:12px 14px 0; border-radius:14px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+
+/* ===== 重要地點 bold + 點擊 ===== */
+.pt { color:#1d4ed8; cursor:pointer; border-bottom:1px dashed #93c5fd; }
+.pt:hover { background:#dbeafe; }
+.sa-pt-list { display:flex; gap:8px; flex-wrap:wrap; padding:0 16px 14px; }
+.sa-pt-chip { font-size:.85rem; font-weight:600; color:#1f2937; background:#f1f5f9; border:1px solid #e5e7eb; border-radius:20px; padding:6px 12px; cursor:pointer; display:inline-flex; align-items:center; gap:6px; }
+.sa-pt-chip a { text-decoration:none; font-size:.9rem; }
+.sa-pt-chip:hover { background:#e0e7ff; border-color:#c7d2fe; }
+
+/* ===== Remark textarea ===== */
+.sa-remark { width:100%; min-height:90px; border:1px solid #e5e7eb; border-radius:10px; padding:12px; font-size:.92rem; font-family:inherit; line-height:1.6; resize:vertical; box-sizing:border-box; margin:0 0 14px; }
+.sa-remark:focus { outline:none; border-color:#93c5fd; box-shadow:0 0 0 3px rgba(147,197,253,.2); }
+.sa-remark-hint { font-size:.72rem; color:#9ca3af; font-weight:500; margin-left:6px; }

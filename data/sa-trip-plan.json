@@ -23,7 +23,14 @@
       "links": [
         "https://www.turkishairlines.com"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "香港國際機場 HKG",
+          "lat": 22.308,
+          "lng": 113.918
+        }
+      ]
     },
     {
       "day": "0.5",
@@ -44,7 +51,19 @@
       "links": [
         "https://www.voegol.com.br"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "伊斯坦堡機場 IST",
+          "lat": 41.261,
+          "lng": 28.742
+        },
+        {
+          "name": "聖保羅 GRU 機場",
+          "lat": -23.436,
+          "lng": -46.473
+        }
+      ]
     },
     {
       "day": "1",
@@ -66,7 +85,29 @@
         "https://tickets.cataratasdoiguacu.com.br",
         "https://iguazufalls.travel/foz-do-iguacu-transfers/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "伊瓜蘇機場 IGU",
+          "lat": -25.596,
+          "lng": -54.487
+        },
+        {
+          "name": "Hotel Colonial Iguaçu",
+          "lat": -25.52,
+          "lng": -54.588
+        },
+        {
+          "name": "伊瓜蘇瀑布（巴西側）",
+          "lat": -25.695,
+          "lng": -54.437
+        },
+        {
+          "name": "Flora Apartments（阿根廷）",
+          "lat": -25.599,
+          "lng": -54.572
+        }
+      ]
     },
     {
       "day": "2",
@@ -88,7 +129,24 @@
         "https://ventaweb.apn.gob.ar/reserva/IGR",
         "https://tickets.iguazujungle.com/en/reserva"
       ],
-      "notes": "Terminal de Ómnibus (Puerto Iguazú 巴士站)"
+      "notes": "Terminal de Ómnibus (Puerto Iguazú 巴士站)",
+      "points": [
+        {
+          "name": "魔鬼咽喉 Garganta del Diablo",
+          "lat": -25.691,
+          "lng": -54.445
+        },
+        {
+          "name": "Estación Cataratas",
+          "lat": -25.683,
+          "lng": -54.447
+        },
+        {
+          "name": "IGR 機場",
+          "lat": -25.737,
+          "lng": -54.473
+        }
+      ]
     },
     {
       "day": "3",
@@ -109,7 +167,24 @@
       "links": [
         "https://www.aerolineas.com.ar"
       ],
-      "notes": "— (Rest & W-Trek supply preparations)\n接驳： 从 El Calafate 飞抵 FTE 机场后，门口有 Ves Patagonia 的小巴，可以直接把你送到上述任何一家酒店，非常方便。"
+      "notes": "— (Rest & W-Trek supply preparations)\n接驳： 从 El Calafate 飞抵 FTE 机场后，门口有 Ves Patagonia 的小巴，可以直接把你送到上述任何一家酒店，非常方便。",
+      "points": [
+        {
+          "name": "El Calafate 機場 FTE",
+          "lat": -50.28,
+          "lng": -72.054
+        },
+        {
+          "name": "Calafate Hostel",
+          "lat": -50.337,
+          "lng": -72.276
+        },
+        {
+          "name": "La Anónima 超市",
+          "lat": -50.34,
+          "lng": -72.26
+        }
+      ]
     },
     {
       "day": "4",
@@ -131,7 +206,19 @@
         "https://ventaweb.apn.gob.ar/reserva/FTE",
         "https://hieloyaventura.com/en/excursiones/minitrekking"
       ],
-      "notes": "DON`T FORGET TO BRING\n1.Warm and, preferably, water-proof clothes.\n2.Lunch box and water for the whole day.\n3.Buy your ticket to Parque Nacional Los Glaciares in their website"
+      "notes": "DON`T FORGET TO BRING\n1.Warm and, preferably, water-proof clothes.\n2.Lunch box and water for the whole day.\n3.Buy your ticket to Parque Nacional Los Glaciares in their website",
+      "points": [
+        {
+          "name": "Perito Moreno 大冰川",
+          "lat": -50.49,
+          "lng": -73.052
+        },
+        {
+          "name": "Puerto Bajo de las Sombras 碼頭",
+          "lat": -50.475,
+          "lng": -72.998
+        }
+      ]
     },
     {
       "day": "5",
@@ -153,7 +240,24 @@
         "https://turismozaahj.co.cl/?lang=en",
         "https://www.vertice.travel/alojamiento/factoria-puerto-natales/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "El Calafate 巴士總站",
+          "lat": -50.337,
+          "lng": -72.276
+        },
+        {
+          "name": "Puerto Natales 巴士站",
+          "lat": -51.728,
+          "lng": -72.512
+        },
+        {
+          "name": "Hostal Andes Patagónicos",
+          "lat": -51.731,
+          "lng": -72.506
+        }
+      ]
     },
     {
       "day": "6",
@@ -174,7 +278,19 @@
       "links": [
         "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Laguna Amarga",
+          "lat": -50.985,
+          "lng": -72.792
+        },
+        {
+          "name": "Refugio Central",
+          "lat": -50.958,
+          "lng": -72.87
+        }
+      ]
     },
     {
       "day": "7",
@@ -195,7 +311,24 @@
       "links": [
         "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Refugio Central",
+          "lat": -50.958,
+          "lng": -72.87
+        },
+        {
+          "name": "Campamento Chileno",
+          "lat": -50.942,
+          "lng": -72.93
+        },
+        {
+          "name": "Mirador Base Torres",
+          "lat": -50.958,
+          "lng": -72.984
+        }
+      ]
     },
     {
       "day": "8",
@@ -216,7 +349,24 @@
       "links": [
         "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Refugio Central",
+          "lat": -50.958,
+          "lng": -72.87
+        },
+        {
+          "name": "Lago Nordenskjöld",
+          "lat": -51.04,
+          "lng": -73.01
+        },
+        {
+          "name": "Refugio Francés",
+          "lat": -51.028,
+          "lng": -73.033
+        }
+      ]
     },
     {
       "day": "9",
@@ -237,7 +387,24 @@
       "links": [
         "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Refugio Francés",
+          "lat": -51.028,
+          "lng": -73.033
+        },
+        {
+          "name": "Valle del Francés",
+          "lat": -51.018,
+          "lng": -73.048
+        },
+        {
+          "name": "Refugio Paine Grande",
+          "lat": -51.072,
+          "lng": -73.083
+        }
+      ]
     },
     {
       "day": "10",
@@ -258,7 +425,24 @@
       "links": [
         "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Refugio Paine Grande",
+          "lat": -51.072,
+          "lng": -73.083
+        },
+        {
+          "name": "Grey Glacier 觀景台",
+          "lat": -51.085,
+          "lng": -73.19
+        },
+        {
+          "name": "Pudeto 碼頭",
+          "lat": -51.125,
+          "lng": -72.98
+        }
+      ]
     },
     {
       "day": "11",
@@ -280,7 +464,19 @@
         "https://turismozaahj.co.cl/?lang=en",
         "https://www.plataforma10.com.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Puerto Natales 巴士站",
+          "lat": -51.728,
+          "lng": -72.512
+        },
+        {
+          "name": "Matices Hostel Terminal",
+          "lat": -50.337,
+          "lng": -72.276
+        }
+      ]
     },
     {
       "day": "12",
@@ -301,7 +497,19 @@
       "links": [
         "https://www.busbud.com"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "El Calafate 巴士總站",
+          "lat": -50.337,
+          "lng": -72.276
+        },
+        {
+          "name": "Rancho Grande Hostel",
+          "lat": -49.328,
+          "lng": -72.886
+        }
+      ]
     },
     {
       "day": "13",
@@ -322,7 +530,24 @@
       "links": [
         "https://elchalten.tur.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "El Chaltén 起點",
+          "lat": -49.328,
+          "lng": -72.886
+        },
+        {
+          "name": "Laguna Capri",
+          "lat": -49.292,
+          "lng": -72.942
+        },
+        {
+          "name": "Laguna de los Tres",
+          "lat": -49.268,
+          "lng": -73.0
+        }
+      ]
     },
     {
       "day": "14",
@@ -343,7 +568,19 @@
       "links": [
         "https://elchalten.tur.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "El Chaltén 起點",
+          "lat": -49.328,
+          "lng": -72.886
+        },
+        {
+          "name": "Laguna Torre",
+          "lat": -49.333,
+          "lng": -73.017
+        }
+      ]
     },
     {
       "day": "15",
@@ -364,7 +601,14 @@
       "links": [
         "https://elchalten.tur.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "El Chaltén 鎮中心",
+          "lat": -49.328,
+          "lng": -72.886
+        }
+      ]
     },
     {
       "day": "16",
@@ -386,7 +630,29 @@
         "https://www.busbud.com",
         "https://www.aerolineas.com.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "FTE 機場",
+          "lat": -50.28,
+          "lng": -72.054
+        },
+        {
+          "name": "USH 烏斯懷亞機場",
+          "lat": -54.843,
+          "lng": -68.296
+        },
+        {
+          "name": "Gente del Sur 民宿",
+          "lat": -54.803,
+          "lng": -68.302
+        },
+        {
+          "name": "El Viejo Marino 餐廳",
+          "lat": -54.812,
+          "lng": -68.3
+        }
+      ]
     },
     {
       "day": "17",
@@ -407,7 +673,24 @@
       "links": [
         "https://piratour.net/producto/descubriendo-el-canal-beagle/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Muelle Turístico 碼頭",
+          "lat": -54.805,
+          "lng": -68.296
+        },
+        {
+          "name": "Estancia Harberton 莊園",
+          "lat": -54.871,
+          "lng": -67.329
+        },
+        {
+          "name": "Isla Martillo 企鵝島",
+          "lat": -54.905,
+          "lng": -67.383
+        }
+      ]
     },
     {
       "day": "18",
@@ -428,7 +711,29 @@
       "links": [
         "https://www.aerolineas.com.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Martial Glacier 馬夏爾冰川",
+          "lat": -54.798,
+          "lng": -68.34
+        },
+        {
+          "name": "USH 機場",
+          "lat": -54.843,
+          "lng": -68.296
+        },
+        {
+          "name": "AEP 機場",
+          "lat": -34.559,
+          "lng": -58.416
+        },
+        {
+          "name": "Bulnes Eco Suites",
+          "lat": -34.589,
+          "lng": -58.411
+        }
+      ]
     },
     {
       "day": "19",
@@ -449,7 +754,24 @@
       "links": [
         "https://turismo.buenosaires.gob.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Plaza de Mayo 五月廣場",
+          "lat": -34.608,
+          "lng": -58.372
+        },
+        {
+          "name": "Café Tortoni",
+          "lat": -34.609,
+          "lng": -58.378
+        },
+        {
+          "name": "San Telmo 市場",
+          "lat": -34.62,
+          "lng": -58.371
+        }
+      ]
     },
     {
       "day": "20",
@@ -470,7 +792,24 @@
       "links": [
         "https://tangoporteno.com.ar/esp/"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "El Ateneo 雅典耀書店",
+          "lat": -34.596,
+          "lng": -58.394
+        },
+        {
+          "name": "Recoleta 公墓",
+          "lat": -34.588,
+          "lng": -58.393
+        },
+        {
+          "name": "La Boca Caminito",
+          "lat": -34.639,
+          "lng": -58.363
+        }
+      ]
     },
     {
       "day": "21",
@@ -491,7 +830,19 @@
       "links": [
         "https://turismo.buenosaires.gob.ar"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Puerto Madero 女人橋",
+          "lat": -34.606,
+          "lng": -58.364
+        },
+        {
+          "name": "Plaza Serrano",
+          "lat": -34.583,
+          "lng": -58.424
+        }
+      ]
     },
     {
       "day": "22",
@@ -512,7 +863,19 @@
       "links": [
         "https://www.turkishairlines.com"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "Bosques de Palermo 巴勒莫森林",
+          "lat": -34.572,
+          "lng": -58.419
+        },
+        {
+          "name": "EZE 機場",
+          "lat": -34.812,
+          "lng": -58.539
+        }
+      ]
     },
     {
       "day": "23",
@@ -531,7 +894,14 @@
       "remarks": "伊斯坦堡中轉停留 3 小時 20 分，注意登機閘口變更。",
       "toDo": "✅ 伊斯坦堡轉機中",
       "links": [],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "伊斯坦堡機場 IST",
+          "lat": 41.261,
+          "lng": 28.742
+        }
+      ]
     },
     {
       "day": "24",
@@ -552,7 +922,14 @@
       "links": [
         "https://www.hongkongairport.com"
       ],
-      "notes": ""
+      "notes": "",
+      "points": [
+        {
+          "name": "香港國際機場 HKG",
+          "lat": 22.308,
+          "lng": 113.918
+        }
+      ]
     }
   ]
 }
