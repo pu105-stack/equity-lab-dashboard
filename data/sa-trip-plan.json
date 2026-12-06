@@ -31,7 +31,14 @@
           "lng": 113.918
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg/1280px-HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg/1280px-HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg",
+      "flights": [
+        {
+          "code": "TK71",
+          "airline": "Turkish Airlines",
+          "route": "HKG → IST"
+        }
+      ]
     },
     {
       "day": "0.5",
@@ -65,7 +72,19 @@
           "lng": -46.473
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg/1280px-Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg/1280px-Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg",
+      "flights": [
+        {
+          "code": "TK15",
+          "airline": "Turkish Airlines",
+          "route": "IST → GRU"
+        },
+        {
+          "code": "G31182",
+          "airline": "GOL",
+          "route": "GRU → IGU"
+        }
+      ]
     },
     {
       "day": "1",
@@ -110,7 +129,8 @@
           "lng": -54.572
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg/1280px-00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg/1280px-00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg",
+      "flights": []
     },
     {
       "day": "2",
@@ -150,7 +170,14 @@
           "lng": -54.473
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg/1280px-00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg/1280px-00_1826_Iguazu_Falls_-_South_America%2C_Brazil.jpg",
+      "flights": [
+        {
+          "code": "AR1793",
+          "airline": "Aerolíneas Argentinas",
+          "route": "IGR → AEP"
+        }
+      ]
     },
     {
       "day": "3",
@@ -189,7 +216,14 @@
           "lng": -72.26
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Glacial_iceberg_in_Argentina.jpg/1280px-Glacial_iceberg_in_Argentina.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Glacial_iceberg_in_Argentina.jpg/1280px-Glacial_iceberg_in_Argentina.jpg",
+      "flights": [
+        {
+          "code": "AR1840",
+          "airline": "Aerolíneas Argentinas",
+          "route": "AEP → FTE"
+        }
+      ]
     },
     {
       "day": "4",
@@ -224,7 +258,8 @@
           "lng": -72.998
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Glacial_iceberg_in_Argentina.jpg/1280px-Glacial_iceberg_in_Argentina.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Glacial_iceberg_in_Argentina.jpg/1280px-Glacial_iceberg_in_Argentina.jpg",
+      "flights": []
     },
     {
       "day": "5",
@@ -264,7 +299,8 @@
           "lng": -72.506
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg/1280px-2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg/1280px-2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg",
+      "flights": []
     },
     {
       "day": "6",
@@ -298,7 +334,8 @@
           "lng": -72.87
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg",
+      "flights": []
     },
     {
       "day": "7",
@@ -337,7 +374,8 @@
           "lng": -72.984
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg",
+      "flights": []
     },
     {
       "day": "8",
@@ -376,7 +414,8 @@
           "lng": -73.033
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg",
+      "flights": []
     },
     {
       "day": "9",
@@ -415,7 +454,8 @@
           "lng": -73.083
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg",
+      "flights": []
     },
     {
       "day": "10",
@@ -454,7 +494,8 @@
           "lng": -72.98
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg",
+      "flights": []
     },
     {
       "day": "11",
@@ -489,7 +530,8 @@
           "lng": -72.276
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg/1280px-2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg/1280px-2019-03-12_01_CNS_PUERTO_NATALES_LSG-1617_%E2%80%93_Puerto_Natales%2C_Chile.jpg",
+      "flights": []
     },
     {
       "day": "12",
@@ -523,7 +565,8 @@
           "lng": -72.886
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg",
+      "flights": []
     },
     {
       "day": "13",
@@ -562,7 +605,8 @@
           "lng": -73.0
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg",
+      "flights": []
     },
     {
       "day": "14",
@@ -596,7 +640,8 @@
           "lng": -73.017
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg",
+      "flights": []
     },
     {
       "day": "15",
@@ -625,7 +670,8 @@
           "lng": -72.886
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg/1280px-Fitz_Roy%2C_Patagonia%2C_El_Chalten%2C_Argentina.jpg",
+      "flights": []
     },
     {
       "day": "16",
@@ -670,7 +716,14 @@
           "lng": -68.3
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg/1280px-Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg/1280px-Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg",
+      "flights": [
+        {
+          "code": "AR1896",
+          "airline": "Aerolíneas Argentinas",
+          "route": "FTE → USH"
+        }
+      ]
     },
     {
       "day": "17",
@@ -709,7 +762,8 @@
           "lng": -67.383
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg/1280px-Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg/1280px-Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg",
+      "flights": []
     },
     {
       "day": "18",
@@ -753,7 +807,14 @@
           "lng": -58.411
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg/1280px-Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg/1280px-Canal_Beagle%2C_Ushuaia%2C_Tierra_del_Fuego%2C_Argentina%2C_2026_%2828399%29.jpg",
+      "flights": [
+        {
+          "code": "AR1879",
+          "airline": "Aerolíneas Argentinas",
+          "route": "USH → AEP"
+        }
+      ]
     },
     {
       "day": "19",
@@ -792,7 +853,8 @@
           "lng": -58.371
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg",
+      "flights": []
     },
     {
       "day": "20",
@@ -831,7 +893,8 @@
           "lng": -58.363
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg",
+      "flights": []
     },
     {
       "day": "21",
@@ -865,7 +928,8 @@
           "lng": -58.424
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg",
+      "flights": []
     },
     {
       "day": "22",
@@ -899,7 +963,14 @@
           "lng": -58.539
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Buenos_Aires_-_Obelisco.jpg",
+      "flights": [
+        {
+          "code": "TK16",
+          "airline": "Turkish Airlines",
+          "route": "EZE → IST"
+        }
+      ]
     },
     {
       "day": "23",
@@ -926,7 +997,14 @@
           "lng": 28.742
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg/1280px-Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg/1280px-Istanbul_Airport%2C_Arnavutk%C3%B6y_%28P1090184%29.jpg",
+      "flights": [
+        {
+          "code": "TK70",
+          "airline": "Turkish Airlines",
+          "route": "IST → HKG"
+        }
+      ]
     },
     {
       "day": "24",
@@ -955,7 +1033,8 @@
           "lng": 113.918
         }
       ],
-      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg/1280px-HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg"
+      "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg/1280px-HONG_KONG_INTERNATIONAL_AIRPORT_%2810%29.jpg",
+      "flights": []
     }
   ]
 }

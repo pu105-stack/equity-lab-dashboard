@@ -180,6 +180,23 @@ export default function DayDetail({ day, prev, next }) {
           </div>
         </div>
 
+        {day.flights && day.flights.length > 0 && (
+          <div className="sa-flight-bar">
+            {day.flights.map((f, i) => (
+              <div key={i} className="sa-flight">
+                <div className="sa-flight-info">
+                  <b>✈️ {f.code}</b> <span className="sa-flight-airline">{f.airline}</span>
+                  <div className="sa-flight-route">{f.route}</div>
+                </div>
+                <div className="sa-flight-btns">
+                  <a href={`https://www.flightaware.com/live/flight/${f.code}`} target="_blank" rel="noopener noreferrer">FlightAware</a>
+                  <a href={`https://www.flightradar24.com/data/flights/${f.code.toLowerCase()}`} target="_blank" rel="noopener noreferrer">Radar24</a>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
         {points.length > 0 && (
           <div className="sa-map sa-map-mini" ref={mapEl} />
         )}
