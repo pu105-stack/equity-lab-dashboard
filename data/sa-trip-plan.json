@@ -3,823 +3,556 @@
   "subtitle": "南美之旅 · 巴西｜阿根廷｜智利巴塔哥尼亞",
   "startDate": "2026-12-09",
   "endDate": "2027-01-03",
-  "note": "",
   "days": [
     {
       "day": "0",
       "date": "2026-12-09",
-      "city": "Hong Kong",
       "label": "香港出發",
       "emoji": "✈️",
       "color": "#6b7280",
       "lat": 22.32,
       "lng": 114.17,
-      "stops": [
-        {
-          "time": "20:00",
-          "name": "香港國際機場 (HKG) Check-in",
-          "emoji": "🛄",
-          "note": "國際航班提前 3 小時到機場，行李直掛南美"
-        },
-        {
-          "time": "23:15",
-          "name": "土耳其航空 TK71 起飛",
-          "emoji": "✈️",
-          "note": "HKG ➡️ IST（伊斯坦堡）"
-        }
-      ]
+      "city": "Hong Kong (香港) 🇭🇰",
+      "transport": "✈️ Turkish Airlines TK71\n• 23:15 HKG ➡️ 06:10 IST (+1d)\n• Baggage checked through",
+      "accommodation": "✈️ Overnight in flight (TK71)",
+      "tour": "—",
+      "itinerary": "Hong Kong (HKG) - Foz do Iguaçu (IGU)\n9 December 2026 Wednesday\nEconomy Class (L)\n23:15 HKG ➡️ 2 Connecting flights:\nTK71 (IST) ➡️ TK15 (GRU) ➡️ G3 1182 (IGU)\nTotal journey duration: 1d 12h 15m",
+      "keyLocs": "Hong Kong International Airport (HKG)",
+      "remarks": "國際航班提前 3 小時抵達 HKG 機場辦理登機手續，行李直掛至南美。",
+      "toDo": "✅ 國際機票已預訂出票 (Turkish Airlines)",
+      "links": [
+        "https://www.turkishairlines.com"
+      ],
+      "notes": ""
     },
     {
       "day": "0.5",
       "date": "2026-12-10",
-      "city": "Istanbul / São Paulo",
       "label": "轉機日（伊斯坦堡 + 聖保羅）",
       "emoji": "✈️",
       "color": "#6b7280",
       "lat": 41.28,
       "lng": 28.98,
-      "stops": [
-        {
-          "time": "06:10",
-          "name": "抵伊斯坦堡 (IST)",
-          "emoji": "✈️",
-          "note": "轉機停留 3h45m"
-        },
-        {
-          "time": "09:55",
-          "name": "TK15 起飛 ➡️ 聖保羅 (GRU)",
-          "emoji": "✈️",
-          "note": "17:45 抵達"
-        },
-        {
-          "time": "21:50",
-          "name": "GOL G3 1182 起飛 ➡️ IGU",
-          "emoji": "✈️",
-          "note": "00:35 (+1d) 抵伊瓜蘇"
-        }
-      ]
+      "city": "In Flight / Transit (轉機) ✈️",
+      "transport": "✈️ Turkish Airlines TK15\n• 09:55 IST ➡️ 17:45 GRU (São Paulo)\n✈️ GOL G3 1182\n• 21:50 GRU ➡️ 23:40 IGU (Foz do Iguaçu, +1d)",
+      "accommodation": "✈️ Overnight in flight (TK15 / G3 1182)\n\n🏨 Hotel Colonial Iguaçu (Brazil) [1N] \n(overnight)\n• Status: Booked\n• Breakfast: Included (Yes)\n• Check-in: 14:00 (Late arrival 00:35) / Check-out: 12:00\n• Free cancel before 9 Dec",
+      "tour": "—",
+      "itinerary": "Transiting via Istanbul (IST) & São Paulo (GRU)\n• 06:10 Arrive IST, layover 3h 45m\n• 09:55 TK15 depart IST ➡️ 17:45 arrive GRU\n• 22:45 G3 1182 depart GRU ➡️ 00:35 (+1d) arrive IGU",
+      "keyLocs": "Istanbul Airport (IST), São Paulo–Guarulhos Airport (GRU)",
+      "remarks": "GRU 機場中轉需提取行李辦理巴西境內轉機手續並再次托運至 IGU。",
+      "toDo": "✅ 巴西境內機票已確認 (G3 1182)",
+      "links": [
+        "https://www.voegol.com.br"
+      ],
+      "notes": ""
     },
     {
       "day": "1",
       "date": "2026-12-11",
-      "city": "Foz do Iguaçu",
       "label": "伊瓜蘇（巴西側）",
       "emoji": "🌊",
       "color": "#16a34a",
       "lat": -25.52,
       "lng": -54.59,
-      "stops": [
-        {
-          "time": "00:35",
-          "name": "抵達 IGU 機場 → Hotel Colonial",
-          "emoji": "🚖",
-          "note": "的士約 10 分鐘"
-        },
-        {
-          "time": "09:30",
-          "name": "Cataratas 巴西側瀑布",
-          "emoji": "🌊",
-          "note": "魔鬼咽喉全景 + 最佳彩虹角度 (10:00-12:00)"
-        },
-        {
-          "time": "12:30",
-          "name": "專車跨境 → 阿根廷 Flora Apartments",
-          "emoji": "🚐",
-          "note": "約 1.5 小時"
-        },
-        {
-          "time": "20:00",
-          "name": "阿根廷特色晚餐",
-          "emoji": "🍽️",
-          "note": "阿根廷人習慣 20:00 後食晚餐"
-        }
-      ]
+      "city": "Foz do Iguaçu (巴西 🇧🇷) ➡️ Puerto Iguazú (阿根廷 🇦🇷)",
+      "transport": "🚖 00:35 Land IGU Airport ➡️ Taxi / Uber to Hotel Colonial Iguaçu (~10 mins)\n🚐 09:10 Private transfer to Brazil Falls (Cataratas)\n🚐 12:30 Private transfer across border to Flora Apartments (Puerto Iguazú, Argentina) [Booked]\nIguazu transfer order 013-729 \n\nDriving Team WhatsApp \n+55 45 99139 8008\n\nOther questions or emergencies write to info@iguazufalls.travel or communicate through WhatsApp +55 48 99990 9250",
+      "accommodation": "🏠 Jardin de Iguazú [Night 1/2]\n• Status: Booked (2 晚)\n• Breakfast: No (Equipped kitchen available)\n• Check-in: 14:00-20:00 / Check-out: 06:00-10:00\n• Pay at property before arrival",
+      "tour": "🎟️ Cataratas do Iguaçu (Brazil Side Entry Ticket)\n• Status: Completed",
+      "itinerary": "• 00:35 Land IGU Airport ➡️ Taxi to Hotel Colonial Iguaçu & rest\n• Breakfast at hotel next morning\n• 09:20 Pick-up service to Cataratas del Iguazú (Brazil side)\n• 09:30 Enter park: 欣賞魔鬼喉（Garganta del Diablo）全景與最佳彩虹角度 (10:00-12:00)\n• 12:30 午餐後專車跨境接送 (約 1.5h) 至阿根廷 Flora Apartments 入住休息\n• 20:00 阿根廷特色晚餐",
+      "keyLocs": "Foz do Iguaçu (IGU Airport, Hotel Colonial Iguaçu), Cataratas do Iguaçu (Brazil side), Flora Apartments (Puerto Iguazú, Argentina)",
+      "remarks": "巴西瀑布 10:00-12:00 太陽角度最適合觀賞阿根廷側全景，最易影到彩虹。阿根廷人習慣 20:00 後才吃晚餐。",
+      "toDo": "✅ Hotel Colonial 已訂; 私人包車跨境已訂; ⏳ 待辦: 11月官網買巴西瀑布門票",
+      "links": [
+        "https://tickets.cataratasdoiguacu.com.br",
+        "https://iguazufalls.travel/foz-do-iguacu-transfers/"
+      ],
+      "notes": ""
     },
     {
       "day": "2",
       "date": "2026-12-12",
-      "city": "Puerto Iguazú",
       "label": "伊瓜蘇（阿根廷側 + 衝瀑布）",
       "emoji": "💦",
       "color": "#16a34a",
       "lat": -25.6,
       "lng": -54.58,
-      "stops": [
-        {
-          "time": "08:00",
-          "name": "入園 → 魔鬼咽喉 (Garganta del Diablo)",
-          "emoji": "🌊",
-          "note": "搭第一班小火車，趁旅行團未到"
-        },
-        {
-          "time": "11:30",
-          "name": "La Gran Aventura 衝瀑布快艇",
-          "emoji": "🚤",
-          "note": "2 小時，必定由頭濕到腳"
-        },
-        {
-          "time": "14:30",
-          "name": "上環線 + 下環線步道",
-          "emoji": "🥾",
-          "note": "唔同角度俯瞰瀑布群"
-        },
-        {
-          "time": "21:25",
-          "name": "AR1793 飛布宜諾斯艾利斯",
-          "emoji": "✈️",
-          "note": "IGR ➡️ AEP，轉機 7h45m"
-        }
-      ]
+      "city": "Puerto Iguazú (阿根廷 🇦🇷)",
+      "transport": "🚗 Uber between Flora Apartments and Iguazú National Park (Argentina side)\n~taxi take half hours to the fall\n🚕 18:30 Uber to IGR Airport (Cataratas del Iguazú)\n✈️ Aerolíneas Argentinas AR1793\n• 21:25 IGR ➡️ 23:25 AEP (Buenos Aires)\n⏳ Transit at AEP: 7h 45m (Baggage checked through)",
+      "accommodation": "🏠 Jardin de Iguazú [Night 2/2]\n• Status: Booked (2 晚)\n• Breakfast: No (Equipped kitchen available)\n• Check-in: 14:00-20:00 / Check-out: 06:00-10:00\n• Pay at property before arrival",
+      "tour": "🎟️ Iguazú National Park (Argentina Side Entry Ticket) [已預訂門票]\n🚤 Iguazu Jungle: Gran Aventura Speedboat (衝瀑布快艇 + 雨林越野卡車) [已預訂快艇]",
+      "itinerary": "• 08:00：準時入園 ➡️ 搭第一班小火車直衝 魔鬼咽喉（Garganta del Diablo）（趁旅行團未到，影無人空景）。\n• 10:30：搭小火車返回 Central Station，步行前往 La Gran Aventura 集合點，換拖鞋、將波鞋同隨身物品入防水袋。\n• 11:30 – 13:30：參加 La Gran Aventura（約 2 小時，包雨林卡車導賞 + 衝瀑布）。   \n• 13:30 – 14:30：上岸換返乾衫/波鞋，喺園區餐廳食午餐休息。\n• 14:30 – 17:00：行 上環線（Upper Circuit） 同 下環線（Lower Circuit），從唔同角度俯瞰同平視瀑布群，完美收工！\n• 18:30 Uber 前往 IGR 機場，搭乘 AR1793 飛往布宜諾斯艾利斯 AEP 轉機\n\n• 前往 Sendero Yacaratiá 集合點，先坐 8 公里嘅敞篷越野卡車穿過導覽叢林，再喺碼頭換上衝鋒艇衝入瀑布！\n• 必備：穿著拖鞋/涼鞋，準備好防水袋（船家會發大袋放背包），必定會由頭濕到腳內褲！",
+      "keyLocs": "Sendero Verde, Estación Cataratas, Garganta del Diablo (魔鬼咽喉), Paseo Superior, Paseo Inferior, Sendero Yacaratiá, IGR Airport, AEP Airport",
+      "remarks": "衝瀑布必定濕透，必著涼鞋/拖鞋，帶備防水袋及乾淨替換衣物。出境阿根廷飛 Calafate，行李直掛。",
+      "toDo": "✅ Flora Apts 已訂; 阿根廷瀑布門票 & Gran Aventura 快艇已付款; 境內機票 AR1793 已出票",
+      "links": [
+        "https://ventaweb.apn.gob.ar/reserva/IGR",
+        "https://tickets.iguazujungle.com/en/reserva"
+      ],
+      "notes": "Terminal de Ómnibus (Puerto Iguazú 巴士站)"
     },
     {
       "day": "3",
       "date": "2026-12-13",
-      "city": "El Calafate",
       "label": "飛抵 El Calafate",
       "emoji": "✈️",
       "color": "#2563eb",
       "lat": -50.34,
       "lng": -72.28,
-      "stops": [
-        {
-          "time": "07:10",
-          "name": "AR1840 飛抵 El Calafate",
-          "emoji": "✈️",
-          "note": "AEP ➡️ FTE (10:30 到)"
-        },
-        {
-          "time": "11:00",
-          "name": "Calafate Hostel 入住 + 寄存大行李",
-          "emoji": "🏨",
-          "note": "W-Trek 大件行李寄存"
-        },
-        {
-          "time": "14:00",
-          "name": "La Anónima 超市補給",
-          "emoji": "🛒",
-          "note": "買 W-Trek 乾糧：堅果、能量棒、即食麵"
-        }
-      ]
+      "city": "Puerto Iguazú ➡️ El Calafate (阿根廷 🇦🇷)",
+      "transport": "✈️ Aerolíneas Argentinas AR1840\n• 07:10 AEP ➡️ 10:30 FTE (El Calafate)\nComandante Armando Tola International Airport\n🚐 Ves Patagonia Airport Shuttle / Taxi directly to Calafate Hostel\n\nBaggage checked through to FTE\n\n13dec: <AR1840> Buenos Aires - El Calafate <07:10-10:30am>\nDeparture 07:10 aM, \nArrival 10:30 am, FTE",
+      "accommodation": "🏨 Calafate Hostel (El Calafate) [Night 1/2]\n• Status: Booked (2 晚)\n• Breakfast: Included (Yes)\n• Check-in: 14:00 / Check-out: 10:00\n• Free cancellation by 6 Dec; luggage storage for W-Trek\n• dirección: 196 Calle Bonpland, 3370",
+      "tour": "N/A",
+      "itinerary": "• 05:10 AR1840 飛抵 El Calafate (08:30)\n• 機場門口搭 Ves Patagonia 小巴 / 的士直達 Calafate Hostel\n• 寄放 W-Trek 大件行李於青旅\n• 前往全鎮最大超市 \"La Anónima\" 採購 W-Trek 健行乾糧與補給品（堅果、能量棒、朱古力、即食麵）\n• 鎮上慢步休整，調整體能",
+      "keyLocs": "El Calafate Airport (FTE), Calafate Hostel (行李寄存點), La Anónima 超市 (購買 W-Trek 乾糧補給：堅果、即食麵、朱古力)\n\nbuy Lunch box and water for tmr mini ice trekking whole day",
+      "remarks": "大件行李寄存在 Calafate Hostel，只帶登山包入百內。La Anónima 超市買齊堅果、朱古力、能量棒。\n\n接驳： 从 El Calafate 飞抵 FTE 机场后，门口有 Ves Patagonia 的小巴，可以直接把你送到上述任何一家酒店，非常方便。",
+      "toDo": "✅ Calafate Hostel 已訂; 境內機票 AR1840 已出票; 🛒 待辦: La Anónima 超市買百內乾糧補給",
+      "links": [
+        "https://www.aerolineas.com.ar"
+      ],
+      "notes": "— (Rest & W-Trek supply preparations)\n接驳： 从 El Calafate 飞抵 FTE 机场后，门口有 Ves Patagonia 的小巴，可以直接把你送到上述任何一家酒店，非常方便。"
     },
     {
       "day": "4",
       "date": "2026-12-14",
-      "city": "Perito Moreno",
       "label": "佩里托莫雷諾大冰川",
       "emoji": "🧊",
       "color": "#2563eb",
       "lat": -50.48,
       "lng": -73.05,
-      "stops": [
-        {
-          "time": "08:30",
-          "name": "Hielo & Aventura 接送出發",
-          "emoji": "🚐",
-          "note": "於 Calafate Hostel 接"
-        },
-        {
-          "time": "10:00",
-          "name": "Mini Trekking 冰上徒步",
-          "emoji": "🧊",
-          "note": "穿冰爪踏足百萬年藍冰"
-        },
-        {
-          "time": "14:00",
-          "name": "觀景棧道 + 搭船巡航",
-          "emoji": "🚢",
-          "note": "全方位欣賞大冰川"
-        }
-      ]
+      "city": "El Calafate (阿根廷 🇦🇷)",
+      "transport": "🚐 Glacier Tour Transfer (Hielo & Aventura)\n• Hotel pick-up: ~TBC (Pick up at Calafate Hostel)\n• Tour start: 08:30 AM\n• Roundtrip transfer between Calafate Hostel and Perito Moreno Glacier included",
+      "accommodation": "🏨 Calafate Hostel (El Calafate) [Night 2/2]\n• Breakfast: Included (Yes)\n• Repack gear: leave large luggage at hostel, carry only trekking pack to Chile",
+      "tour": "🎟️ Los Glaciares National Park Entry Ticket [已預訂門票]\n🧊 Hielo & Aventura: Mini Trekking on Perito Moreno Glacier (冰上徒步) [已預訂冰上徒步]\n( On the day of the excursion, the pick up will pick you up\nby the hotel: CALAFATE HOSTEL)",
+      "itinerary": "• TBC-08:30 Calafate Hostel 接送出發\n• 參加 Hielo & Aventura: MINI TREKKING 佩里托莫雷諾大冰川 (Perito Moreno) 冰上徒步\n• 穿冰爪親身踏足百萬年藍冰世界，近距離感受冰川崩落震撼巨響\n• 下午搭船巡航並於觀景棧道全方位欣賞大冰川\n• 傍晚專車送回旅舍休息\n\nfeel free to reach out to Hielo & Aventura via\nWhatsApp up to 24 hours before the tour +5492966722215. The pickup time can take up to 40 minutes.",
+      "keyLocs": "Perito Moreno Glacier (大冰川), Puerto Bajo de las Sombras 碼頭, 冰上徒步路線",
+      "remarks": "冰上徒步需穿保暖防風外套、手套、太陽眼鏡。公園門票與 Mini trekking 均已付款確認。\nDON`T FORGET TO BRING\n1.Warm and, preferably, water-proof clothes.\n2.Lunch box and water for the whole day.\n3.Buy your ticket to Parque Nacional Los Glaciares in their website",
+      "toDo": "✅ 大冰川國家公園門票 & Hielo & Aventura 冰上徒步已付款",
+      "links": [
+        "https://ventaweb.apn.gob.ar/reserva/FTE",
+        "https://hieloyaventura.com/en/excursiones/minitrekking"
+      ],
+      "notes": "DON`T FORGET TO BRING\n1.Warm and, preferably, water-proof clothes.\n2.Lunch box and water for the whole day.\n3.Buy your ticket to Parque Nacional Los Glaciares in their website"
     },
     {
       "day": "5",
       "date": "2026-12-15",
-      "city": "Puerto Natales",
       "label": "跨境巴士 → 智利",
       "emoji": "🚌",
       "color": "#0d9488",
       "lat": -51.73,
       "lng": -72.51,
-      "stops": [
-        {
-          "time": "08:00",
-          "name": "跨境巴士 (Turismo Zaahj) 出發",
-          "emoji": "🚌",
-          "note": "El Calafate → Puerto Natales (5h30m)"
-        },
-        {
-          "time": "13:30",
-          "name": "抵 Puerto Natales + 入住",
-          "emoji": "🏨",
-          "note": "Hostal Andes Patagónicos"
-        },
-        {
-          "time": "15:00",
-          "name": "換匯 CLP + 租登山裝備 + 洗衫",
-          "emoji": "💵",
-          "note": "Cambios Gasic / Mili 用 USD 換披索"
-        }
-      ]
+      "city": "El Calafate ➡️ Puerto Natales (智利 🇨🇱)",
+      "transport": "🚌 Cross-border Bus (Turismo Zaahj)\n• Depart: 08:00 AM Terminal de Ómnibus (El Calafate) (5h30m)\n• Arrive: 13:30 PM Terminal Rodoviario (Puerto Natales)\n• Duration: 5h 30m (Directo por Cerro Castillo)\n• Status: Booked",
+      "accommodation": "🏨 Hostal Andes Patagónicos (Puerto Natales) [Night 1/1]\n• Status: Booked (1 晚)\n• Breakfast: Ask Host\n• Check-in: 15:00-21:00 / Check-out: 06:00-11:00\n• Free cancellation before 7 Dec; pay at property",
+      "tour": "— (Gear rental in Puerto Natales & town supplies) (if required)",
+      "itinerary": "• 08:00 搭乘跨境巴士 (Turismo Zaahj) 由 El Calafate 出發，穿越阿根廷/智利邊境 (Cerro Castillo)\n• 13:30 抵達智利 Puerto Natales Terminal Rodoviario\n• 入住 Hostal Andes Patagónicos\n• 鎮上換匯 (CLP)、租借/買登山裝備(if required, BUY GAS)\n• 前往 Lavandería 送洗衣服，採購進山新鮮水果與最後乾糧補給",
+      "keyLocs": "Terminal de Ómnibus (El Calafate), Terminal Rodoviario (Puerto Natales), Hostal Andes Patagónicos.\n🧺 洗衫點 1: Puerto Natales Lavandería (進山前將普通衣物送洗寄存);\n💵 換匯點: Cambios Gasic (Manuel Bulnes 692) / Cambios Mili (Blanco Encalada 266) 用 USD 換智利披索 (CLP)",
+      "remarks": "記得帶護照進行智利過境陸路海關手續，禁止攜帶未加工蔬果肉類入境智利。換匯推薦用美金。\n\n第一次洗衫：Puerto Natales（進山前 12/15）\n\n地點：Puerto Natales 鎮上有很多 Lavandería。\n\n原因：喺 Iguazu 同 El Calafate 換落嘅夏裝/普通衫，可以在入 W Trek 前一次過交畀小鎮嘅洗衫店洗乾淨，順便寄存在 Puerto Natales 嘅酒店，等行完山出嚟攞。",
+      "toDo": "✅ 跨境巴士已訂; Hostal Andes Patagónicos 已訂; 💵 待辦: 鎮上換智利披索 (CLP) & 買行山裝備(GAS CONTAINER)",
+      "links": [
+        "https://turismozaahj.co.cl/?lang=en",
+        "https://www.vertice.travel/alojamiento/factoria-puerto-natales/"
+      ],
+      "notes": ""
     },
     {
       "day": "6",
       "date": "2026-12-16",
-      "city": "Torres del Paine",
       "label": "W-Trek Day 1（進駐三塔營地）",
       "emoji": "🏔️",
       "color": "#7c3aed",
       "lat": -50.97,
       "lng": -72.87,
-      "stops": [
-        {
-          "time": "退房",
-          "name": "步行至 Puerto Natales 巴士總站",
-          "emoji": "🚶",
-          "note": "於 2 號窗攞 welcome kit"
-        },
-        {
-          "time": "13:00",
-          "name": "巴士 → Laguna Amarga",
-          "emoji": "🚌",
-          "note": "約 2 小時"
-        },
-        {
-          "time": "15:00",
-          "name": "Las Torres 接駁車 → Welcome Centre",
-          "emoji": "🚐",
-          "note": "約 15 分鐘"
-        },
-        {
-          "time": "17:00",
-          "name": "入住 Refugio Central",
-          "emoji": "🏕️",
-          "note": "山屋全板晚餐"
-        }
-      ]
+      "city": "Puerto Natales ➡️ Torres del Paine (智利 🇨🇱)",
+      "transport": "🚶 Check out hotel, walk 5 mins to Puerto Natales Bus Terminal\n🚌 Regular Bus to Torres del Paine Laguna Amarga (~2h, included in W-Trek package)\n🚐 Las Torres transfer shuttle van (~15 mins) to Welcome Centre / Refugio Central",
+      "accommodation": "🏕️ Las Torres W-Circuit: Refugio Central [Night 1/4]\n• Status: Booked Package (5D4N)\n• Board: Full Board Included (Breakfast, Packed Lunch, Dinner)\n• Lodging: Central Mountain Hostel",
+      "tour": "🏔️ Torres del Paine National Park Entry & W-Circuit Package Day 1 (Las Torres confirmed package)",
+      "itinerary": "【W-Trek Day 1: 三塔營地進駐】\n• 退房並步行 15-20 分鐘至巴士總站\nget our welcome kit at window no.2\nMeet at Puerto Natales Bus Station - Meet and Greet\n\n01:45\nTransfer between Puerto Natales Bus Station and Guardería Laguna Amarga - CONAF Administrative Headquarters\nCheck-in to Refugio Torre Central - Las Torres Patagonia\nBus Transfer between Guardería Laguna Amarga - CONAF Administrative Headquarters and Welcome Center Reserva Las Torres\n\n• 搭乘常規巴士前往百內國家公園 Laguna Amarga (約 2 小時)\n• 轉乘 Las Torres 接駁車 (~15 分鐘) 至 Welcome Centre\n• 入住 Central Mountain Hostel (Refugio Central) @1700\n• 享用山屋全板晚餐，熟悉營地環境，為明日三塔衝刺儲備體能",
+      "keyLocs": "Puerto Natales Bus Station, Laguna Amarga, Welcome Centre, Refugio Central.\n🧺 洗衫點 2: W-Trek 山屋手洗排汗快乾衣物 (掛室內 drying room，切忌棉質)",
+      "remarks": "百內天氣極多變，洋蔥式穿法，美麗諾羊毛 (Merino Wool) 著 2-3 日無異味。山屋包三餐全板。",
+      "toDo": "✅ Las Torres W-Trek 5D4N 套票已全額付款 (含三餐全板 + 門票 + 接駁 + 雙體渡輪)",
+      "links": [
+        "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
+      ],
+      "notes": ""
     },
     {
       "day": "7",
       "date": "2026-12-17",
-      "city": "Torres del Paine",
       "label": "W-Trek Day 2（挑戰百內三塔）",
       "emoji": "🥾",
       "color": "#7c3aed",
       "lat": -50.97,
       "lng": -72.87,
-      "stops": [
-        {
-          "time": "08:00",
-          "name": "出發 → Base Torres 三塔觀景台",
-          "emoji": "🥾",
-          "note": "來回 19.5km，8-10 小時"
-        },
-        {
-          "time": "途經",
-          "name": "Campamento Chileno",
-          "emoji": "⛺",
-          "note": "山毛櫸森林"
-        },
-        {
-          "time": "終點",
-          "name": "Mirador Base Torres 觀景台",
-          "emoji": "🏔️",
-          "note": "碎石坡登頂 + Box Lunch"
-        }
-      ]
+      "city": "Torres del Paine (智利 🇨🇱)",
+      "transport": "🥾 W-Trek Footpath: Roundtrip hike from Refugio Central to Base Torres lookout (Mirador Las Torres 三塔觀景台) [Full-day mountain trek]",
+      "accommodation": "🏕️ Las Torres W-Circuit: Refugio Central [Night 2/4]\n• Board: Full Board Included (Breakfast, Packed Lunch, Dinner)\n• Lodging: Central Mountain Hostel (Return after Base Torres hike)",
+      "tour": "🏔️ W-Circuit Day 2: Base Torres Hike (Mirador Las Torres 三塔觀景台) [Included in package]",
+      "itinerary": "【W-Trek Day 2: 挑戰百內三塔 Base Torres】\n• 17 Dec 2026 | Sector Central (Refugio Torre Central - Las Torres Patagonia)\n• 建議 08:00 AM 出發，出發前於山屋領取 Box Lunch（餐盒）\n• 建議僅背負小背包輕裝上山（只帶當日食物與水壺），大件行李可向 Refugio Central 查詢寄存服務\n• 健行前往 Base Las Torres（來回約 19.5 公里，需時約 8 至 10 小時）\n• 途經 Campamento Chileno，穿越山毛櫸森林，最後 1 公里陡峭巨石碎石坡攀登至 Mirador Base Torres 觀景台，享用 Box Lunch 並拍照\n• 原路折返 Sector Central，享用晚餐並入住 Central Mountain Hostel",
+      "keyLocs": "Refugio Central, Campamento Chileno, Mirador Base Torres (百內三塔觀景台)",
+      "remarks": "Mirador Las Torres 登頂來回約 19.5 公里（需時 8-10 小時），建議 08:00 AM 出發，出發前務必先領取 Box Lunch。建議向 Refugio Central 查詢行李寄存服務，只帶小背包裝食物與水壺輕裝上山；碎石坡風大需備防風外套與行山杖。",
+      "toDo": "✅ W-Trek Package Day 2 (Refugio Central)",
+      "links": [
+        "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
+      ],
+      "notes": ""
     },
     {
       "day": "8",
       "date": "2026-12-18",
-      "city": "Torres del Paine",
       "label": "W-Trek Day 3（湖畔至法國谷）",
       "emoji": "🏞️",
       "color": "#7c3aed",
       "lat": -51.02,
       "lng": -73.05,
-      "stops": [
-        {
-          "time": "08:00",
-          "name": "Nordenskjöld 湖畔徒步 → Francés",
-          "emoji": "🥾",
-          "note": "16.3km，4.5-6.5 小時"
-        },
-        {
-          "time": "沿途",
-          "name": "百內角峰 (Cuernos del Paine)",
-          "emoji": "🏔️",
-          "note": "碧藍湖面 + 角峰倒影"
-        },
-        {
-          "time": "抵達",
-          "name": "Refugio Francés 入住",
-          "emoji": "🏕️",
-          "note": "Welcome drink + 晚餐"
-        }
-      ]
+      "city": "Torres del Paine (智利 🇨🇱)",
+      "transport": "🥾 W-Trek Footpath: Point-to-point trek from Refugio Central along Nordenskjöld Lake to Sector Francés (湖畔步行至 Francés 營地)",
+      "accommodation": "🏕️ Las Torres W-Circuit: Refugio Francés [Night 3/4]\n• Board: Full Board Included (Breakfast, Packed Lunch, Dinner)\n• Lodging: Francés Mountain Hostel",
+      "tour": "🏔️ W-Circuit Day 3: Nordenskjöld Lake Trek to Sector Francés [Included in package]",
+      "itinerary": "【W-Trek Day 3: 湖畔健行至法國谷營地】\n• 18 Dec 2026 | Refugio Central ➡️  Sector Francés (Francés Mountain Hostel)\n• 建議 08:00 AM 出發，出發前於山屋領取 Box Lunch（餐盒）\n• 沿著 Nordenskjöld 湖畔棧道徒步前往 Cuernos 或 Francés 營地，一路眺望百內角峰 (Cuernos del Paine) 與碧藍湖面美景（全長約 16.3 公里，需時約 4.5 至 6.5 小時）\n• 抵達 Cuernos 或 Francés 營地後享用迎賓飲品（Welcome drink）及晚餐\n• 入住 Francés Mountain Hostel（請務必於住宿憑證 Voucher 確認實際營地與住宿安排），享受山屋熱水淋浴休息",
+      "keyLocs": "Refugio Central, Lago Nordenskjöld 湖畔棧道, Refugio Francés",
+      "remarks": "建議 08:00 AM 出發，出發前務必先領取 Box Lunch（餐盒）。全程約 16.3 公里（需時 4.5–6.5 小時），湖畔路段風力強勁，沿途可欣賞 Nordenskjöld 湖藍綠色水面與角峰倒影；請於憑證 (Voucher) 確認當晚實際入住營地（Cuernos 或 Francés 營地）。",
+      "toDo": "✅ W-Trek Package Day 3 (Refugio Francés)",
+      "links": [
+        "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
+      ],
+      "notes": ""
     },
     {
       "day": "9",
       "date": "2026-12-19",
-      "city": "Torres del Paine",
       "label": "W-Trek Day 4（法國谷 + Paine Grande）",
       "emoji": "⛰️",
       "color": "#7c3aed",
       "lat": -51.07,
       "lng": -73.08,
-      "stops": [
-        {
-          "time": "07:30",
-          "name": "法國谷 (Valle del Francés) 觀景台",
-          "emoji": "🥾",
-          "note": "寄存大背包於 Campamento Italiano"
-        },
-        {
-          "time": "沿途",
-          "name": "Mirador Francés 冰川懸崖",
-          "emoji": "🧊",
-          "note": "360 度環繞 + 冰川崩落轟鳴"
-        },
-        {
-          "time": "抵達",
-          "name": "Refugio Paine Grande",
-          "emoji": "🏕️",
-          "note": "20.5km，8-10 小時"
-        }
-      ]
+      "city": "Torres del Paine (智利 🇨🇱)",
+      "transport": "🥾 W-Trek Footpath: Trek from Sector Francés through French Valley (Valle del Francés) to Refugio Paine Grande",
+      "accommodation": "🏕️ Las Torres W-Circuit: Refugio Paine Grande [Night 4/4]\n• Board: Full Board Included (Breakfast, Packed Lunch, Dinner)\n• Lodging: Paine Grande Mountain Hostel",
+      "tour": "🏔️ W-Circuit Day 4: French Valley (Valle del Francés) & Paine Grande [Included in package]",
+      "itinerary": "【W-Trek Day 4: 法國谷健行與 Paine Grande 住宿】\n• 19 Dec 2026 | Sector Francés ➡️ 法國谷 (Francés Valley) ➡️ Paine Grande Sector (Paine Grande Mountain Hostel)\n• 建議 07:30 AM 出發，出發前於山屋領取 Box Lunch（餐盒）\n• 將大背包寄存在 Campamento Italiano，輕裝深入法國谷觀景台 (Mirador Francés / Frances Valley Lookout)，360 度環繞冰川懸崖，聆聽冰川崩落轟鳴\n• 下山取回背包後繼續健行前往 Paine Grande（全長約 20.5 公里，需時約 8 至 10 小時）\n• 抵達 Paine Grande Sector 後享用迎賓飲品（Welcome drink）及晚餐\n• 入住 Paine Grande Mountain Hostel，欣賞 Pehoé 湖畔夕陽與山屋休息",
+      "keyLocs": "Refugio Francés, Campamento Italiano, Mirador Británico, Valle del Francés (法國谷), Refugio Paine Grande",
+      "remarks": "建議 07:30 AM 出發，出發前務必先領取 Box Lunch（餐盒）。全程約 20.5 公里（需時 8–10 小時），法國谷為百內精華，雙面雪山與懸掛冰川轟鳴震撼，需注意體能分配；抵達 Paine Grande Sector 後包含迎賓飲品（Welcome drink）、晚餐及 Paine Grande Mountain Hostel 住宿。",
+      "toDo": "✅ W-Trek Package Day 4 (Refugio Paine Grande)",
+      "links": [
+        "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
+      ],
+      "notes": ""
     },
     {
       "day": "10",
       "date": "2026-12-20",
-      "city": "Torres del Paine",
       "label": "W-Trek Day 5（格雷冰川 + 歸航）",
       "emoji": "🧊",
       "color": "#7c3aed",
       "lat": -50.97,
       "lng": -73.08,
-      "stops": [
-        {
-          "time": "出發",
-          "name": "Grey Glacier 觀景台來回",
-          "emoji": "🥾",
-          "note": "來回 23km，約 9 小時"
-        },
-        {
-          "time": "18:00",
-          "name": "抵 Pehoé Catamaran Pier",
-          "emoji": "⛴️",
-          "note": "先到先上，18:40 開船"
-        },
-        {
-          "time": "22:00",
-          "name": "返抵 Puerto Natales",
-          "emoji": "🚌",
-          "note": "取回寄存大行李"
-        }
-      ]
+      "city": "Torres del Paine ➡️ Puerto Natales (智利 🇨🇱)",
+      "transport": "🥾 Hike from Paine Grande to Grey Glacier lookout point & return\n⛴️ 18:40 Pehoé Lake Catamarán from Sector Paine Grande to Muelle Pudeto / Pudeto Pier (~19:00 drop off, ~35 mins)\n🚌 19:15 Bus Transfer from Pudeto Pier parking lot to Puerto Natales Bus Station (~22:00 drop off)\n🚶 Walk / Taxi to Hostal Andes Patagónicos",
+      "accommodation": "🏨 Hostal Andes Patagónicos (Puerto Natales) [Night 1/1]\n• Status: Booked (1 晚)\n• Breakfast: Ask Host\n• Check-in: 14:00-23:00 / Check-out: 06:30-11:00\n• Free cancellation before 13 Dec; pay at property",
+      "tour": "🏔️ W-Circuit Day 5: Grey Glacier Lookout & Pehoé Lake Catamarán [Included in package]",
+      "itinerary": "【W-Trek Day 5: GREY 冰川與凱旋歸航】\n• 20 Dec 2026 | Check-out from Refugio Paine Grande，出發前領取 Box Lunch（餐盒）\n• 健行前先向 Refugio Paine Grande 查詢寄存行李的價格、條件與名額\n• 健行前往格雷冰川觀景台 (Grey Viewpoint / Paine Grande，來回約 23 公里，需時約 9 小時)，遠眺灰色巨型冰川與浮冰\n• 18:00 (6:00 PM) 前務必抵達 Pehoé Catamaran Pier（非山屋）排隊登船（先到先上）\n• 18:40 搭乘雙體客輪 (Catamarán) 由 Sector Paine Grande 前往 Muelle Pudeto / Pudeto Pier（航程約 35 分鐘，約 19:00–19:15 抵達）\n• 步行至 Pudeto 停車場搭乘 19:15 巴士返回 Puerto Natales 巴士總站（約 22:00 抵達）\n• 入住 Hostal Andes Patagónicos，取回寄存大行李與洗淨衣物",
+      "keyLocs": "Refugio Paine Grande, Lago Grey, Mirador Glaciar Grey, Pudeto 碼頭 (搭雙體渡輪), Puerto Natales Terminal Rodoviario, Hostal Andes Patagónicos (取回寄存衣物)",
+      "remarks": "• 必備憑證 (Vouchers)：Catamaran ticket (Paine Grande Pier / Pudeto Pier) + Bus ticket (Pudeto parking sector / Puerto Natales)。\n• 出發前務必先領取 Box Lunch（餐盒），並向 Refugio Paine Grande 查詢行李寄存價格、條件及名額。\n• 留意時間：需於 18:00 (6:00 PM) 前抵達 Pehoé Catamaran Pier（非山屋）排隊，登船採先到先上制；船於 18:40 開出（約 35 分鐘），抵達 Pudeto 碼頭後步行至停車場搭 19:15 巴士（約 22:00 返抵 Puerto Natales）。",
+      "toDo": "✅ Hostal Andes Patagónicos 已訂",
+      "links": [
+        "https://lastorres.com/en/hikking-circuits/w-circuit-5d-4n/"
+      ],
+      "notes": ""
     },
     {
       "day": "11",
       "date": "2026-12-21",
-      "city": "El Calafate",
       "label": "跨境巴士返阿根廷",
       "emoji": "🚌",
       "color": "#2563eb",
       "lat": -50.34,
       "lng": -72.28,
-      "stops": [
-        {
-          "time": "上午",
-          "name": "Puerto Natales 鎮中心漫步",
-          "emoji": "🚶",
-          "note": "海濱打卡黑頸天鵝 + 買紀念品"
-        },
-        {
-          "time": "15:00",
-          "name": "跨境巴士返 El Calafate",
-          "emoji": "🚌",
-          "note": "5h30m，20:30 到"
-        },
-        {
-          "time": "20:30",
-          "name": "入住 Matices Hostel Terminal",
-          "emoji": "🏨",
-          "note": "巴士站旁步行 3 分鐘"
-        }
-      ]
+      "city": "Puerto Natales ➡️ El Calafate (阿根廷 🇦🇷)",
+      "transport": "🚌 Cross-border Bus (Turismo Zaahj)\n• Depart: 15:00 Terminal Rodoviario (Puerto Natales)\n• Arrive: 20:30 Terminal de Ómnibus (El Calafate)\n• Duration: 5h 30m\n• Status: Booked\n🚶 Walk 3 mins to Matices Hostel Terminal",
+      "accommodation": "🏨 Matices Hostel Terminal (El Calafate) [Night 1/1]\n• Status: Booked (1 晚)\n• Breakfast: Included (Yes)\n• Check-in: 14:00-23:30 / Check-out: 07:00-10:00\n• Right next to bus terminal",
+      "tour": "— (Transit from Puerto Natales back to El Calafate)",
+      "itinerary": "• 睡到自然醒，悠閒享用早餐\n• Puerto Natales 鎮中心漫步採購紀念品、海濱散步打卡黑頸天鵝\n• 15:00 搭乘跨境巴士 (Turismo Zaahj) 啟程返回阿根廷 El Calafate\n• 20:30 抵達 El Calafate Terminal de Ómnibus\n• 步行 3 分鐘入住旁邊的 Matices Hostel Terminal，早點休息\n\n喺 Puerto Natales 嘅找換店（Casas de Cambio）\n如果你手頭上有 美金（USD）現金 或未用完嘅 阿根廷披索（ARS），去到 Puerto Natales 鎮中心可以去找換店換智利披索：\n\n熱門找換店：\n\nCambios Gasic（地址：Manuel Bulnes 692）\n\nCambios Mili（地址：Blanco Encalada 266）\n\n建議：用 美金 換 CLP 嘅匯率通常比用阿根廷披索好。",
+      "keyLocs": "Hostal Andes Patagónicos, Terminal Rodoviario Puerto Natales, Terminal de Ómnibus El Calafate, Matices Hostel Terminal",
+      "remarks": "智利回阿根廷陸路過境，預留車程。Matices Hostel 就在巴士總站旁，出入極方便。",
+      "toDo": "✅ 跨境巴士已訂; Matices Hostel Terminal 已訂",
+      "links": [
+        "https://turismozaahj.co.cl/?lang=en",
+        "https://www.plataforma10.com.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "12",
       "date": "2026-12-22",
-      "city": "El Chaltén",
       "label": "前往世界徒步之都",
       "emoji": "🚌",
       "color": "#16a34a",
       "lat": -49.33,
       "lng": -72.89,
-      "stops": [
-        {
-          "time": "10:00",
-          "name": "巴士 El Calafate → El Chaltén",
-          "emoji": "🚌",
-          "note": "3 小時"
-        },
-        {
-          "time": "13:00",
-          "name": "入住 Rancho Grande Hostel",
-          "emoji": "🏨",
-          "note": "24h 餐廳"
-        },
-        {
-          "time": "下午",
-          "name": "送洗排汗衣 + 查天氣預報",
-          "emoji": "🧺",
-          "note": "查 Fitz Roy 天氣彈性調整"
-        }
-      ]
+      "city": "El Calafate ➡️ El Chaltén (阿根廷 🇦🇷)",
+      "transport": "🚌 Intercity Bus (Busbud)\n• Depart: 10:00 Terminal El Calafate\n• Arrive: 13:00 Terminal El Chaltén\n• Duration: 3h\n• Status: Booked\n🚶 Walk from El Chaltén bus terminal to Rancho Grande Hostel",
+      "accommodation": "🏨 Rancho Grande Hostel y Restaurante 24 hs. (El Chaltén) [Night 1/4]\n• Status: Booked (4 晚)\n• Breakfast: Included (Yes)\n• Check-in: 14:00 / Check-out: 10:00\n• Pay at property; 24h restaurant on-site",
+      "tour": "— (Transit from El Calafate to El Chaltén & trail prep)",
+      "itinerary": "• 10:00 由 El Calafate 巴士總站搭乘 Intercity Bus 前往阿根廷世界徒步之都——El Chaltén (約 3 小時)\n• 13:00 抵達 El Chaltén 巴士站，步行至 Rancho Grande Hostel 入住\n• 將積累的登山排汗衣送去 Lavandería 洗衣店\n• 查閱遊客中心最新路況與天氣預報，購買明日長途徒步乾糧補給\n• 晚上於 Rancho Grande 24 小時餐廳或鎮上精釀啤酒館享用美食",
+      "keyLocs": "Terminal de Ómnibus El Calafate, Terminal de Ómnibus El Chaltén, Rancho Grande Hostel.\n🧺 洗衫點 3: El Chaltén Lavandería (剛行完 W-Trek 送洗排汗衣物，翌日取)",
+      "remarks": "抵達世界徒步之都 El Chaltén，放低行李送洗，查閱未來幾天 Fitz Roy 天氣預報彈性調整徒步日。",
+      "toDo": "✅ 巴士已訂; Rancho Grande Hostel 已訂 4 晚; 🧺 待辦: 鎮上送洗排汗衣物",
+      "links": [
+        "https://www.busbud.com"
+      ],
+      "notes": ""
     },
     {
       "day": "13",
       "date": "2026-12-23",
-      "city": "El Chaltén",
       "label": "Fitz Roy 終極挑戰",
       "emoji": "🥾",
       "color": "#16a34a",
       "lat": -49.27,
       "lng": -73.0,
-      "stops": [
-        {
-          "time": "06:30",
-          "name": "出發 → Laguna de los Tres",
-          "emoji": "🥾",
-          "note": "往返 22km，8-10 小時"
-        },
-        {
-          "time": "途經",
-          "name": "Laguna Capri",
-          "emoji": "🏞️",
-          "note": "飽覽菲茨羅伊峰"
-        },
-        {
-          "time": "終點",
-          "name": "Fitz Roy 正前方三座冰川湖",
-          "emoji": "🏔️",
-          "note": "最後 1km「魔鬼坡」攀升 400m"
-        }
-      ]
+      "city": "El Chaltén (阿根廷 🇦🇷)",
+      "transport": "🥾 Footpath / Hiking: Self-guided day trek starting on foot from town to Laguna de los Tres / Mount Fitz Roy (往返 22km, 8-10h)",
+      "accommodation": "🏨 Rancho Grande Hostel (El Chaltén) [Night 2/4]\n• Breakfast: Included (Yes, 24h restaurant)",
+      "tour": "🥾 Self-guided Day Trek: Laguna de los Tres (Fitz Roy 菲茨羅伊峰)\n• Park Entry: Free / On-site\n• Self-guided",
+      "itinerary": "【Fitz Roy 菲茨羅伊峰終極挑戰：Laguna de los Tres】\n• 建議清晨 06:30-07:00 前出發 (或凌晨 03:30 衝日出金頂)\n• 往返約 22 公里，耗時約 8-10 小時\n• 前 9 公里平緩穿越森林與 Laguna Capri，飽覽菲茨羅伊峰英姿\n• 最後 1 公里「魔鬼坡」攀升 400 米陡峭碎石路\n• 登頂到達標誌性的三座冰川湖與巨型花崗岩尖峰 Fitz Roy 正前方\n• 下山返回小鎮，於精釀啤酒吧暢飲放鬆",
+      "keyLocs": "El Chaltén 鎮起點, Laguna Capri, Campamento Poincenot, 1km 魔鬼碎石坡, Laguna de los Tres, Mount Fitz Roy",
+      "remarks": "Laguna de los Tres 往返 22km (8-10h)，最後 1km 爬升 400m 碎石坡最考驗體力，建議 07:00 前出發。",
+      "toDo": "✅ 菲茨羅伊峰徒步 (免費進山，自主徒步)",
+      "links": [
+        "https://elchalten.tur.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "14",
       "date": "2026-12-24",
-      "city": "El Chaltén",
       "label": "Cerro Torre 輕健行",
       "emoji": "🏔️",
       "color": "#16a34a",
       "lat": -49.33,
       "lng": -73.02,
-      "stops": [
-        {
-          "time": "出發",
-          "name": "Laguna Torre 徒步",
-          "emoji": "🥾",
-          "note": "往返 18km，6-7 小時，坡度平緩"
-        },
-        {
-          "time": "終點",
-          "name": "Laguna Torre 浮冰湖",
-          "emoji": "🧊",
-          "note": "正對尖銳如針的托雷峰"
-        },
-        {
-          "time": "16:00",
-          "name": "返鎮 + 取回洗衣",
-          "emoji": "🧺",
-          "note": "放鬆下午茶"
-        }
-      ]
+      "city": "El Chaltén (阿根廷 🇦🇷)",
+      "transport": "🥾 Footpath / Hiking: Self-guided day trek starting on foot from town to Laguna Torre / Cerro Torre (往返 18km, 6-7h)",
+      "accommodation": "🏨 Rancho Grande Hostel (El Chaltén) [Night 3/4]\n• Breakfast: Included (Yes, 24h restaurant)",
+      "tour": "🥾 Self-guided Day Trek: Laguna Torre (Cerro Torre 托雷峰)\n• Park Entry: Free / On-site\n• Self-guided",
+      "itinerary": "【Cerro Torre 托雷峰輕健行：Laguna Torre】\n• 往返約 18 公里，耗時約 6-7 小時\n• 地形平緩舒適，起伏極小，沿著 Fitz Roy 河谷漫步\n• 抵達浮冰湖 Laguna Torre，正對尖銳如針的托雷峰與冰川漂浮冰塊\n• 下午 16:00 前返回小鎮，去 Lavandería 取回乾淨衣物，享受放鬆下午茶",
+      "keyLocs": "El Chaltén 鎮起點, Mirador Torre, Laguna Torre, Cerro Torre (浮冰湖畔)",
+      "remarks": "Laguna Torre 往返 18km (6-7h)，坡度平緩，作為恢復性徒步。",
+      "toDo": "✅ 托雷峰徒步 (免費進山，自主徒步)",
+      "links": [
+        "https://elchalten.tur.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "15",
       "date": "2026-12-25",
-      "city": "El Chaltén",
       "label": "聖誕休整日",
       "emoji": "☕",
       "color": "#16a34a",
       "lat": -49.33,
       "lng": -72.89,
-      "stops": [
-        {
-          "time": "自然醒",
-          "name": "木屋 Cafe + 手工甜點",
-          "emoji": "☕",
-          "note": "聖誕節慢活"
-        },
-        {
-          "time": "散步",
-          "name": "Mirador de los Cóndores 觀景台",
-          "emoji": "🌄",
-          "note": "眺望全鎮 + 群山全景"
-        },
-        {
-          "time": "整理",
-          "name": "準備明日飛烏斯懷亞",
-          "emoji": "🎒",
-          "note": "整理行裝"
-        }
-      ]
+      "city": "El Chaltén (阿根廷 🇦🇷)",
+      "transport": "🚶 Town walking around El Chaltén (Rest Day, no transit needed)",
+      "accommodation": "🏨 Rancho Grande Hostel (El Chaltén) [Night 4/4]\n• Breakfast: Included (Yes, 24h restaurant)",
+      "tour": "☕ Rest Day: El Chaltén craft breweries / cafés / easy viewpoints",
+      "itinerary": "【El Chaltén 悠閒休整日 (Rest Day)】\n• 睡到自然醒，在小鎮特色木屋 Cafe 喝咖啡、吃手工甜點\n• 散步至鎮邊的 Mirador de los Cóndores / Mirador de las Águilas 輕鬆眺望全鎮與群山全景\n• 整理所有行裝，準備明日飛往世界盡頭烏斯懷亞",
+      "keyLocs": "El Chaltén 鎮中心精釀啤酒吧、Cafe、裝備店、洗衣店取衣",
+      "remarks": "聖誕節當日好好休息，享受 Patagonia 小鎮慢活步調。",
+      "toDo": "✅ El Chaltén 休整放鬆",
+      "links": [
+        "https://elchalten.tur.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "16",
       "date": "2026-12-26",
-      "city": "Ushuaia",
       "label": "飛抵世界盡頭",
       "emoji": "✈️",
       "color": "#4f46e5",
       "lat": -54.8,
       "lng": -68.3,
-      "stops": [
-        {
-          "time": "10:00",
-          "name": "巴士 El Chaltén → FTE 機場",
-          "emoji": "🚌",
-          "note": "12:20 到"
-        },
-        {
-          "time": "16:30",
-          "name": "AR1896 飛烏斯懷亞 (USH)",
-          "emoji": "✈️",
-          "note": "17:50 抵達"
-        },
-        {
-          "time": "19:30",
-          "name": "El Viejo Marino 帝王蟹晚餐",
-          "emoji": "🦀",
-          "note": "排隊食現撈南極帝王蟹"
-        }
-      ]
+      "city": "El Chaltén ➡️ El Calafate ➡️ Ushuaia (阿根廷 🇦🇷)",
+      "transport": "🚌 Intercity Bus (Busbud)\n• Depart: 10:00 Terminal El Chaltén ➡️ Arrive: 12:20 FTE Airport (2h 20m) [Booked]\n✈️ Aerolíneas Argentinas AR1896\n• Depart: 16:30 FTE (El Calafate) ➡️ Arrive: 17:50 USH (Ushuaia) [Booked]\n🚕 15-min Taxi from USH airport into town to Gente del Sur 1.9km distance",
+      "accommodation": "🏨 Gente del Sur - Cinco Hermanos (Ushuaia) [Night 1/2]\n• Status: Booked & Paid (2 晚)\n• Breakfast: No\n• Check-in: 14:00 / Check-out: 10:00\n• Near Beagle Channel tourist port\n(airbnb whole flat)\ndirección: 1138 Avenida San Martín, 9410",
+      "tour": "🦀 Ushuaia Dinner: El Viejo Marino (Fresh King Crab 南極帝王蟹)",
+      "itinerary": "• 10:00 搭乘巴士由 El Chaltén 前往 El Calafate 機場 (FTE, 12:20 抵達)\n• 16:30 搭乘 AR1896 飛往世界最南端城市——烏斯懷亞 (USH, 17:50 抵達)\n• 15 分鐘的士抵達 Gente del Sur - Cinco Hermanos 入住\n• 烏斯懷亞 12 月底晚上 10 點多才日落，天色明亮無比\n• 19:30 直衝老字號海鮮餐廳 El Viejo Marino 排隊吃現撈清蒸南極帝王蟹 (Centolla)\n• 21:30 金黃色極地黃昏漫步海濱長廊，與 \"Ushuaia - Fin del Mundo\" 木地標牌合照\n• 超市買好明日企鵝一日團的外帶午餐三文治",
+      "keyLocs": "Terminal El Chaltén, FTE Airport, USH Airport, Gente del Sur - Cinco Hermanos, 老字號海鮮餐廳 El Viejo Marino (南極帝王蟹 Centolla), Ushuaia - Fin del Mundo 木地標牌",
+      "remarks": "晚上 10 點幾先落日。放低行李即衝老字號海鮮餐廳 El Viejo Marino 排隊吃帝王蟹。記得買定翌日一日團的午餐三文治。",
+      "toDo": "✅ 巴士已訂; 機票 AR1896 已出票; Gente del Sur 已訂; 🛒 待辦: 買 12/27 外帶三文治午餐",
+      "links": [
+        "https://www.busbud.com",
+        "https://www.aerolineas.com.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "17",
       "date": "2026-12-27",
-      "city": "Ushuaia",
       "label": "企鵝島 + 比格爾海峽",
       "emoji": "🐧",
       "color": "#4f46e5",
       "lat": -54.9,
       "lng": -67.4,
-      "stops": [
-        {
-          "time": "08:30",
-          "name": "Muelle Turístico 碼頭集合",
-          "emoji": "⛵",
-          "note": "PiraTour 全日團"
-        },
-        {
-          "time": "上午",
-          "name": "登陸 Isla Martillo 企鵝島",
-          "emoji": "🐧",
-          "note": "與麥哲倫/巴布亞企鵝同行 1 小時"
-        },
-        {
-          "time": "下午",
-          "name": "比格爾海峽巡航",
-          "emoji": "🌊",
-          "note": "海獅島 + 鳥島 + 紅白燈塔"
-        },
-        {
-          "time": "晚上",
-          "name": "Casimiro Biguá 烤小羔羊",
-          "emoji": "🍖",
-          "note": "慢火炭烤 + 阿根廷紅酒"
-        }
-      ]
+      "city": "Ushuaia (阿根廷 🇦🇷)",
+      "transport": "🚶 Walk from hostel to Muelle Turístico (Tourist Pier)\n⛵ PiraTour Excursion Transfer\n• 08:30 AM departure from pier to Estancia Harberton & Beagle Channel boat \n(16min walk from hostel to pickup point 1.2km) or taxi 5min",
+      "accommodation": "🏨 Gente del Sur - Cinco Hermanos (Ushuaia) [Night 2/2]\n• Breakfast: No",
+      "tour": "🐧 PiraTour 終極全日 Combo: Descubriendo el Canal Beagle & Isla Martillo 企鵝島登陸 [已確認預訂]\n• Beagle Channel cruise + walking with Magellanic/Gentoo penguins",
+      "itinerary": "【PiraTour 終極全日 Combo: 比格爾海峽與登陸企鵝島】\n• 08:30 海濱碼頭 Muelle Turístico 集合出發\n• 上半場（登陸）：抵達 Estancia Harberton 莊園，換乘橡皮艇正式登陸 Isla Martillo 企鵝島！近距離與麥哲倫企鵝、巴布亞企鵝同行漫步 1 小時\n• 下半場（巡航）：大船巡航比格爾海峽，近距離朝聖海獅島 (Isla de los Lobos)、鳥島 (Isla de los Pájaros) 及《春光乍洩》標誌性紅白燈塔\n• 傍晚返抵市中心，晚餐前往 Casimiro Biguá 豪享慢火炭烤巴塔哥尼亞小羔羊配阿根廷紅酒",
+      "keyLocs": "Muelle Turístico (海濱碼頭), Estancia Harberton 莊園, Isla Martillo (企鵝島), Beagle Channel, Isla de los Lobos (海獅島), 紅白燈塔, 烤小羔羊名店 Casimiro Biguá",
+      "remarks": "⚠️ 終極禦寒：出海同比格爾海峽吹海風體感隨時得 2°C-5°C，羽絨、防水風褸、冷帽、手套必備！現場需額外付莊園門票，帶定 USD/ARS 現金。\n\n出發前最後防坑 Check-list\nPiraTour 門票：確認已經收到 12/27 團嘅 Confirmation，並確認集合地點。\n\n準備美金/披索現金：12/27 去到企鵝島莊園時，現場需要額外支付強制性嘅莊園入場費，記得帶定少少現金喺身。\n\n終極禦寒衣物：12/27 出海同比格爾海峽吹海風時體感溫度隨時得 2°C - 5°C。羽絨、絕對防風防水外套（Shell Jacket）、冷帽、手套缺一不可！",
+      "toDo": "✅ PiraTour 企鵝島登陸全日團已付款; 💵 待辦: 準備美金/披索現金現場支付莊園入場費",
+      "links": [
+        "https://piratour.net/producto/descubriendo-el-canal-beagle/"
+      ],
+      "notes": ""
     },
     {
       "day": "18",
       "date": "2026-12-28",
-      "city": "Buenos Aires",
       "label": "Martial 冰川 → 直飛 BA",
       "emoji": "🏔️",
       "color": "#f59e0b",
       "lat": -34.6,
       "lng": -58.38,
-      "stops": [
-        {
-          "time": "09:30",
-          "name": "Martial Glacier 山腳茶館",
-          "emoji": "🏔️",
-          "note": "La Cabaña Casa de Té 熱朱古力 + 蛋糕"
-        },
-        {
-          "time": "12:30",
-          "name": "Infotur 吸 6 個極南紀念印",
-          "emoji": "⚓",
-          "note": "憑護照免費"
-        },
-        {
-          "time": "13:00",
-          "name": "Ramos Generales 復古餐廳",
-          "emoji": "🍽️",
-          "note": "百年老雜貨鋪改建"
-        },
-        {
-          "time": "17:40",
-          "name": "AR1879 飛布宜諾斯艾利斯",
-          "emoji": "✈️",
-          "note": "21:10 抵 AEP"
-        }
-      ]
+      "city": "Ushuaia ➡️ Buenos Aires (阿根廷 🇦🇷)",
+      "transport": "🚕 09:30 Taxi to Martial Glacier base (~15 mins) & 12:30 Taxi back to city center pier (Infotur)\n🚕 15:15 Taxi to USH Airport (~15:35 arrive)\n✈️ Aerolíneas Argentinas AR1879\n• Depart: 17:40 USH (Ushuaia) ➡️ Arrive: 21:10 AEP (Buenos Aires) [Booked]\n🚗 21:10 Land AEP ➡️ Uber / Cabify (15 mins) to Bulnes Eco Suites (21:45 Check-in)",
+      "accommodation": "🏨 Bulnes Eco Suites (Buenos Aires) [Night 1/4]\n• Status: Booked (4 晚)\n• Breakfast: No\n• Check-in: 14:00 (21:45 抵達辦理) / Check-out: 11:00\n• 三大優勢: ① AEP 機場搭 Uber 15 分鐘直達 ② 落樓 2 分鐘到地鐵 D 線 Bulnes 站 ③ 隔離即 Alto Palermo 購物中心，除夕元旦補給極方便",
+      "tour": "🏔️ Martial Glacier (馬夏爾冰川) Viewpoint + La Cabaña Casa de Té (熱朱古力配蛋糕)\n⚓ Infotur Tourist Center: Free 6 official Ushuaia passport commemorative stamps\n🍽️ Ramos Generales 百年復古餐廳 Lunch + Av. San Martín 手信採購\n🍔 B.A. 宵夜: Mi Barrio Hamburgesería / Parrilla Choripán 配黑啤酒",
+      "itinerary": "【烏斯懷亞「慳錢、高質、慢活」新行程 & 直飛 B.A.】\n• ⚠️ 護照隨身帶！勿鎖入大行李寄存，方便去碼頭免費吸紀念印\n• 09:30 - 11:30｜搭的士 (15 分鐘) 至 Martial Glacier (馬夏爾冰川) 山腳：於夢幻黑森林木屋茶館 La Cabaña Casa de Té 嘆濃郁熱朱古力配本地蛋糕；行一段上山步道俯瞰烏斯懷亞彩色小鎮及比格爾海峽震撼全景 (主觀景台往返約 1-1.5 小時，半山已有靚景)\n• 12:30 - 13:00｜搭的士返市中心海濱碼頭 Infotur 官方旅客中心，憑護照免費自己動手吸齊 6 個極南紀念印\n• 13:00 - 15:00｜百年老雜貨鋪改建復古餐廳 Ramos Generales 嘆悠閒 Lunch，於主街 Av. San Martín 掃手作朱古力或買 \"Fin del Mundo\" 衛衣做手信\n• 15:15｜回酒店攞行李，搭的士去 USH 機場 (約 15:35 到達，輕鬆過安檢)\n• 17:40｜搭乘 AR1879 完美飛返布宜諾斯艾利斯\n• 21:10｜航機降落 AEP 機場，出關直接叫 Uber / Cabify (15 分鐘極速進城)\n• 21:45｜抵達 Bulnes Eco Suites 辦理 Check-in\n• 22:00｜落樓宵夜：Bulnes 街轉彎去阿根廷連鎖漢堡名店 Mi Barrio Hamburgesería 或 Parrilla 食烤香腸包 (Choripán) 配黑啤酒",
+      "keyLocs": "Glaciar Martial (馬夏爾冰川山腳), La Cabaña Casa de Té (黑森林木屋茶館), Infotur 官方旅客中心 (海濱碼頭免費吸 6 個極南紀念印), 百年復古餐廳 Ramos Generales, Av. San Martín (手信主街), USH 機場, AEP 內陸機場, Bulnes Eco Suites, 地鐵 D 線 Bulnes 站 (落樓 2 分鐘), Alto Palermo 購物中心, Mi Barrio Hamburgesería",
+      "remarks": "⚠️ 護照：28 號當日記得隨身帶，唔好鎖入大行李寄存，要去碼頭 Infotur 免費自己動手吸齊 6 個極南紀念印！\n🥾 Martial Glacier Tips：\n• 山腳往主觀景台約 1–1.5 小時上坡 (路短但較陡及大風)，行到半山已有極靚全景\n• 揀天朗氣清前往 (多雲會遮擋視野)，著防風保暖衣物及好行防滑鞋 (路段多碎石/泥濘)\n🏨 Bulnes Eco Suites 三大優勢：\n• AEP 機場搭 Uber 只需 15 分鐘直達；落樓 2 分鐘即到地鐵 D 線 Bulnes 站；隔離即 Alto Palermo 購物中心，除夕元旦補給極方便",
+      "toDo": "✅ 機票 AR1879 已出票; Bulnes Eco Suites 已訂 4 晚\n⚓ 待辦: 隨身帶護照去海濱碼頭 Infotur 免費吸 6 個極南紀念印\n🛍️ 待辦: Av. San Martín 買手作朱古力 / \"Fin del Mundo\" 衛衣手信",
+      "links": [
+        "https://www.aerolineas.com.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "19",
       "date": "2026-12-29",
-      "city": "Buenos Aires",
       "label": "《春光乍洩》電影巡禮",
       "emoji": "🎬",
       "color": "#f59e0b",
       "lat": -34.6,
       "lng": -58.38,
-      "stops": [
-        {
-          "time": "09:30",
-          "name": "Plaza de Mayo + 玫瑰宮",
-          "emoji": "🏛️",
-          "note": "Subte D 線直達"
-        },
-        {
-          "time": "12:00",
-          "name": "中央飯店電影朝聖午餐",
-          "emoji": "🍜",
-          "note": "Restaurante Chino Central"
-        },
-        {
-          "time": "14:00",
-          "name": "Café Tortoni + San Telmo 古董街",
-          "emoji": "☕",
-          "note": "百年名店 + 鵝卵石老街"
-        },
-        {
-          "time": "17:30",
-          "name": "Palermo Soho 烤肉大餐",
-          "emoji": "🍖",
-          "note": "Asado 阿根廷頂級烤肉"
-        }
-      ]
+      "city": "Buenos Aires (布宜諾斯艾利斯 🇦🇷)",
+      "transport": "🚇 Subte (Metro Line D): Bulnes station ➡️ Catedral (Plaza de Mayo)\n🚗 Uber / Cabify: San Telmo ➡️ Palermo Soho",
+      "accommodation": "🏨 Bulnes Eco Suites (Buenos Aires) [Night 2/4]\n• Breakfast: No",
+      "tour": "🎬 《春光乍洩》電影巡禮 + 歷史城區：\n• Plaza de Mayo, Casa Rosada, Av. 9 de Julio, Obelisco\n• Restaurante Chino Central, Café Tortoni\n• San Telmo Market & Bar Sur\n\ndinner booked: La Cabrera Palermo at 20:00\ndirección: José A. Cabrera 5127, C1414BGS Cdad. Autónoma de Buenos Aires",
+      "itinerary": "【Day 1 南部舊城巡禮：《春光乍洩》電影朝聖與歷史老城】\n• 09:30 酒店落樓 2 分鐘搭 Subte D 線直達終點 Catedral / 五月廣場 (Plaza de Mayo)\n• 參觀玫瑰宮 (Casa Rosada)、布宜諾斯艾利斯主教堂\n• 漫步全球最寬馬路七月九日大道 (Av. 9 de Julio)，與方尖碑 (El Obelisco) 合照\n• 12:00 電影朝聖午餐：中央飯店 (Restaurante Chino Central) 體驗電影異鄉氛圍\n• 步行至百年名店 Café Tortoni 飲咖啡吃 Churros\n• 14:00 搭 Uber 前往 San Telmo 古董街區，漫步鵝卵石老街與聖特爾莫市場\n• 順路至 Bar Sur 門外打卡（梁朝偉當門衛的探戈酒吧）\n• 17:30 返回 Palermo Soho 享用阿根廷頂級烤肉大餐 (Asado)",
+      "keyLocs": "Bulnes 地鐵站 (Subte D 線), Plaza de Mayo (五月廣場), Casa Rosada (玫瑰宮), Av. 9 de Julio (七月九日大道), El Obelisco (方尖碑), 中央飯店 (Restaurante Chino Central), 百年名店 Café Tortoni, San Telmo 古董街區, Bar Sur (梁朝偉探戈酒吧門口打卡), Palermo Soho 阿根廷烤肉 (Asado)",
+      "remarks": "《春光乍洩》朝聖日。七月九日大道與方尖碑拍照，中央飯店與 Bar Sur 打卡。",
+      "toDo": "✅ 布宜諾斯艾利斯行程展開 (地鐵 / Uber 隨時出行)",
+      "links": [
+        "https://turismo.buenosaires.gob.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "20",
       "date": "2026-12-30",
-      "city": "Buenos Aires",
       "label": "Recoleta & La Boca",
       "emoji": "🎨",
       "color": "#f59e0b",
       "lat": -34.6,
       "lng": -58.38,
-      "stops": [
-        {
-          "time": "09:30",
-          "name": "El Ateneo 最美書店",
-          "emoji": "📚",
-          "note": "雅典耀書店，免費"
-        },
-        {
-          "time": "10:30",
-          "name": "Recoleta 公墓（貝隆夫人墓）",
-          "emoji": "⚰️",
-          "note": "只收信用卡"
-        },
-        {
-          "time": "12:30",
-          "name": "La Boca Caminito 彩虹街",
-          "emoji": "🌈",
-          "note": "彩繪鐵皮屋 + 街頭探戈"
-        },
-        {
-          "time": "21:30",
-          "name": "Tango Porteño 探戈秀",
-          "emoji": "💃",
-          "note": "Cerrito 570"
-        }
-      ]
+      "city": "Buenos Aires (布宜諾斯艾利斯 🇦🇷)",
+      "transport": "🚗 Uber: Bulnes Eco Suites ➡️ Recoleta (10 mins)\n🚶 Walk 10 mins from Recoleta Cemetery ➡️ Floralis Genérica\n🚇 Subte / 🚗 Uber: Recoleta ➡️ La Boca (~20 mins Subte: Palais de Grace ➡️ Necochea y Aristóbulo del Valle)\n🚌 Bus (~45 mins) / 🚕 Taxi or Uber (~35 mins): La Boca ➡️ Bulnes Eco Suites\n🚕 Taxi / Uber: Bulnes Eco Suites ➡️ Pizzería Güerrín (~15 mins, ~$4–$7 USD)\n🚶 Walk 7 mins (~550m): Pizzería Güerrín ➡️ Tango Porteño (Cerrito 570, ~15–20 mins from hotel)",
+      "accommodation": "🏨 Bulnes Eco Suites (Buenos Aires) [Night 3/4]\n• Breakfast: No",
+      "tour": "🎨 Recoleta & La Boca 文化巡禮：\n• El Ateneo Grand Splendid (最美書店) [免費開放，免門票]\n• Recoleta Cemetery (貝隆夫人墓) [入口現場購票，只收信用卡/電子支付]\n• Floralis Genérica (鋼鐵巨花) [免費開放，免門票]\n• La Boca (Caminito 彩虹街 & La Bombonera 糖果盒球場)\n🍕 Dinner: Pizzería Güerrín (Walk-in only, 不設訂位)\n💃 Tango Porteño: 21:30 Tango Show (Cerrito 570) [待預訂 / 可現場購票]",
+      "itinerary": "【Day 2 中部貴族區藝文 + La Boca 彩虹小鎮 + 百年薄餅 + 夜間探戈秀】\n• 09:30 - 12:00｜Recoleta 區藝文巡禮：\n  - 參觀「雅典耀書店」(El Ateneo Grand Splendid)，免費開放無需門票\n  - 順遊 Recoleta 公墓朝聖貝隆夫人 (Evita) 墓穴及露天雕塑宮殿（現場窗口購票，只接受信用卡/電子支付，不收現金）\n  - 慢步 10 分鐘至聯合國廣場欣賞「鋼鐵巨花」(Floralis Genérica)，免費開放，隨太陽日出開花、日落合埋\n• 12:30 - 16:30｜La Boca 區（Caminito 彩虹小鎮）：\n  - 搭 Uber / Subte 前往（約 20 分鐘，Palais de Grace ➡️ Necochea y Aristóbulo del Valle）\n  - 必去：Caminito 小路彩虹街（彩繪鐵皮屋、街頭探戈、手工藝品）及 La Bombonera 糖果盒球場，看街頭探戈及吃午餐\n  - 回程返酒店：搭巴士約 45 分鐘，或搭的士/Uber 約 35 分鐘\n• 17:00 - 19:30｜回酒店休息放鬆：返回 Bulnes Eco Suites 洗澡、換上精緻服裝蓄力\n• 19:45 - 21:15｜晚餐：Pizzería Güerrín（1932 年開業傳奇百年薄餅店，Walk-in 不設訂位）\n  - 由酒店搭的士約 15 分鐘直達 Corrientes 大道；必點阿根廷厚底拉絲芝士薄餅（Fugazzeta Rellena 洋蔥爆芝士批或 Margherita）配鷹嘴豆煎餅（Fainá）\n• 21:30｜觀賞正式 Tango Show：Tango Porteño（Cerrito 570，方尖碑及科隆歌劇院旁）\n  - 由 Güerrín 步行 7 分鐘（約 550 米）即達；若由酒店搭 Uber/Cabify 約 15–20 分鐘（單程約 $4–$7 USD）",
+      "keyLocs": "El Ateneo Grand Splendid (雅典耀劇院書店), Recoleta Cemetery (貝隆夫人墓), Floralis Genérica (聯合國廣場鋼鐵巨花), La Boca (Caminito 彩虹街、La Bombonera 糖果盒球場), Pizzería Güerrín (Av. Corrientes 百年薄餅店), Tango Porteño (Cerrito 570，方尖碑/科隆歌劇院旁)",
+      "remarks": "• 門票與支付：雅典耀書店及鋼鐵巨花免費開放無需門票；Recoleta 公墓入口現場購票只接受信用卡/電子支付，不收現金。\n• 晚餐貼士：Pizzería Güerrín 不設訂位（僅 Walk-in），全天候營業經常人頭湧湧，距 Tango Porteño 僅約 550 米（步行 7 分鐘）；必點 Fugazzeta Rellena 或 Margherita 配鷹嘴豆煎餅 (Fainá)。\n• 交通與服裝：La Boca 回酒店搭巴士約 45 分鐘、的士約 35 分鐘；市內搭 Uber/Cabify 單程約 $4–$7 USD。Tango Porteño 需穿著精緻休閒服裝。",
+      "toDo": "⏳ 待辦: Tango Porteño 門票 (現場購票或官網預約)",
+      "links": [
+        "https://tangoporteno.com.ar/esp/"
+      ],
+      "notes": ""
     },
     {
       "day": "21",
       "date": "2026-12-31",
-      "city": "Buenos Aires",
       "label": "Puerto Madero + 除夕倒數",
       "emoji": "🎉",
       "color": "#f59e0b",
       "lat": -34.6,
       "lng": -58.38,
-      "stops": [
-        {
-          "time": "10:00",
-          "name": "Puerto Madero 水岸 + 女人橋",
-          "emoji": "🌉",
-          "note": "Puente de la Mujer"
-        },
-        {
-          "time": "13:00",
-          "name": "Palermo Soho 選品店衝刺",
-          "emoji": "🛍️",
-          "note": "⚠️ 除夕 16:00 全城收爐"
-        },
-        {
-          "time": "18:00",
-          "name": "除夕晚餐 (Airbnb)",
-          "emoji": "🍽️",
-          "note": "José A. Cabrera 4304"
-        },
-        {
-          "time": "21:00",
-          "name": "Plaza Serrano 跨年倒數",
-          "emoji": "🎆",
-          "note": "迎接 2027"
-        }
-      ]
+      "city": "Buenos Aires (布宜諾斯艾利斯 🇦🇷)",
+      "transport": "🚗 Uber / Subte: Bulnes ➡️ Puerto Madero (Puente de la Mujer)\n🚶 / 🚗 Uber to Palermo Soho for shopping & NYE countdown",
+      "accommodation": "🏨 Bulnes Eco Suites (Buenos Aires) [Night 4/4]\n• Breakfast: No",
+      "tour": "🌉 Puerto Madero 水岸漫步 (Puente de la Mujer)\n🛍️ Palermo Soho 質感選品店最後衝刺\n🍽️ 除夕晚餐 (Booked 18:00–20:30): Airbnb\ndirección: José A. Cabrera 4304\n🎉 Palermo Soho 跨年倒數",
+      "itinerary": "【Day 3 東部現代水岸 + Palermo 質感選品店 + 跨年晚餐與倒數】\n• 10:00 前往馬德羅港 (Puerto Madero) 漫步水岸步道，欣賞女人橋 (Puente de la Mujer)\n• 13:00 返回 Palermo 潮流街區，逛 Palermo Soho / Hollywood 特色選品店，搜羅高質皮褸、皮鞋與紀念品 (⚠️ 注意：除夕全城商店 16:00 提前打烊，行街補給需在下午 3 點前完成)\n• 16:00-17:30 回酒店稍作休息與換裝\n• 18:00-20:30 除夕晚餐 [Booked]：Airbnb（dirección: José A. Cabrera 4304）\n• 21:00 後 前往 Palermo Soho (Plaza Serrano 附近) 街頭倒數迎接 2027！(離酒店步行可達，深夜免叫車困擾)",
+      "keyLocs": "Puerto Madero (馬德羅港), Puente de la Mujer (女人橋), Palermo Soho / Hollywood 潮流設計師選品店與網紅咖啡館 (Cuervo), Plaza Serrano 跨年倒數",
+      "remarks": "⚠️ 除夕策略：全城商店與商場 16:00 左右收爐！所有購物與伴手禮必須在 15:00 前買齊。跨年選在 Palermo Soho，深夜散步回酒店免叫車煩惱。",
+      "toDo": "✅ 除夕晚餐已預訂: 18:00–20:30 Airbnb (dirección: José A. Cabrera 4304)",
+      "links": [
+        "https://turismo.buenosaires.gob.ar"
+      ],
+      "notes": ""
     },
     {
       "day": "22",
       "date": "2027-01-01",
-      "city": "Buenos Aires",
       "label": "元旦慢活 → 返港",
       "emoji": "🌳",
       "color": "#f59e0b",
       "lat": -34.6,
       "lng": -58.38,
-      "stops": [
-        {
-          "time": "上午",
-          "name": "Bosques de Palermo + 玫瑰園",
-          "emoji": "🌹",
-          "note": "元旦公園免費開放"
-        },
-        {
-          "time": "中午",
-          "name": "Puerto Madero 水岸 Cafe",
-          "emoji": "☕",
-          "note": "元旦博物館休業"
-        },
-        {
-          "time": "19:30",
-          "name": "Uber 前往 EZE 機場",
-          "emoji": "🚕",
-          "note": "預留 3-4 小時"
-        },
-        {
-          "time": "23:55",
-          "name": "TK16 起飛返港",
-          "emoji": "✈️",
-          "note": "A350-900"
-        }
-      ]
+      "city": "Buenos Aires ➡️ In Flight ✈️",
+      "transport": "🚶 Walk / Uber: Bulnes Eco Suites ↔ Bosques de Palermo & Rosedal\n🚗 Uber / Taxi: Palermo ➡️ Puerto Madero (女人橋與馬德羅港) ➡️ Bulnes Eco Suites\n🚕 19:30 Uber / Private transfer to EZE Airport (40–50 mins)\n✈️ Turkish Airlines TK16\n• Depart: 23:55 EZE ➡️ Arrive: 22:35 IST (+1d)\n• Aircraft: Airbus A350-900",
+      "accommodation": "✈️ Overnight in flight (TK16)",
+      "tour": "🌳 Bosques de Palermo (巴勒莫森林公園) & Rosedal (玫瑰園)\n🌉 Puerto Madero (馬德羅港) & Puente de la Mujer (女人橋) 水岸步道與景觀 Cafe",
+      "itinerary": "【Day 4 大自然綠肺慢活 ➔ 完美告別啟程返港】\n• ⚠️ 元旦策略：全城商店、博物館大歇業。最正嘅活動係去完全免費開放嘅「巴勒莫大公園」散步（戶外公園元旦不受影響）。\n• 上午：在酒店附近的巴勒莫森林（Bosques de Palermo）和玫瑰園（Rosedal）散步，體驗布市在地人的元旦悠閒時光。\n• 中午至下午：前往 Puerto Madero（女人橋與馬德羅港）。沿著乾淨開闊的水岸步道漫步拍照，欣賞知名地標女人橋（Puente de la Mujer），並在港灣旁找家開門的景觀 Cafe 喝咖啡放空。\n• 17:30：回 Palermo 酒店（Bulnes Eco Suites）拿大行李。\n• 19:30：出發前往 EZE 機場｜建議直接預約 Uber/專車前往機場（車程約 40–50 分鐘，預留 3–4 小時），準備搭機返港。\n• 23:55：搭乘土耳其航空 TK16 啟程返港（空中飛行）。",
+      "keyLocs": "Bosques de Palermo (巴勒莫森林), Rosedal (玫瑰園), Puerto Madero (馬德羅港), Puente de la Mujer (女人橋), Bulnes Eco Suites, Ministro Pistarini International Airport (EZE)",
+      "remarks": "⚠️ 元旦策略：全城商店、博物館大歇業。最正嘅活動係去完全免費開放嘅「巴勒莫大公園」散步，再去 Puerto Madero 水岸景觀 Cafe 放空。19:30 預約 Uber/專車前往 EZE 機場（車程約 40–50 分鐘，預留 3–4 小時）。",
+      "toDo": "✅ 返程機票 TK16/TK70 已出票; 🚕 待辦: 提早預約 19:30 前往 EZE 機場之 Uber/專車",
+      "links": [
+        "https://www.turkishairlines.com"
+      ],
+      "notes": ""
     },
     {
       "day": "23",
       "date": "2027-01-02",
-      "city": "Istanbul",
       "label": "伊斯坦堡中轉",
       "emoji": "✈️",
       "color": "#6b7280",
       "lat": 41.28,
       "lng": 28.98,
-      "stops": [
-        {
-          "time": "22:35",
-          "name": "抵伊斯坦堡機場 (IST)",
-          "emoji": "✈️",
-          "note": "轉機停留 3h20m"
-        },
-        {
-          "time": "01:55",
-          "name": "TK70 飛香港",
-          "emoji": "✈️",
-          "note": "注意登機閘口變更"
-        }
-      ]
+      "city": "In Flight / Transit (Istanbul 🇹🇷) ✈️",
+      "transport": "✈️ In Flight / Transit\n• 22:35 Arrive Istanbul Airport (IST)\n• Transit & terminal connection (3h 20m layover)",
+      "accommodation": "✈️ Overnight in transit / flight (TK70)",
+      "tour": "— (In transit)",
+      "itinerary": "【空中航程與伊斯坦堡中轉】\n• 飛行途中 (TK16, A350-900)\n• 22:35 抵達土耳其伊斯坦堡機場 (IST)\n• 機場中轉停留 3 小時 20 分鐘，更換登機閘口\n• 準備搭乘 TK70 飛往香港",
+      "keyLocs": "Istanbul Airport (IST) Transfer Area",
+      "remarks": "伊斯坦堡中轉停留 3 小時 20 分，注意登機閘口變更。",
+      "toDo": "✅ 伊斯坦堡轉機中",
+      "links": [],
+      "notes": ""
     },
     {
       "day": "24",
       "date": "2027-01-03",
-      "city": "Hong Kong",
       "label": "返抵香港",
       "emoji": "🏠",
       "color": "#6b7280",
       "lat": 22.32,
       "lng": 114.17,
-      "stops": [
-        {
-          "time": "01:55",
-          "name": "TK70 起飛",
-          "emoji": "✈️",
-          "note": "Boeing 777"
-        },
-        {
-          "time": "17:05",
-          "name": "平安降落香港 (HKG)",
-          "emoji": "🏠",
-          "note": "圓滿結束 25 天南美之旅"
-        }
-      ]
+      "city": "Hong Kong (香港) 🏠",
+      "transport": "✈️ Turkish Airlines TK70\n• Depart: 01:55 IST ➡️ Arrive: 17:05 HKG (Hong Kong Intl Airport)\n• Aircraft: Boeing B777\n🏠 Welcome Home!",
+      "accommodation": "🏠 Home Sweet Home",
+      "tour": "—",
+      "itinerary": "【返抵香港】\n• 01:55 搭乘土耳其航空 TK70 (Boeing 777) 由 IST 起飛\n• 17:05 平安降落香港國際機場 (HKG)\n• 圓滿結束 25 天橫跨巴西、阿根廷、智利巴塔哥尼亞之壯麗旅程！",
+      "keyLocs": "Hong Kong International Airport (HKG)",
+      "remarks": "平安返抵香港，結束 25 天精彩南美之行！",
+      "toDo": "✅ 抵港返家",
+      "links": [
+        "https://www.hongkongairport.com"
+      ],
+      "notes": ""
     }
   ]
 }
