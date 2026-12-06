@@ -18,6 +18,29 @@ export async function getStaticProps({ params }) {
   return { props: { day, prev, next } }
 }
 
+// 文字 → 時間軸（highlight 時間 + ✅/⏳ 狀態）
+function TextBlock({ text }) {
+  if (!text || !text.trim()) return null
+  return (
+    <div className="tl">
+      {text.split('\n').map((line, i) => {
+        if (!line.trim()) return <div key={i} className="tl-gap" />
+        const hasOk = line.includes('✅')
+        const hasPend = line.includes('⏳')
+        const cls = hasOk ? ' st-ok' : hasPend ? ' st-pend' : ''
+        const parts = line.split(/(\d{1,2}:\d{2})/)
+        return (
+          <div key={i} className={`tl-line${cls}`}>
+            {parts.map((p, j) => (/^\d{1,2}:\d{2}$/.test(p)
+              ? <span key={j} className="time-hl">{p}</span>
+              : <span key={j}>{p}</span>))}
+          </div>
+        )
+      })}
+    </div>
+  )
+}
+
 const SECTIONS = [
   { key: 'itinerary', title: '當日行程', icon: '📋' },
   { key: 'transport', title: '交通與航班', icon: '🚗' },
@@ -31,6 +54,8 @@ const SECTIONS = [
 
 export default function DayDetail({ day, prev, next }) {
   const title = `${shortDate(day.date)} ${dayOfWeek(day.date)} · ${day.label}`
+  const booked = (day.toDo.match(/✅/g) || []).length
+  const pending = (day.toDo.match(/⏳/g) || []).length
   return (
     <>
       <Head>
@@ -44,6 +69,12 @@ export default function DayDetail({ day, prev, next }) {
             <div className="sa-day-top-date">{shortDate(day.date)} <span>{dayOfWeek(day.date)}</span></div>
             <h1>{day.emoji} {day.label}</h1>
             <div className="sa-day-top-city">{day.city}</div>
+            {(booked > 0 || pending > 0) && (
+              <div className="sa-status">
+                {booked > 0 && <span className="sa-status-badge ok">✅ {booked} 已訂</span>}
+                {pending > 0 && <span className="sa-status-badge pend">⏳ {pending} 待辦</span>}
+              </div>
+            )}
           </div>
         </div>
 
@@ -66,7 +97,7 @@ export default function DayDetail({ day, prev, next }) {
           {SECTIONS.filter((s) => day[s.key] && day[s.key].trim()).map((s) => (
             <div key={s.key} className={`sa-sec ${s.key === 'remarks' ? 'sa-sec-warn' : ''}`}>
               <div className="sa-sec-title">{s.icon} {s.title}</div>
-              <div className="sa-sec-body">{day[s.key]}</div>
+              <TextBlock text={day[s.key]} />
             </div>
           ))}
           {day.links && day.links.length > 0 && (

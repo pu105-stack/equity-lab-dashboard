@@ -57,3 +57,19 @@
 .sa-links { padding:0 16px 14px; display:flex; flex-direction:column; gap:8px; }
 .sa-link { display:block; font-size:.85rem; color:#2563eb; text-decoration:none; word-break:break-all; }
 .sa-link:hover { text-decoration:underline; }
+
+/* ===== 時間軸（detail 頁） ===== */
+.tl { padding:0 16px 14px; }
+.tl-line { font-size:.92rem; line-height:1.6; padding:3px 0; }
+.tl-gap { height:8px; }
+.time-hl { font-weight:700; color:#e11d48; background:#fff1f2; padding:1px 6px; border-radius:5px; margin-right:4px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tl-line.st-ok { color:#15803d; }
+.tl-line.st-pend { color:#b45309; }
+
+/* ===== 預訂狀態 badge ===== */
+.sa-status { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+.sa-status-badge { font-size:.76rem; font-weight:700; padding:3px 11px; border-radius:20px; background:rgba(255,255,255,.28); }
+
+/* ===== 貨幣 ===== */
+.sa-cur { display:flex; gap:8px; flex-wrap:wrap; padding:0 16px 8px; }
+.sa-cur-item { font-size:.85rem; background:#f1f5f9; padding:5px 12px; border-radius:20px; }
