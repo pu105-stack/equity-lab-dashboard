@@ -1,4 +1,5 @@
 import '../styles/globals.css'
+import '../styles/trip.css'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useState } from 'react'

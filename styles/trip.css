@@ -13,8 +13,7 @@
 .sa-legend .lg.on { border-color:#1f2937; }
 .sa-day { background:#fff; border-radius:14px; margin-bottom:14px; overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,.06); }
 .sa-day-head { display:flex; align-items:center; gap:12px; padding:14px 16px; cursor:pointer; }
-.sa-day-badge { width:42px; height:42px; border-radius:12px; color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; font-weight:800; font-size:1rem; flex-shrink:0; }
-.sa-day-badge small { font-size:.62rem; font-weight:600; opacity:.9; }
+.sa-day-badge { min-width:46px; height:38px; border-radius:11px; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:.82rem; flex-shrink:0; padding:0 8px; }
 .sa-day-head .t { flex:1; }
 .sa-day-head .t b { display:block; font-size:1rem; }
 .sa-day-head .t span { font-size:.78rem; color:#6b7280; }

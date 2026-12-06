@@ -1,77 +1,824 @@
 {
   "title": "South America 2026",
-  "subtitle": "南美之旅",
-  "startDate": "2026-03-01",
-  "endDate": "2026-03-06",
-  "note": "【SAMPLE 佔位資料】等 XLSX 到咗之後會換成真實行程",
+  "subtitle": "南美之旅 · 巴西｜阿根廷｜智利巴塔哥尼亞",
+  "startDate": "2026-12-09",
+  "endDate": "2027-01-03",
+  "note": "",
   "days": [
     {
-      "day": 1,
-      "date": "2026-03-01",
-      "label": "抵達 · 里約熱內盧",
+      "day": "0",
+      "date": "2026-12-09",
+      "city": "Hong Kong",
+      "label": "香港出發",
       "emoji": "✈️",
-      "color": "#ff6b35",
+      "color": "#6b7280",
+      "lat": 22.32,
+      "lng": 114.17,
       "stops": [
-        { "time": "14:30", "name": "抵達里約熱內盧 (GIG)", "emoji": "✈️", "lat": -22.81, "lng": -43.25, "note": "國際航班到達" },
-        { "time": "16:00", "name": "Copacabana 酒店", "emoji": "🏨", "lat": -22.971, "lng": -43.185, "note": "Check-in · 休息" },
-        { "time": "19:00", "name": "Copacabana 海灘散步", "emoji": "🏖️", "lat": -22.97, "lng": -43.18, "note": "黃昏海邊" }
+        {
+          "time": "20:00",
+          "name": "香港國際機場 (HKG) Check-in",
+          "emoji": "🛄",
+          "note": "國際航班提前 3 小時到機場，行李直掛南美"
+        },
+        {
+          "time": "23:15",
+          "name": "土耳其航空 TK71 起飛",
+          "emoji": "✈️",
+          "note": "HKG ➡️ IST（伊斯坦堡）"
+        }
       ]
     },
     {
-      "day": 2,
-      "date": "2026-03-02",
-      "label": "里約 · 城市觀光",
-      "emoji": "⛰️",
-      "color": "#2563eb",
+      "day": "0.5",
+      "date": "2026-12-10",
+      "city": "Istanbul / São Paulo",
+      "label": "轉機日（伊斯坦堡 + 聖保羅）",
+      "emoji": "✈️",
+      "color": "#6b7280",
+      "lat": 41.28,
+      "lng": 28.98,
       "stops": [
-        { "time": "09:00", "name": "基督像 (Cristo Redentor)", "emoji": "🗿", "lat": -22.952, "lng": -43.211, "note": "坐小火車上 Corcovado" },
-        { "time": "13:00", "name": "糖麵包山 (Pão de Açúcar)", "emoji": "🚠", "lat": -22.949, "lng": -43.155, "note": "纜車上山 · 睇日落" },
-        { "time": "18:00", "name": "Lapa 拱門 + 晚餐", "emoji": "🎭", "lat": -22.913, "lng": -43.179, "note": "夜生活區" }
+        {
+          "time": "06:10",
+          "name": "抵伊斯坦堡 (IST)",
+          "emoji": "✈️",
+          "note": "轉機停留 3h45m"
+        },
+        {
+          "time": "09:55",
+          "name": "TK15 起飛 ➡️ 聖保羅 (GRU)",
+          "emoji": "✈️",
+          "note": "17:45 抵達"
+        },
+        {
+          "time": "21:50",
+          "name": "GOL G3 1182 起飛 ➡️ IGU",
+          "emoji": "✈️",
+          "note": "00:35 (+1d) 抵伊瓜蘇"
+        }
       ]
     },
     {
-      "day": 3,
-      "date": "2026-03-03",
-      "label": "飛往伊瓜蘇",
+      "day": "1",
+      "date": "2026-12-11",
+      "city": "Foz do Iguaçu",
+      "label": "伊瓜蘇（巴西側）",
       "emoji": "🌊",
       "color": "#16a34a",
+      "lat": -25.52,
+      "lng": -54.59,
       "stops": [
-        { "time": "08:00", "name": "里約 → 伊瓜蘇 (IGU)", "emoji": "✈️", "lat": -22.81, "lng": -43.25, "note": "早機 · 約 2 小時" },
-        { "time": "12:00", "name": "伊瓜蘇酒店", "emoji": "🏨", "lat": -25.517, "lng": -54.586, "note": "Check-in" },
-        { "time": "15:00", "name": "伊瓜蘇瀑布 (巴西側)", "emoji": "🌊", "lat": -25.695, "lng": -54.437, "note": "全景步道" }
+        {
+          "time": "00:35",
+          "name": "抵達 IGU 機場 → Hotel Colonial",
+          "emoji": "🚖",
+          "note": "的士約 10 分鐘"
+        },
+        {
+          "time": "09:30",
+          "name": "Cataratas 巴西側瀑布",
+          "emoji": "🌊",
+          "note": "魔鬼咽喉全景 + 最佳彩虹角度 (10:00-12:00)"
+        },
+        {
+          "time": "12:30",
+          "name": "專車跨境 → 阿根廷 Flora Apartments",
+          "emoji": "🚐",
+          "note": "約 1.5 小時"
+        },
+        {
+          "time": "20:00",
+          "name": "阿根廷特色晚餐",
+          "emoji": "🍽️",
+          "note": "阿根廷人習慣 20:00 後食晚餐"
+        }
       ]
     },
     {
-      "day": 4,
-      "date": "2026-03-04",
-      "label": "伊瓜蘇瀑布 · 阿根廷側",
+      "day": "2",
+      "date": "2026-12-12",
+      "city": "Puerto Iguazú",
+      "label": "伊瓜蘇（阿根廷側 + 衝瀑布）",
       "emoji": "💦",
-      "color": "#7c3aed",
+      "color": "#16a34a",
+      "lat": -25.6,
+      "lng": -54.58,
       "stops": [
-        { "time": "08:30", "name": "伊瓜蘇瀑布 (阿根廷側)", "emoji": "💦", "lat": -25.683, "lng": -54.445, "note": "魔鬼咽喉 (Garganta del Diablo)" },
-        { "time": "14:00", "name": "瀑布衝鋒艇", "emoji": "🚤", "lat": -25.68, "lng": -54.44, "note": "坐船近距離感受瀑布" }
+        {
+          "time": "08:00",
+          "name": "入園 → 魔鬼咽喉 (Garganta del Diablo)",
+          "emoji": "🌊",
+          "note": "搭第一班小火車，趁旅行團未到"
+        },
+        {
+          "time": "11:30",
+          "name": "La Gran Aventura 衝瀑布快艇",
+          "emoji": "🚤",
+          "note": "2 小時，必定由頭濕到腳"
+        },
+        {
+          "time": "14:30",
+          "name": "上環線 + 下環線步道",
+          "emoji": "🥾",
+          "note": "唔同角度俯瞰瀑布群"
+        },
+        {
+          "time": "21:25",
+          "name": "AR1793 飛布宜諾斯艾利斯",
+          "emoji": "✈️",
+          "note": "IGR ➡️ AEP，轉機 7h45m"
+        }
       ]
     },
     {
-      "day": 5,
-      "date": "2026-03-05",
-      "label": "飛往庫斯科",
+      "day": "3",
+      "date": "2026-12-13",
+      "city": "El Calafate",
+      "label": "飛抵 El Calafate",
+      "emoji": "✈️",
+      "color": "#2563eb",
+      "lat": -50.34,
+      "lng": -72.28,
+      "stops": [
+        {
+          "time": "07:10",
+          "name": "AR1840 飛抵 El Calafate",
+          "emoji": "✈️",
+          "note": "AEP ➡️ FTE (10:30 到)"
+        },
+        {
+          "time": "11:00",
+          "name": "Calafate Hostel 入住 + 寄存大行李",
+          "emoji": "🏨",
+          "note": "W-Trek 大件行李寄存"
+        },
+        {
+          "time": "14:00",
+          "name": "La Anónima 超市補給",
+          "emoji": "🛒",
+          "note": "買 W-Trek 乾糧：堅果、能量棒、即食麵"
+        }
+      ]
+    },
+    {
+      "day": "4",
+      "date": "2026-12-14",
+      "city": "Perito Moreno",
+      "label": "佩里托莫雷諾大冰川",
+      "emoji": "🧊",
+      "color": "#2563eb",
+      "lat": -50.48,
+      "lng": -73.05,
+      "stops": [
+        {
+          "time": "08:30",
+          "name": "Hielo & Aventura 接送出發",
+          "emoji": "🚐",
+          "note": "於 Calafate Hostel 接"
+        },
+        {
+          "time": "10:00",
+          "name": "Mini Trekking 冰上徒步",
+          "emoji": "🧊",
+          "note": "穿冰爪踏足百萬年藍冰"
+        },
+        {
+          "time": "14:00",
+          "name": "觀景棧道 + 搭船巡航",
+          "emoji": "🚢",
+          "note": "全方位欣賞大冰川"
+        }
+      ]
+    },
+    {
+      "day": "5",
+      "date": "2026-12-15",
+      "city": "Puerto Natales",
+      "label": "跨境巴士 → 智利",
+      "emoji": "🚌",
+      "color": "#0d9488",
+      "lat": -51.73,
+      "lng": -72.51,
+      "stops": [
+        {
+          "time": "08:00",
+          "name": "跨境巴士 (Turismo Zaahj) 出發",
+          "emoji": "🚌",
+          "note": "El Calafate → Puerto Natales (5h30m)"
+        },
+        {
+          "time": "13:30",
+          "name": "抵 Puerto Natales + 入住",
+          "emoji": "🏨",
+          "note": "Hostal Andes Patagónicos"
+        },
+        {
+          "time": "15:00",
+          "name": "換匯 CLP + 租登山裝備 + 洗衫",
+          "emoji": "💵",
+          "note": "Cambios Gasic / Mili 用 USD 換披索"
+        }
+      ]
+    },
+    {
+      "day": "6",
+      "date": "2026-12-16",
+      "city": "Torres del Paine",
+      "label": "W-Trek Day 1（進駐三塔營地）",
+      "emoji": "🏔️",
+      "color": "#7c3aed",
+      "lat": -50.97,
+      "lng": -72.87,
+      "stops": [
+        {
+          "time": "退房",
+          "name": "步行至 Puerto Natales 巴士總站",
+          "emoji": "🚶",
+          "note": "於 2 號窗攞 welcome kit"
+        },
+        {
+          "time": "13:00",
+          "name": "巴士 → Laguna Amarga",
+          "emoji": "🚌",
+          "note": "約 2 小時"
+        },
+        {
+          "time": "15:00",
+          "name": "Las Torres 接駁車 → Welcome Centre",
+          "emoji": "🚐",
+          "note": "約 15 分鐘"
+        },
+        {
+          "time": "17:00",
+          "name": "入住 Refugio Central",
+          "emoji": "🏕️",
+          "note": "山屋全板晚餐"
+        }
+      ]
+    },
+    {
+      "day": "7",
+      "date": "2026-12-17",
+      "city": "Torres del Paine",
+      "label": "W-Trek Day 2（挑戰百內三塔）",
+      "emoji": "🥾",
+      "color": "#7c3aed",
+      "lat": -50.97,
+      "lng": -72.87,
+      "stops": [
+        {
+          "time": "08:00",
+          "name": "出發 → Base Torres 三塔觀景台",
+          "emoji": "🥾",
+          "note": "來回 19.5km，8-10 小時"
+        },
+        {
+          "time": "途經",
+          "name": "Campamento Chileno",
+          "emoji": "⛺",
+          "note": "山毛櫸森林"
+        },
+        {
+          "time": "終點",
+          "name": "Mirador Base Torres 觀景台",
+          "emoji": "🏔️",
+          "note": "碎石坡登頂 + Box Lunch"
+        }
+      ]
+    },
+    {
+      "day": "8",
+      "date": "2026-12-18",
+      "city": "Torres del Paine",
+      "label": "W-Trek Day 3（湖畔至法國谷）",
+      "emoji": "🏞️",
+      "color": "#7c3aed",
+      "lat": -51.02,
+      "lng": -73.05,
+      "stops": [
+        {
+          "time": "08:00",
+          "name": "Nordenskjöld 湖畔徒步 → Francés",
+          "emoji": "🥾",
+          "note": "16.3km，4.5-6.5 小時"
+        },
+        {
+          "time": "沿途",
+          "name": "百內角峰 (Cuernos del Paine)",
+          "emoji": "🏔️",
+          "note": "碧藍湖面 + 角峰倒影"
+        },
+        {
+          "time": "抵達",
+          "name": "Refugio Francés 入住",
+          "emoji": "🏕️",
+          "note": "Welcome drink + 晚餐"
+        }
+      ]
+    },
+    {
+      "day": "9",
+      "date": "2026-12-19",
+      "city": "Torres del Paine",
+      "label": "W-Trek Day 4（法國谷 + Paine Grande）",
+      "emoji": "⛰️",
+      "color": "#7c3aed",
+      "lat": -51.07,
+      "lng": -73.08,
+      "stops": [
+        {
+          "time": "07:30",
+          "name": "法國谷 (Valle del Francés) 觀景台",
+          "emoji": "🥾",
+          "note": "寄存大背包於 Campamento Italiano"
+        },
+        {
+          "time": "沿途",
+          "name": "Mirador Francés 冰川懸崖",
+          "emoji": "🧊",
+          "note": "360 度環繞 + 冰川崩落轟鳴"
+        },
+        {
+          "time": "抵達",
+          "name": "Refugio Paine Grande",
+          "emoji": "🏕️",
+          "note": "20.5km，8-10 小時"
+        }
+      ]
+    },
+    {
+      "day": "10",
+      "date": "2026-12-20",
+      "city": "Torres del Paine",
+      "label": "W-Trek Day 5（格雷冰川 + 歸航）",
+      "emoji": "🧊",
+      "color": "#7c3aed",
+      "lat": -50.97,
+      "lng": -73.08,
+      "stops": [
+        {
+          "time": "出發",
+          "name": "Grey Glacier 觀景台來回",
+          "emoji": "🥾",
+          "note": "來回 23km，約 9 小時"
+        },
+        {
+          "time": "18:00",
+          "name": "抵 Pehoé Catamaran Pier",
+          "emoji": "⛴️",
+          "note": "先到先上，18:40 開船"
+        },
+        {
+          "time": "22:00",
+          "name": "返抵 Puerto Natales",
+          "emoji": "🚌",
+          "note": "取回寄存大行李"
+        }
+      ]
+    },
+    {
+      "day": "11",
+      "date": "2026-12-21",
+      "city": "El Calafate",
+      "label": "跨境巴士返阿根廷",
+      "emoji": "🚌",
+      "color": "#2563eb",
+      "lat": -50.34,
+      "lng": -72.28,
+      "stops": [
+        {
+          "time": "上午",
+          "name": "Puerto Natales 鎮中心漫步",
+          "emoji": "🚶",
+          "note": "海濱打卡黑頸天鵝 + 買紀念品"
+        },
+        {
+          "time": "15:00",
+          "name": "跨境巴士返 El Calafate",
+          "emoji": "🚌",
+          "note": "5h30m，20:30 到"
+        },
+        {
+          "time": "20:30",
+          "name": "入住 Matices Hostel Terminal",
+          "emoji": "🏨",
+          "note": "巴士站旁步行 3 分鐘"
+        }
+      ]
+    },
+    {
+      "day": "12",
+      "date": "2026-12-22",
+      "city": "El Chaltén",
+      "label": "前往世界徒步之都",
+      "emoji": "🚌",
+      "color": "#16a34a",
+      "lat": -49.33,
+      "lng": -72.89,
+      "stops": [
+        {
+          "time": "10:00",
+          "name": "巴士 El Calafate → El Chaltén",
+          "emoji": "🚌",
+          "note": "3 小時"
+        },
+        {
+          "time": "13:00",
+          "name": "入住 Rancho Grande Hostel",
+          "emoji": "🏨",
+          "note": "24h 餐廳"
+        },
+        {
+          "time": "下午",
+          "name": "送洗排汗衣 + 查天氣預報",
+          "emoji": "🧺",
+          "note": "查 Fitz Roy 天氣彈性調整"
+        }
+      ]
+    },
+    {
+      "day": "13",
+      "date": "2026-12-23",
+      "city": "El Chaltén",
+      "label": "Fitz Roy 終極挑戰",
+      "emoji": "🥾",
+      "color": "#16a34a",
+      "lat": -49.27,
+      "lng": -73.0,
+      "stops": [
+        {
+          "time": "06:30",
+          "name": "出發 → Laguna de los Tres",
+          "emoji": "🥾",
+          "note": "往返 22km，8-10 小時"
+        },
+        {
+          "time": "途經",
+          "name": "Laguna Capri",
+          "emoji": "🏞️",
+          "note": "飽覽菲茨羅伊峰"
+        },
+        {
+          "time": "終點",
+          "name": "Fitz Roy 正前方三座冰川湖",
+          "emoji": "🏔️",
+          "note": "最後 1km「魔鬼坡」攀升 400m"
+        }
+      ]
+    },
+    {
+      "day": "14",
+      "date": "2026-12-24",
+      "city": "El Chaltén",
+      "label": "Cerro Torre 輕健行",
+      "emoji": "🏔️",
+      "color": "#16a34a",
+      "lat": -49.33,
+      "lng": -73.02,
+      "stops": [
+        {
+          "time": "出發",
+          "name": "Laguna Torre 徒步",
+          "emoji": "🥾",
+          "note": "往返 18km，6-7 小時，坡度平緩"
+        },
+        {
+          "time": "終點",
+          "name": "Laguna Torre 浮冰湖",
+          "emoji": "🧊",
+          "note": "正對尖銳如針的托雷峰"
+        },
+        {
+          "time": "16:00",
+          "name": "返鎮 + 取回洗衣",
+          "emoji": "🧺",
+          "note": "放鬆下午茶"
+        }
+      ]
+    },
+    {
+      "day": "15",
+      "date": "2026-12-25",
+      "city": "El Chaltén",
+      "label": "聖誕休整日",
+      "emoji": "☕",
+      "color": "#16a34a",
+      "lat": -49.33,
+      "lng": -72.89,
+      "stops": [
+        {
+          "time": "自然醒",
+          "name": "木屋 Cafe + 手工甜點",
+          "emoji": "☕",
+          "note": "聖誕節慢活"
+        },
+        {
+          "time": "散步",
+          "name": "Mirador de los Cóndores 觀景台",
+          "emoji": "🌄",
+          "note": "眺望全鎮 + 群山全景"
+        },
+        {
+          "time": "整理",
+          "name": "準備明日飛烏斯懷亞",
+          "emoji": "🎒",
+          "note": "整理行裝"
+        }
+      ]
+    },
+    {
+      "day": "16",
+      "date": "2026-12-26",
+      "city": "Ushuaia",
+      "label": "飛抵世界盡頭",
+      "emoji": "✈️",
+      "color": "#4f46e5",
+      "lat": -54.8,
+      "lng": -68.3,
+      "stops": [
+        {
+          "time": "10:00",
+          "name": "巴士 El Chaltén → FTE 機場",
+          "emoji": "🚌",
+          "note": "12:20 到"
+        },
+        {
+          "time": "16:30",
+          "name": "AR1896 飛烏斯懷亞 (USH)",
+          "emoji": "✈️",
+          "note": "17:50 抵達"
+        },
+        {
+          "time": "19:30",
+          "name": "El Viejo Marino 帝王蟹晚餐",
+          "emoji": "🦀",
+          "note": "排隊食現撈南極帝王蟹"
+        }
+      ]
+    },
+    {
+      "day": "17",
+      "date": "2026-12-27",
+      "city": "Ushuaia",
+      "label": "企鵝島 + 比格爾海峽",
+      "emoji": "🐧",
+      "color": "#4f46e5",
+      "lat": -54.9,
+      "lng": -67.4,
+      "stops": [
+        {
+          "time": "08:30",
+          "name": "Muelle Turístico 碼頭集合",
+          "emoji": "⛵",
+          "note": "PiraTour 全日團"
+        },
+        {
+          "time": "上午",
+          "name": "登陸 Isla Martillo 企鵝島",
+          "emoji": "🐧",
+          "note": "與麥哲倫/巴布亞企鵝同行 1 小時"
+        },
+        {
+          "time": "下午",
+          "name": "比格爾海峽巡航",
+          "emoji": "🌊",
+          "note": "海獅島 + 鳥島 + 紅白燈塔"
+        },
+        {
+          "time": "晚上",
+          "name": "Casimiro Biguá 烤小羔羊",
+          "emoji": "🍖",
+          "note": "慢火炭烤 + 阿根廷紅酒"
+        }
+      ]
+    },
+    {
+      "day": "18",
+      "date": "2026-12-28",
+      "city": "Buenos Aires",
+      "label": "Martial 冰川 → 直飛 BA",
       "emoji": "🏔️",
       "color": "#f59e0b",
+      "lat": -34.6,
+      "lng": -58.38,
       "stops": [
-        { "time": "09:00", "name": "伊瓜蘇 → 庫斯科 (CUZ)", "emoji": "✈️", "lat": -25.517, "lng": -54.586, "note": "轉機 · 約 5 小時" },
-        { "time": "16:00", "name": "庫斯科酒店", "emoji": "🏨", "lat": -13.532, "lng": -71.968, "note": "適應高海拔 (3,400m)" }
+        {
+          "time": "09:30",
+          "name": "Martial Glacier 山腳茶館",
+          "emoji": "🏔️",
+          "note": "La Cabaña Casa de Té 熱朱古力 + 蛋糕"
+        },
+        {
+          "time": "12:30",
+          "name": "Infotur 吸 6 個極南紀念印",
+          "emoji": "⚓",
+          "note": "憑護照免費"
+        },
+        {
+          "time": "13:00",
+          "name": "Ramos Generales 復古餐廳",
+          "emoji": "🍽️",
+          "note": "百年老雜貨鋪改建"
+        },
+        {
+          "time": "17:40",
+          "name": "AR1879 飛布宜諾斯艾利斯",
+          "emoji": "✈️",
+          "note": "21:10 抵 AEP"
+        }
       ]
     },
     {
-      "day": 6,
-      "date": "2026-03-06",
-      "label": "馬丘比丘",
-      "emoji": "🗿",
-      "color": "#e11d48",
+      "day": "19",
+      "date": "2026-12-29",
+      "city": "Buenos Aires",
+      "label": "《春光乍洩》電影巡禮",
+      "emoji": "🎬",
+      "color": "#f59e0b",
+      "lat": -34.6,
+      "lng": -58.38,
       "stops": [
-        { "time": "05:00", "name": "庫斯科 → 熱水鎮", "emoji": "🚂", "lat": -13.532, "lng": -71.968, "note": "早班火車" },
-        { "time": "08:00", "name": "馬丘比丘", "emoji": "🏔️", "lat": -13.163, "lng": -72.545, "note": "入場 · 日出時分" }
+        {
+          "time": "09:30",
+          "name": "Plaza de Mayo + 玫瑰宮",
+          "emoji": "🏛️",
+          "note": "Subte D 線直達"
+        },
+        {
+          "time": "12:00",
+          "name": "中央飯店電影朝聖午餐",
+          "emoji": "🍜",
+          "note": "Restaurante Chino Central"
+        },
+        {
+          "time": "14:00",
+          "name": "Café Tortoni + San Telmo 古董街",
+          "emoji": "☕",
+          "note": "百年名店 + 鵝卵石老街"
+        },
+        {
+          "time": "17:30",
+          "name": "Palermo Soho 烤肉大餐",
+          "emoji": "🍖",
+          "note": "Asado 阿根廷頂級烤肉"
+        }
+      ]
+    },
+    {
+      "day": "20",
+      "date": "2026-12-30",
+      "city": "Buenos Aires",
+      "label": "Recoleta & La Boca",
+      "emoji": "🎨",
+      "color": "#f59e0b",
+      "lat": -34.6,
+      "lng": -58.38,
+      "stops": [
+        {
+          "time": "09:30",
+          "name": "El Ateneo 最美書店",
+          "emoji": "📚",
+          "note": "雅典耀書店，免費"
+        },
+        {
+          "time": "10:30",
+          "name": "Recoleta 公墓（貝隆夫人墓）",
+          "emoji": "⚰️",
+          "note": "只收信用卡"
+        },
+        {
+          "time": "12:30",
+          "name": "La Boca Caminito 彩虹街",
+          "emoji": "🌈",
+          "note": "彩繪鐵皮屋 + 街頭探戈"
+        },
+        {
+          "time": "21:30",
+          "name": "Tango Porteño 探戈秀",
+          "emoji": "💃",
+          "note": "Cerrito 570"
+        }
+      ]
+    },
+    {
+      "day": "21",
+      "date": "2026-12-31",
+      "city": "Buenos Aires",
+      "label": "Puerto Madero + 除夕倒數",
+      "emoji": "🎉",
+      "color": "#f59e0b",
+      "lat": -34.6,
+      "lng": -58.38,
+      "stops": [
+        {
+          "time": "10:00",
+          "name": "Puerto Madero 水岸 + 女人橋",
+          "emoji": "🌉",
+          "note": "Puente de la Mujer"
+        },
+        {
+          "time": "13:00",
+          "name": "Palermo Soho 選品店衝刺",
+          "emoji": "🛍️",
+          "note": "⚠️ 除夕 16:00 全城收爐"
+        },
+        {
+          "time": "18:00",
+          "name": "除夕晚餐 (Airbnb)",
+          "emoji": "🍽️",
+          "note": "José A. Cabrera 4304"
+        },
+        {
+          "time": "21:00",
+          "name": "Plaza Serrano 跨年倒數",
+          "emoji": "🎆",
+          "note": "迎接 2027"
+        }
+      ]
+    },
+    {
+      "day": "22",
+      "date": "2027-01-01",
+      "city": "Buenos Aires",
+      "label": "元旦慢活 → 返港",
+      "emoji": "🌳",
+      "color": "#f59e0b",
+      "lat": -34.6,
+      "lng": -58.38,
+      "stops": [
+        {
+          "time": "上午",
+          "name": "Bosques de Palermo + 玫瑰園",
+          "emoji": "🌹",
+          "note": "元旦公園免費開放"
+        },
+        {
+          "time": "中午",
+          "name": "Puerto Madero 水岸 Cafe",
+          "emoji": "☕",
+          "note": "元旦博物館休業"
+        },
+        {
+          "time": "19:30",
+          "name": "Uber 前往 EZE 機場",
+          "emoji": "🚕",
+          "note": "預留 3-4 小時"
+        },
+        {
+          "time": "23:55",
+          "name": "TK16 起飛返港",
+          "emoji": "✈️",
+          "note": "A350-900"
+        }
+      ]
+    },
+    {
+      "day": "23",
+      "date": "2027-01-02",
+      "city": "Istanbul",
+      "label": "伊斯坦堡中轉",
+      "emoji": "✈️",
+      "color": "#6b7280",
+      "lat": 41.28,
+      "lng": 28.98,
+      "stops": [
+        {
+          "time": "22:35",
+          "name": "抵伊斯坦堡機場 (IST)",
+          "emoji": "✈️",
+          "note": "轉機停留 3h20m"
+        },
+        {
+          "time": "01:55",
+          "name": "TK70 飛香港",
+          "emoji": "✈️",
+          "note": "注意登機閘口變更"
+        }
+      ]
+    },
+    {
+      "day": "24",
+      "date": "2027-01-03",
+      "city": "Hong Kong",
+      "label": "返抵香港",
+      "emoji": "🏠",
+      "color": "#6b7280",
+      "lat": 22.32,
+      "lng": 114.17,
+      "stops": [
+        {
+          "time": "01:55",
+          "name": "TK70 起飛",
+          "emoji": "✈️",
+          "note": "Boeing 777"
+        },
+        {
+          "time": "17:05",
+          "name": "平安降落香港 (HKG)",
+          "emoji": "🏠",
+          "note": "圓滿結束 25 天南美之旅"
+        }
       ]
     }
   ]
