@@ -11,7 +11,7 @@ export default function App({ Component, pageProps }) {
   const isActive = (path) => router.pathname === path ? 'active' : ''
 
   // 獨立頁面（旅行 plan）不顯示 Equity Lab nav
-  const isStandalone = router.pathname === '/sa-trip-plan'
+  const isStandalone = router.pathname === '/sa-trip-plan' || router.pathname.startsWith('/sa-trip-plan/')
 
   const links = [
     { href: '/', label: 'Dashboard' },
