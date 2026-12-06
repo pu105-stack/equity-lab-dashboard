@@ -118,7 +118,7 @@ export default function SATripPlan() {
           {/* ===== Special：官方行程 (Wetu) ===== */}
           <div className="sa-list-hd" style={{ marginTop: 24 }}>Special</div>
           <div className="sa-sec">
-            <div className="sa-sec-title">🏖️ 官方行程（Wetu Itinerary）</div>
+            <div className="sa-sec-title">🏔️ W Trek Official Itinerary Page</div>
             <div className="sa-wetu-bar">
               <a href={WETU_URL} target="_blank" rel="noopener noreferrer" className="sa-wetu-btn">開啟官方行程 ↗</a>
             </div>
