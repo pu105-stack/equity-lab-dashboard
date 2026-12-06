@@ -74,11 +74,11 @@
       "lat": -25.52,
       "lng": -54.59,
       "city": "Foz do Iguaçu (巴西 🇧🇷) ➡️ Puerto Iguazú (阿根廷 🇦🇷)",
-      "transport": "🚖 00:35 Land IGU Airport ➡️ Taxi / Uber to Hotel Colonial Iguaçu (~10 mins)\n🚐 09:10 Private transfer to Brazil Falls (Cataratas)\n🚐 12:30 Private transfer across border to Flora Apartments (Puerto Iguazú, Argentina) [Booked]\nIguazu transfer order 013-729 \n\nDriving Team WhatsApp \n+55 45 99139 8008\n\nOther questions or emergencies write to info@iguazufalls.travel or communicate through WhatsApp +55 48 99990 9250",
+      "transport": "🚖 00:35 Land IGU Airport ➡️ Taxi / Uber to Hotel Colonial Iguaçu (~10 mins)\n🚐 09:10 Private transfer to Brazil Falls (Cataratas)\n🚐 12:30 Private transfer across border to Jardin de Iguazú (Puerto Iguazú, Argentina) [Booked]\nIguazu transfer order 013-729 \n\nDriving Team WhatsApp \n+55 45 99139 8008\n\nOther questions or emergencies write to info@iguazufalls.travel or communicate through WhatsApp +55 48 99990 9250",
       "accommodation": "🏠 Jardin de Iguazú [Night 1/2]\n• Status: Booked (2 晚)\n• Breakfast: No (Equipped kitchen available)\n• Check-in: 14:00-20:00 / Check-out: 06:00-10:00\n• Pay at property before arrival",
       "tour": "🎟️ Cataratas do Iguaçu (Brazil Side Entry Ticket)\n• Status: Completed",
-      "itinerary": "• 00:35 Land IGU Airport ➡️ Taxi to Hotel Colonial Iguaçu & rest\n• Breakfast at hotel next morning\n• 09:20 Pick-up service to Cataratas del Iguazú (Brazil side)\n• 09:30 Enter park: 欣賞魔鬼喉（Garganta del Diablo）全景與最佳彩虹角度 (10:00-12:00)\n• 12:30 午餐後專車跨境接送 (約 1.5h) 至阿根廷 Flora Apartments 入住休息\n• 20:00 阿根廷特色晚餐",
-      "keyLocs": "Foz do Iguaçu (IGU Airport, Hotel Colonial Iguaçu), Cataratas do Iguaçu (Brazil side), Flora Apartments (Puerto Iguazú, Argentina)",
+      "itinerary": "• 00:35 Land IGU Airport ➡️ Taxi to Hotel Colonial Iguaçu & rest\n• Breakfast at hotel next morning\n• 09:20 Pick-up service to Cataratas del Iguazú (Brazil side)\n• 09:30 Enter park: 欣賞魔鬼喉（Garganta del Diablo）全景與最佳彩虹角度 (10:00-12:00)\n• 12:30 午餐後專車跨境接送 (約 1.5h) 至阿根廷 Jardin de Iguazú 入住休息\n• 20:00 阿根廷特色晚餐",
+      "keyLocs": "Foz do Iguaçu (IGU Airport, Hotel Colonial Iguaçu), Cataratas do Iguaçu (Brazil side), Jardin de Iguazú (Puerto Iguazú, Argentina)",
       "remarks": "巴西瀑布 10:00-12:00 太陽角度最適合觀賞阿根廷側全景，最易影到彩虹。阿根廷人習慣 20:00 後才吃晚餐。",
       "toDo": "✅ Hotel Colonial 已訂; 私人包車跨境已訂; ⏳ 待辦: 11月官網買巴西瀑布門票",
       "links": [
@@ -103,7 +103,7 @@
           "lng": -54.437
         },
         {
-          "name": "Flora Apartments（阿根廷）",
+          "name": "Jardin de Iguazú（阿根廷）",
           "lat": -25.599,
           "lng": -54.572
         }
@@ -118,13 +118,13 @@
       "lat": -25.6,
       "lng": -54.58,
       "city": "Puerto Iguazú (阿根廷 🇦🇷)",
-      "transport": "🚗 Uber between Flora Apartments and Iguazú National Park (Argentina side)\n~taxi take half hours to the fall\n🚕 18:30 Uber to IGR Airport (Cataratas del Iguazú)\n✈️ Aerolíneas Argentinas AR1793\n• 21:25 IGR ➡️ 23:25 AEP (Buenos Aires)\n⏳ Transit at AEP: 7h 45m (Baggage checked through)",
+      "transport": "🚗 Uber between Jardin de Iguazú and Iguazú National Park (Argentina side)\n~taxi take half hours to the fall\n🚕 18:30 Uber to IGR Airport (Cataratas del Iguazú)\n✈️ Aerolíneas Argentinas AR1793\n• 21:25 IGR ➡️ 23:25 AEP (Buenos Aires)\n⏳ Transit at AEP: 7h 45m (Baggage checked through)",
       "accommodation": "🏠 Jardin de Iguazú [Night 2/2]\n• Status: Booked (2 晚)\n• Breakfast: No (Equipped kitchen available)\n• Check-in: 14:00-20:00 / Check-out: 06:00-10:00\n• Pay at property before arrival",
       "tour": "🎟️ Iguazú National Park (Argentina Side Entry Ticket) [已預訂門票]\n🚤 Iguazu Jungle: Gran Aventura Speedboat (衝瀑布快艇 + 雨林越野卡車) [已預訂快艇]",
       "itinerary": "• 08:00：準時入園 ➡️ 搭第一班小火車直衝 魔鬼咽喉（Garganta del Diablo）（趁旅行團未到，影無人空景）。\n• 10:30：搭小火車返回 Central Station，步行前往 La Gran Aventura 集合點，換拖鞋、將波鞋同隨身物品入防水袋。\n• 11:30 – 13:30：參加 La Gran Aventura（約 2 小時，包雨林卡車導賞 + 衝瀑布）。   \n• 13:30 – 14:30：上岸換返乾衫/波鞋，喺園區餐廳食午餐休息。\n• 14:30 – 17:00：行 上環線（Upper Circuit） 同 下環線（Lower Circuit），從唔同角度俯瞰同平視瀑布群，完美收工！\n• 18:30 Uber 前往 IGR 機場，搭乘 AR1793 飛往布宜諾斯艾利斯 AEP 轉機\n\n• 前往 Sendero Yacaratiá 集合點，先坐 8 公里嘅敞篷越野卡車穿過導覽叢林，再喺碼頭換上衝鋒艇衝入瀑布！\n• 必備：穿著拖鞋/涼鞋，準備好防水袋（船家會發大袋放背包），必定會由頭濕到腳內褲！",
       "keyLocs": "Sendero Verde, Estación Cataratas, Garganta del Diablo (魔鬼咽喉), Paseo Superior, Paseo Inferior, Sendero Yacaratiá, IGR Airport, AEP Airport",
       "remarks": "衝瀑布必定濕透，必著涼鞋/拖鞋，帶備防水袋及乾淨替換衣物。出境阿根廷飛 Calafate，行李直掛。",
-      "toDo": "✅ Flora Apts 已訂; 阿根廷瀑布門票 & Gran Aventura 快艇已付款; 境內機票 AR1793 已出票",
+      "toDo": "✅ Jardin de Iguazú 已訂; 阿根廷瀑布門票 & Gran Aventura 快艇已付款; 境內機票 AR1793 已出票",
       "links": [
         "https://ventaweb.apn.gob.ar/reserva/IGR",
         "https://tickets.iguazujungle.com/en/reserva"
