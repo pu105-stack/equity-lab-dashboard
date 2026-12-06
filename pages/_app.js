@@ -19,6 +19,7 @@ export default function App({ Component, pageProps }) {
     { href: '/long-trade-system', label: 'Long Trade System' },
     { href: '/day-trading-system', label: 'Day Trading' },
     { href: '/system', label: 'System' },
+    { href: '/sa-trip-plan', label: '🗺️ SA Trip' },
   ]
 
   return (

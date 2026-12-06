@@ -1,0 +1,78 @@
+{
+  "title": "South America 2026",
+  "subtitle": "南美之旅",
+  "startDate": "2026-03-01",
+  "endDate": "2026-03-06",
+  "note": "【SAMPLE 佔位資料】等 XLSX 到咗之後會換成真實行程",
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-03-01",
+      "label": "抵達 · 里約熱內盧",
+      "emoji": "✈️",
+      "color": "#ff6b35",
+      "stops": [
+        { "time": "14:30", "name": "抵達里約熱內盧 (GIG)", "emoji": "✈️", "lat": -22.81, "lng": -43.25, "note": "國際航班到達" },
+        { "time": "16:00", "name": "Copacabana 酒店", "emoji": "🏨", "lat": -22.971, "lng": -43.185, "note": "Check-in · 休息" },
+        { "time": "19:00", "name": "Copacabana 海灘散步", "emoji": "🏖️", "lat": -22.97, "lng": -43.18, "note": "黃昏海邊" }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-03-02",
+      "label": "里約 · 城市觀光",
+      "emoji": "⛰️",
+      "color": "#2563eb",
+      "stops": [
+        { "time": "09:00", "name": "基督像 (Cristo Redentor)", "emoji": "🗿", "lat": -22.952, "lng": -43.211, "note": "坐小火車上 Corcovado" },
+        { "time": "13:00", "name": "糖麵包山 (Pão de Açúcar)", "emoji": "🚠", "lat": -22.949, "lng": -43.155, "note": "纜車上山 · 睇日落" },
+        { "time": "18:00", "name": "Lapa 拱門 + 晚餐", "emoji": "🎭", "lat": -22.913, "lng": -43.179, "note": "夜生活區" }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-03-03",
+      "label": "飛往伊瓜蘇",
+      "emoji": "🌊",
+      "color": "#16a34a",
+      "stops": [
+        { "time": "08:00", "name": "里約 → 伊瓜蘇 (IGU)", "emoji": "✈️", "lat": -22.81, "lng": -43.25, "note": "早機 · 約 2 小時" },
+        { "time": "12:00", "name": "伊瓜蘇酒店", "emoji": "🏨", "lat": -25.517, "lng": -54.586, "note": "Check-in" },
+        { "time": "15:00", "name": "伊瓜蘇瀑布 (巴西側)", "emoji": "🌊", "lat": -25.695, "lng": -54.437, "note": "全景步道" }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-03-04",
+      "label": "伊瓜蘇瀑布 · 阿根廷側",
+      "emoji": "💦",
+      "color": "#7c3aed",
+      "stops": [
+        { "time": "08:30", "name": "伊瓜蘇瀑布 (阿根廷側)", "emoji": "💦", "lat": -25.683, "lng": -54.445, "note": "魔鬼咽喉 (Garganta del Diablo)" },
+        { "time": "14:00", "name": "瀑布衝鋒艇", "emoji": "🚤", "lat": -25.68, "lng": -54.44, "note": "坐船近距離感受瀑布" }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-03-05",
+      "label": "飛往庫斯科",
+      "emoji": "🏔️",
+      "color": "#f59e0b",
+      "stops": [
+        { "time": "09:00", "name": "伊瓜蘇 → 庫斯科 (CUZ)", "emoji": "✈️", "lat": -25.517, "lng": -54.586, "note": "轉機 · 約 5 小時" },
+        { "time": "16:00", "name": "庫斯科酒店", "emoji": "🏨", "lat": -13.532, "lng": -71.968, "note": "適應高海拔 (3,400m)" }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-03-06",
+      "label": "馬丘比丘",
+      "emoji": "🗿",
+      "color": "#e11d48",
+      "stops": [
+        { "time": "05:00", "name": "庫斯科 → 熱水鎮", "emoji": "🚂", "lat": -13.532, "lng": -71.968, "note": "早班火車" },
+        { "time": "08:00", "name": "馬丘比丘", "emoji": "🏔️", "lat": -13.163, "lng": -72.545, "note": "入場 · 日出時分" }
+      ]
+    }
+  ]
+}
