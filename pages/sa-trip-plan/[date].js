@@ -100,7 +100,7 @@ export default function DayDetail({ day, prev, next }) {
 
   // 地圖（每日地點）
   useEffect(() => {
-    if (typeof window === 'undefined' || mapRef.current || !points.length) return
+    if (typeof window === 'undefined' || !points.length) return
     const init = () => {
       if (!window.L) return
       const L = window.L
@@ -133,8 +133,8 @@ export default function DayDetail({ day, prev, next }) {
       s.onload = init
       document.head.appendChild(s)
     }
-    return () => { if (mapRef.current) { mapRef.current.remove(); mapRef.current = null } }
-  }, [])
+    return () => { if (mapRef.current) { mapRef.current.remove(); mapRef.current = null } markersRef.current = [] }
+  }, [day.date])
 
   const focusPoint = (idx) => {
     const mk = markersRef.current[idx]
@@ -152,7 +152,7 @@ export default function DayDetail({ day, prev, next }) {
   useEffect(() => {
     setRemark(localStorage.getItem(remarkKey) || '')
     setRemarkLoaded(true)
-  }, [])
+  }, [remarkKey])
   const saveRemark = (v) => {
     setRemark(v)
     localStorage.setItem(remarkKey, v)
@@ -198,7 +198,7 @@ export default function DayDetail({ day, prev, next }) {
         )}
 
         {points.length > 0 && (
-          <div className="sa-map sa-map-mini" ref={mapEl} />
+          <div className="sa-map sa-map-mini" ref={mapEl} key={day.date} />
         )}
 
         <div className="sa-day-nav">
