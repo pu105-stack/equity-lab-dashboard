@@ -8,6 +8,8 @@ const dayOfWeek = (d) => { const [y, m, day] = d.split('-').map(Number); return 
 
 const HERO = 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg/1280px-Cuernos_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile5.jpg'
 
+const WETU_URL = 'https://wetu.com/ItineraryOutputs/Discovery/665b4065-baae-4416-a88c-ad809c724f34'
+
 const ESSENTIALS = {
   currency: [
     { c: '🇧🇷 巴西', v: '雷亞爾 (BRL)' },
@@ -112,6 +114,15 @@ export default function SATripPlan() {
               </div>
             </div>
           )}
+
+          {/* ===== Special：官方行程 (Wetu) ===== */}
+          <div className="sa-list-hd" style={{ marginTop: 24 }}>Special</div>
+          <div className="sa-sec">
+            <div className="sa-sec-title">🏖️ 官方行程（Wetu Itinerary）</div>
+            <div className="sa-wetu-bar">
+              <a href={WETU_URL} target="_blank" rel="noopener noreferrer" className="sa-wetu-btn">開啟官方行程 ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </>

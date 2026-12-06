@@ -103,3 +103,8 @@
 .sa-flight-btns { display:flex; flex-direction:column; gap:6px; flex-shrink:0; }
 .sa-flight-btns a { font-size:.78rem; font-weight:700; text-decoration:none; color:#2563eb; background:#eff6ff; border:1px solid #bfdbfe; border-radius:8px; padding:6px 12px; text-align:center; white-space:nowrap; }
 .sa-flight-btns a:hover { background:#dbeafe; }
+
+/* ===== Special：Wetu 官方行程 button ===== */
+.sa-wetu-bar { padding:0 16px 16px; }
+.sa-wetu-btn { display:inline-block; font-size:.95rem; font-weight:700; color:#fff; background:#2563eb; border-radius:12px; padding:12px 22px; text-decoration:none; box-shadow:0 2px 8px rgba(37,99,235,.3); }
+.sa-wetu-btn:hover { background:#1d4ed8; }
