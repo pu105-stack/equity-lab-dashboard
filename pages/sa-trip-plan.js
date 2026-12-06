@@ -12,6 +12,16 @@ function iconFor(color) {
   })
 }
 
+const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+const shortDate = (d) => {
+  const [, m, day] = d.split('-').map(Number)
+  return `${m}/${day}`
+}
+const dayOfWeek = (d) => {
+  const [y, m, day] = d.split('-').map(Number)
+  return DOW[new Date(y, m - 1, day).getDay()]
+}
+
 export default function SATripPlan() {
   const mapEl = useRef(null)
   const mapRef = useRef(null)
@@ -93,17 +103,20 @@ export default function SATripPlan() {
           <div className="sa-legend">
             {days.map((d) => (
               <button key={d.day} className={`lg ${activeDay === d.day ? 'on' : ''}`} style={{ background: d.color }} onClick={() => focusDay(d)}>
-                {d.emoji} D{d.day}
+                {d.emoji} {shortDate(d.date)}
               </button>
             ))}
           </div>
           {days.map((d) => (
             <div key={d.day} id={`day-${d.day}`} className={`sa-day ${activeDay === d.day ? 'open' : ''}`}>
               <div className="sa-day-head" onClick={() => setActiveDay(activeDay === d.day ? null : d.day)}>
-                <div className="sa-day-badge" style={{ background: d.color }}>D{d.day}</div>
+                <div className="sa-day-badge" style={{ background: d.color }}>
+                  <span className="d">{shortDate(d.date)}</span>
+                  <span className="w">{dayOfWeek(d.date)}</span>
+                </div>
                 <div className="t">
                   <b>{d.emoji} {d.label}</b>
-                  <span>{d.date} · {d.city}</span>
+                  <span>{d.city}</span>
                 </div>
                 <span className="arrow">▼</span>
               </div>
