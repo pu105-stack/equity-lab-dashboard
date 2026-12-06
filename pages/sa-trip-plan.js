@@ -23,19 +23,15 @@ export default function SATripPlan() {
   const { title, subtitle, startDate, endDate, days, note } = tripData
   const totalStops = days.reduce((n, d) => n + d.stops.length, 0)
 
-  // 地圖初始化（Leaflet 由 Head script 載入）
+  // 地圖初始化（Leaflet 動態載入，避免 SSR hydration 問題）
   useEffect(() => {
     if (typeof window === 'undefined' || mapRef.current) return
-    let tries = 0
     const init = () => {
-      if (!window.L) {
-        if (tries++ < 50) return setTimeout(init, 100)
-        return
-      }
+      if (!window.L) return
       const L = window.L
       const map = L.map(mapEl.current, { scrollWheelZoom: false })
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18,
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors', maxZoom: 18,
       }).addTo(map)
 
       const markers = []
@@ -43,7 +39,6 @@ export default function SATripPlan() {
       days.forEach((d) => {
         const dayPts = d.stops.map((s) => [s.lat, s.lng])
         dayPts.forEach((p) => bounds.push(p))
-        // route polyline
         if (dayPts.length > 1) {
           L.polyline(dayPts, { color: d.color, weight: 4, opacity: 0.7, dashArray: d.day === days.length ? '8,10' : null }).addTo(map)
         }
@@ -58,7 +53,13 @@ export default function SATripPlan() {
       mapRef.current = map
       setMapReady(true)
     }
-    init()
+    if (window.L) { init() }
+    else {
+      const s = document.createElement('script')
+      s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'
+      s.onload = init
+      document.head.appendChild(s)
+    }
     return () => { if (mapRef.current) { mapRef.current.remove(); mapRef.current = null } }
   }, [])
 
@@ -78,7 +79,6 @@ export default function SATripPlan() {
       <Head>
         <title>{title}</title>
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" />
       </Head>
       <style>{`
         .sa-page { background:#eef1f5; min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; color:#1f2937; }
