@@ -209,7 +209,7 @@ export default function DayDetail({ day, prev, next }) {
             </Link>
           ) : <span />}
           {next ? (
-            <Link href={`/sa-trip-plan/${next.date}`} className="sa-day-nav-btn" style={{ textAlign: 'right' }}>
+            <Link href={`/sa-trip-plan/${next.date}`} className="sa-day-nav-btn sa-day-nav-next" style={{ textAlign: 'right', background: day.color }}>
               <span className="sa-day-nav-dir">後一天 →</span>
               <span className="sa-day-nav-lbl">{next.emoji} {shortDate(next.date)} {next.label}</span>
             </Link>

@@ -42,6 +42,9 @@
 .sa-day-nav-btn { flex:1; background:#fff; border-radius:12px; padding:10px 14px; text-decoration:none; box-shadow:0 2px 8px rgba(0,0,0,.05); min-width:0; }
 .sa-day-nav-dir { display:block; font-size:.72rem; color:#9ca3af; font-weight:700; margin-bottom:3px; }
 .sa-day-nav-lbl { display:block; font-size:.85rem; color:#1f2937; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.sa-day-nav-next { color:#fff; box-shadow:0 3px 10px rgba(0,0,0,.15); }
+.sa-day-nav-next .sa-day-nav-dir { color:rgba(255,255,255,.88); }
+.sa-day-nav-next .sa-day-nav-lbl { color:#fff; }
 
 .sa-day-body { padding-top:14px; }
 
