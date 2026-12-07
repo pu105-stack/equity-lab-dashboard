@@ -5897,6 +5897,66 @@
         "AI 半導體: NVDA",
         "AI 數據基建: SNOW"
       ]
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-07",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "明確 risk-off — AI 半導體暴跌(NVDA -7.8%, AVGO -7.8%)拖累 SPY -1.5%；資金避險(黃金+1.2%、能源防禦股穩)。本週 FOMC 預期加息 + CPI 構成最大 macro 壓力",
+      "headlines": [
+        "[RECENT] WATCH: NVDA — 10-Q 延遲+承認 material weakness",
+        "[NEW] WATCH: FOMC 本週預期加息 + CPI",
+        "[NEW] ACTION: LNG/Cheniere — 歐洲能源危機，美國 LNG 出口商受惠",
+        "[RECENT] ACTION: DEFENSE — 全球軍工營收創新高",
+        "[NEW] ACTION: TTWO — GTA VI 令 PS5 賣斷市"
+      ],
+      "opportunities": [
+        "LNG (Cheniere): 歐洲冬季能源危機 → 美國 LNG 出口商受惠，近52週高位",
+        "DEFENSE: SIPRI 全球軍工營收創紀錄 + 中東多線衝突，$1.5T budget 背景",
+        "TTWO: GTA VI 令 PS5 賣斷市，硬體+軟體雙催化"
+      ],
+      "analysis": "AI 半導體 complex 處於嚴重熊市：NVDA 由年高位 $243 累跌 43% 至 $138.81，市值 $3.35T 被 AAPL($5.03T) 超越；AVGO -36%、KLAC -52%。NVDA 10-Q 延遲 + 承認內控 material weakness 係新鮮負面催化。本週 FOMC 預期加息(Warsh 鷹派) + CPI 構成 macro 壓力，風險資產全線承壓。防禦性資金流入黃金(+1.2%)、能源(XOM +0.6%)、軍工。",
+      "risks": [
+        "NVDA 10-Q miss + 內控 material weakness，AI 情緒持續惡化",
+        "FOMC 若確認加息，風險資產再跌一浸",
+        "Crypto 恐慌指數破 FTX 紀錄，量子安全 narrative 擴散"
+      ],
+      "my_take": "市場正經歷 AI 估值去槓桿 + 鷹派 Fed 雙重打擊。NVDA 嘅 10-Q 延遲係 concrete catalyst，但 -43% 已大幅反映。值得留意嘅係防禦輪動：能源(LNG 出口商)、軍工(SIPRI 紀錄)、黃金都喺結構性強勢。Contrarian 角度：比特幣恐慌指數破 FTX 紀錄 + CZ 稱底部接近，可能係極度恐慌嘅反向信號。",
+      "key_takeaways": [
+        "AI 半導體熊市深化：NVDA -43%、AVGO -36%、KLAC -52% 自年高位",
+        "本週 FOMC 加息預期 + CPI = 最大 macro 風險",
+        "防禦輪動：能源出口商 + 軍工 + 黃金結構性強",
+        "Crypto 恐慌指數破 FTX 紀錄，極度恐慌區域"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-07",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "Risk-off — AI 半導體暴跌（NVDA/AVGO -7.8%）拖累 SPY -1.5%，資金轉防守（醫療/必需消費/黃金），VIX 破 20",
+      "headlines": [
+        "NVDA 10-Q 延遲 + 承認 material weakness，-7.8%",
+        "Jensen Huang 參議院聽證，政治風險升溫",
+        "新一輪晶片管制溢出至亞洲 AI 數據中心融資",
+        "SIPRI：2025 全球軍工營收創紀錄",
+        "防守輪動：醫療/必需消費/REITs/黃金全線翻綠"
+      ],
+      "opportunities": [
+        "LNG: 歐洲冬季能源危機 + 近 52 週高位，防禦性 energy",
+        "DEFENSE: SIPRI 全球軍工營收紀錄 + 中東衝突，獨立於 AI trade",
+        "AVGO: 12/9 業績 = AI 半導體終極測試（$21.7B AI revenue）",
+        "防守輪動: XLV 醫療係 leader，pre-FOMC 順風"
+      ],
+      "analysis": "# 🌙 Evening Review — 2026年12月7日（回顧12月4日美股）\n\n## Fed Context — 宏觀背景\n\nFOMC 時間表確認 **Dec 8-9 會議（SEP dot plot + 記者會）**，利率決議落喺 Dec 10 03:00 HKT。本週係 macro 地獄週：**FOMC 加息決議（週三）+ CPI（週四）** 背靠背。市場定價鷹派加息（Warsh regime，10Y 企穩 5% 上方、聯邦基金有效利率 3.88%、9 月已加一次息），本週末 Fed 只有 schedule 確認 + 銀行併購審批，**冇新 hawkish signal**——即係話鷹派 narrative 已經 fully price in，反而係決議當日嘅 dot plot 會唔會比預期更鷹先係變數。\n\n## 📰 今日重點頭條\n\n1. **[marketwatch] Jensen Huang 參議院聽證「revealing — but not because of his answers」** — NVDA 政治風險升溫（NC 有 cover NVDA 但未 catch 到聽證細節）\n2. **[多源] NVDA 10-Q 延遲 + 承認 material weakness** — 今日 AI 暴跌嘅 concrete catalyst（NC ✓ 捕捉到）\n3. **[investing_com] 新一輪美國晶片管制 → 銀行加緊審查亞洲 AI 數據中心融資** — 管制升級溢出至融資端（raw 先見到）\n4. **[defense_news] SIPRI：2025 全球軍工營收創紀錄** — 軍工結構性強勢再確認（NC ✓ 捕捉到）\n5. **[cnbc] NSA 考慮限制 AI 密碼學工作** — cyber/quantum 主題延續（NC 週五曾 flag quantum 超買）\n6. **[nytimes] 以色列 Gadi Eisenkot 準備組建新政府** — 中東政局新變數（raw 先見到）\n7. **[nytimes] 烏克蘭將領稱與俄羅斯談判「冇理由」** — 地緣僵局持續（raw 先見到）\n8. **[investing_com] 中國軍工企業營收反腐後轉正** — 全球軍工景氣跨國驗證\n9. **[cointelegraph] 比特幣恐慌指數破 FTX 紀錄 + NSA 後門疑雲** — 加密極度恐慌（NC ✓ 捕捉到）\n10. **[bloomberg] 油價：CIA 稱伊朗石油出口年底枯竭** — 油價未見恐慌但供給風險醞釀（NC ✓ 捕捉到）\n\n## 📊 Market Recap\n\n- **SPY -1.50%** / **QQQ -2.64%** / **DIA -0.81%** — 大型科技拖累，道指相對抗跌\n- **VIX +17.4% 至 21.67**，正式突破 20 關鍵門檻（前值 18.46）——risk-off 確認\n- 板塊：**XLK -3.76%**（重災區），**XLV +1.57%**（領漲）、XLP +1.00%、XLRE +1.07%、XLB +0.75%、GLD +1.19%\n- **防守輪動確認**：醫療/必需消費/REITs/黃金全線翻綠，科技單邊重創——典型 pre-FOMC de-risking\n\n## 🔥 Notable Movers\n\n- **NVDA -7.8% → $138.81**：10-Q 延遲 + material weakness，年高位累跌 43%\n- **AVGO -7.8% → $317.18**：sympathy 跌幅 + 業績前 de-risking（12/9 盤後業績）\n- **KLAC -5.6% → $145.65**：2027 增長故事被 AI selloff 淹沒\n- **TTWO +1.4% → $232.38**：GTA VI 題材，50 日線之上\n- **LNG +0.34% → $324.61**：近 52 週高位，防禦性 energy\n- **GLD +1.19%**：避險資金湧入\n\n## 📰 News That Mattered\n\n今日唯一 concrete catalyst 係 **NVDA 10-Q 延遲**——呢個唔係純 macro selloff，而係有個股級別嘅壞消息觸發。但要注意：-43% 由年高位累跌，已經大幅反映。\n\n**NC calls 檢討（全中）：** ACTION 三項（LNG/DEFENSE/TTWO）全部 hold 得住、冇被拖落水；WATCH 四項（NVDA/MACRO/KLAC/CRYPTO）全部應驗。NC 嘅 risk-off 主 thesis 完全正確。唯一 NC 冇 cover 到嘅係 **晶片管制溢出至亞洲 AI 數據中心融資**（raw headline 先見到）——呢個係 NVDA 之外、AI capex 敘事嘅第二條裂痕。\n\n## 🎯 Opportunities Carry Forward\n\n- **防守輪動**：XLV（醫療）+1.57% 係今日 leader，pre-FOMC de-risking 下防守板塊係順風方向\n- **LNG/Cheniere**：歐洲冬季能源危機 + 近 52 週高位，防禦性 energy 結構性強勢，值得繼續睇\n- **DEFENSE**：SIPRI 全球軍工營收創紀錄 + 中東多線衝突，$1.5T budget 背景，獨立於 AI trade\n- **AVGO 12/9 業績 = AI 半導體終極測試**：Q4 guide $34.8B、AI 晶片 $21.7B（佔營收 62%）——若確認 AI 需求，會改寫成個 semi thesis\n- **Contrarian NVDA**：-43% 已 wash out 大量多頭，若 10-Q 延遲只係會計程序問題而非基本面裂縫，極度恐慌位可能係反向信號\n\n## ⚠️ Risks / Watchlist（macro_calendar SOURCE OF TRUTH）\n\n- **🔴 FOMC 決議 Dec 10 03:00 HKT（HIGH）** — 市場預期加息，SEP dot plot + 記者會\n- **🔴 CPI Dec 10 09:30PM HKT（HIGH）** — 隔日通脹數據，加息後即考驗\n- **🔴 Existing Home Sales Dec 9 11:00PM HKT（HIGH）** — 房市數據\n- **AVGO 業績 Dec 9 盤後** = 同 FOMC 決議同一晚，double catalyst 波動會極大\n- 今晚（週一）只有 medium 票據拍賣 + NY Fed 通脹預期，**冇 HIGH event**，市場有喘息空間\n\n## 💡 My Take\n\n今日係典型 pre-FOMC de-risking：AI 半導體喺 NVDA 10-Q 延遲催化下暴跌，資金流入防守板塊（醫療/必需消費/黃金），VIX 破 20。但鷹派 narrative 已經 fully price in（10Y 5% + 加息定價 + 9 月已加一次），真正嘅變數係本週三 FOMC dot plot 同 AVGO 業績呢兩個撞埋同一晚嘅 catalyst。\n\n**Bias：neutral-to-cautious into FOMC。** 但 contrarian setup 喺度形成——如果 FOMC 意外鴿派（pause）或者 AVGO 用 $21.7B AI revenue 確認需求，semis 會暴力反彈；如果 dot plot 更鷹 + AVGO guide 失望，則會再試一輪低位。關鍵觀察數字就係 **AVGO 嗰 $21.7B AI 晶片收入**。\n",
+      "risks": [
+        "FOMC 決議 Dec 10 03:00 HKT（HIGH）— 市場預期加息 + dot plot",
+        "CPI Dec 10 09:30PM HKT（HIGH）— 加息後即考驗",
+        "AVGO 業績 Dec 9 盤後 = 同 FOMC 撞同一晚，波動極大",
+        "NVDA 政治/監管風險（聽證 + 晶片管制溢出）"
+      ],
+      "my_take": "本週 macro 地獄週：FOMC 加息決議（週三）同 AVGO 業績撞同一晚，隔日 CPI。今日 AI 半導體喺 NVDA 10-Q 延遲催化下暴跌、資金轉防守、VIX 破 20。鷹派 narrative 已 fully price in，真正變數係 FOMC dot plot + AVGO $21.7B AI revenue。Bias neutral-to-cautious，但 contrarian setup 形成中。"
     }
   ],
   "news_curator": [
