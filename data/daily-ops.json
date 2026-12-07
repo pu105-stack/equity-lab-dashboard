@@ -5899,38 +5899,6 @@
       ]
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-07",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "明確 risk-off — AI 半導體暴跌(NVDA -7.8%, AVGO -7.8%)拖累 SPY -1.5%；資金避險(黃金+1.2%、能源防禦股穩)。本週 FOMC 預期加息 + CPI 構成最大 macro 壓力",
-      "headlines": [
-        "[RECENT] WATCH: NVDA — 10-Q 延遲+承認 material weakness",
-        "[NEW] WATCH: FOMC 本週預期加息 + CPI",
-        "[NEW] ACTION: LNG/Cheniere — 歐洲能源危機，美國 LNG 出口商受惠",
-        "[RECENT] ACTION: DEFENSE — 全球軍工營收創新高",
-        "[NEW] ACTION: TTWO — GTA VI 令 PS5 賣斷市"
-      ],
-      "opportunities": [
-        "LNG (Cheniere): 歐洲冬季能源危機 → 美國 LNG 出口商受惠，近52週高位",
-        "DEFENSE: SIPRI 全球軍工營收創紀錄 + 中東多線衝突，$1.5T budget 背景",
-        "TTWO: GTA VI 令 PS5 賣斷市，硬體+軟體雙催化"
-      ],
-      "analysis": "AI 半導體 complex 處於嚴重熊市：NVDA 由年高位 $243 累跌 43% 至 $138.81，市值 $3.35T 被 AAPL($5.03T) 超越；AVGO -36%、KLAC -52%。NVDA 10-Q 延遲 + 承認內控 material weakness 係新鮮負面催化。本週 FOMC 預期加息(Warsh 鷹派) + CPI 構成 macro 壓力，風險資產全線承壓。防禦性資金流入黃金(+1.2%)、能源(XOM +0.6%)、軍工。",
-      "risks": [
-        "NVDA 10-Q miss + 內控 material weakness，AI 情緒持續惡化",
-        "FOMC 若確認加息，風險資產再跌一浸",
-        "Crypto 恐慌指數破 FTX 紀錄，量子安全 narrative 擴散"
-      ],
-      "my_take": "市場正經歷 AI 估值去槓桿 + 鷹派 Fed 雙重打擊。NVDA 嘅 10-Q 延遲係 concrete catalyst，但 -43% 已大幅反映。值得留意嘅係防禦輪動：能源(LNG 出口商)、軍工(SIPRI 紀錄)、黃金都喺結構性強勢。Contrarian 角度：比特幣恐慌指數破 FTX 紀錄 + CZ 稱底部接近，可能係極度恐慌嘅反向信號。",
-      "key_takeaways": [
-        "AI 半導體熊市深化：NVDA -43%、AVGO -36%、KLAC -52% 自年高位",
-        "本週 FOMC 加息預期 + CPI = 最大 macro 風險",
-        "防禦輪動：能源出口商 + 軍工 + 黃金結構性強",
-        "Crypto 恐慌指數破 FTX 紀錄，極度恐慌區域"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-07",
       "time": "08:32 HKT",
@@ -5957,6 +5925,60 @@
         "NVDA 政治/監管風險（聽證 + 晶片管制溢出）"
       ],
       "my_take": "本週 macro 地獄週：FOMC 加息決議（週三）同 AVGO 業績撞同一晚，隔日 CPI。今日 AI 半導體喺 NVDA 10-Q 延遲催化下暴跌、資金轉防守、VIX 破 20。鷹派 narrative 已 fully price in，真正變數係 FOMC dot plot + AVGO $21.7B AI revenue。Bias neutral-to-cautious，但 contrarian setup 形成中。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-07",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 但回穩跡象 — Fed 加息週(週三)+CPI(週四)前夕，加密反彈 19%、油價回升、NVDA 續跌",
+      "headlines": [
+        "[NEW] ACTION: OIL — 油輪襲擊擴散至 Hormuz 以外，供應風險溢價重燃",
+        "[RECENT] WATCH: BTC-USD — 量子恐慌後反彈 19% 至 $48K，Fed 週成測試",
+        "[RECENT] WATCH: NVDA — 10-Q 延遲 + Dec 9 死線逼近，盤前再跌 4%"
+      ],
+      "opportunities": [
+        "OIL (BP/SHEL/XOM/CVX): 五宗 UAE 外海油輪襲擊 + 美軍攻擊 Gulf of Oman LPG 油輪，油價回升",
+        "Quantum (IONQ/RGTI/QBTS/IBM): 加密恐慌嘅鏟子與鎬 trade",
+        "MU: Bernstein 警告記憶體優勢或逆轉，目標價下調 41%"
+      ],
+      "analysis": "本週主角係 Fed(週三 Dec 9)同 CPI(週四 Dec 10)。Warsh 鷹派 regime 下市場預期加息至 4.25%，Trump 要求大幅減息，兩者對立係最大 macro tension。加密量子恐慌已過高峰，反彈但缺 spot 確認。新鮮 catalyst 係中東油輪襲擊擴散。",
+      "risks": [
+        "NVDA Dec 9 申報若再延遲 → AI 龍頭信任危機加深",
+        "BTC 反彈缺 spot 確認，Fed 加息若超預期 → 假彈再跌",
+        "中東襲擊若擴散 → 油價 spike，通脹預期升溫，Fed 更鷹"
+      ],
+      "my_take": "避險主導但未恐慌。真正 fresh catalyst 係中東油輪襲擊擴散 — 油股係最直接受惠者。加密反彈唔可信（缺 spot），等 Fed/CPI 確認方向先落注。NVDA Dec 9 申報成敗係單一最大 event。",
+      "key_takeaways": [
+        "Fed 週三 + CPI 週四 = 本週 macro 主角",
+        "油輪襲擊擴散至 Hormuz 以外，油股受惠",
+        "NVDA Dec 9 申報死線逼近",
+        "Warren Buffett 逝世，市場已消化"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-07",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Bearish-lean-neutral — AI/半導體 unload + 鷹派 FOMC 前夕 de-risk",
+      "headlines": [
+        "NVDA 累跌 42% 盤前再跌 4%，10-Q 死線 Dec 9 逼近",
+        "FOMC 週三料加息至 4.25%，Trump 要求 giant cut 對立",
+        "中東油輪襲擊擴散，油價回升 $83"
+      ],
+      "focus": [
+        "OIL/能源 BP/SHEL/XOM/CVX — 地緣 escalation 最直接受惠",
+        "AVGO — 週三業績報喺半導體 meltdown 入面",
+        "防禦 rotation：Healthcare / Real Estate"
+      ],
+      "analysis": "# Morning Scan — 2026-12-07（週一）\n\n## 🌍 隔夜市場（上週五收市）\n- SPY $728.08（-1.50%）、QQQ $654.41（-2.64%）、DIA $507.56（-0.81%）\n- 科技股領跌：QQQ 急插 2.6%，半導體/AI 貿易大規模 unload\n- SPY 跌穿 200 日均線（$734.65）落到 $728，50 日線 $753.9 亦失守 — 技術面轉弱\n- VIX 22.24（5 日 +2.6%），升穿 20 警戒線但未恐慌\n- 金價 $3,785 貼歷史高位（加密恐慌推高）；油價 $83.27 因中東回升；BTC 反彈至 $47K\n\n## 📈 昨日爆升／暴跌榜（上週五收市）\n- 爆升榜全係 micro-cap 妖股（ABTS +1939%、VIVS +1914%、CIGL +1755%）— 冇跟進價值，純 pump\n- 暴跌榜有嘢睇：SITM（SiTime，半導體時序股）-70%、Conestoga Small Cap 基金 -66%/-64%\n- 活躍榜先係重點：**NVDA -7.81%**、**SOXL（3x 半導體）-19.78%** — 資金大規模逃離半導體\n\n## 📡 今日重點（macro_calendar = SOURCE OF TRUTH）\n今日（週一）冇 HIGH 事件 — 靜默日，只係 bill auction + NY Fed 消費預期（MED）。\n本週 HIGH 事件：\n- Wed Dec 9 11:00pm HKT：Existing Home Sales\n- **Thu Dec 10 3:00am HKT：FOMC 利率決議（fcast 4.25% = 加息）**\n- **Thu Dec 10 9:30pm HKT：CPI（Core CPI YoY fcast 2.9% vs prev 2.6% = 加速；headline MoM -0.1%）**\n\n## 🔥 Sector Watch\n- Momentum：Healthcare（+0.46%）、Real Estate（+0.43%）、Basic Materials（+0.10%）— 防禦性\n- Risk：Utilities（-2.20%）、Industrials（-2.15%）、Tech（-1.11%）\n- Rotation：錢從科技/公用流出，流入 healthcare/房地產 — 典型 de-risk 訊號\n\n## 🎯 機會（NC ACTION + raw）\n- **OIL／能源（BP/SHEL/XOM/CVX）**：中東油輪襲擊擴散 — 5 宗 UAE 外海襲擊 + 美軍打 Gulf of Oman LPG 油輪。Fresh escalation，油價 $83 回升。唯一「新 catalyst」嘅最直接受惠者。\n- **GLD／黃金**：避險之王敍事，金價 $3,785 貼歷史高位，Fed 週避險需求持續。\n\n## ⚠️ 風險（NC WATCH）\n- **NVDA**：10-Q 延遲 + Dec 9 死線逼近，盤前再跌 4%，累跌 42%（$243→$139）。Miss 死線 = compliance event，會加速 AI unload。\n- **MSTR**：比特幣槓桿代理，$23B 帳面虧損，BTC 若再插 $41K 則強平風險升溫。\n- **MU**：Bernstein 目標價下調 41%，記憶體優勢或逆轉（$1,255 高位回落至 $727）。\n- **ORCL**：死亡交叉（$97.43，低過 50/200 日線），Q2 業績（Dec 14）前夕 -9.5%。\n\n## 📅 未來一個月業績重點\n本週：\n- Tue Dec 8：BHP、SNPS（AMC）、AZO（BMO）\n- **Wed Dec 9：AVGO（$1.6T，AMC）— 半導體 sentiment 試金石**\n- Wed Dec 9：ADBE（AMC）\n- Thu Dec 10：COST（$485B，AMC）\n- Mon Dec 14：ORCL（死亡交叉中）\n下週：\n- Thu Dec 17：MU、ACN、NKE、CTAS\n\n## 📋 Agenda\n- 週三 FOMC（料加息 4.25%）＋ NVDA 10-Q 死線同日落 — 半導體/AI 貿易關鍵日\n- 週三 AVGO 業績 — 報喺 meltdown 入面，半導體情緒風向標\n- 週四 CPI（核心 YoY 加速至 2.9%）— 通脹若超預期，加息 narrative 再強化\n",
+      "risks": [
+        "NVDA 10-Q miss 死線 = compliance event 加速 AI unload",
+        "CPI 核心 YoY 加速至 2.9%",
+        "MSTR 比特幣槓桿強平風險"
+      ],
+      "my_take": "本週兩大 binary catalyst（鷹派加息 4.25% + 核心 CPI 加速至 2.9%）壓喺一個已經在 unload 嘅 AI/半導體 trade 之上。bias 係 bearish-lean-neutral：錢正流入 healthcare/房地產等防禦，流出科技/半導體 — 典型 de-risk。唯一新鮮 catalyst 係中東油輪襲擊擴散，能源係最直接受惠。半導體我唔會而家撈底 — AVGO 週三業績報喺 meltdown 入面係火藥桶，NVDA 週三 10-Q 死線 miss 嘅話會係 compliance event 加速 AI unload。真正要我轉 outright bearish 嘅 trigger：NVDA miss 死線，或 CPI core 超 3%。"
     }
   ],
   "news_curator": [
