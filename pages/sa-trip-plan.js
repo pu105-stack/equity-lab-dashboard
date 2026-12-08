@@ -60,6 +60,7 @@ export default function SATripPlan() {
         </div>
 
         <div className="sa-body">
+          <a href="/South-America-2026.pdf" download="South-America-2026.pdf" className="sa-wetu-btn sa-download-btn">⬇️ 下載完整行程 PDF（26 頁）</a>
           <div className="sa-list-hd">每日行程</div>
           {days.map((d) => (
             <Link key={d.date} href={`/sa-trip-plan/${d.date}`} className="sa-day-row">

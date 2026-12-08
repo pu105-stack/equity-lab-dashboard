@@ -5981,38 +5981,6 @@
       "my_take": "本週兩大 binary catalyst（鷹派加息 4.25% + 核心 CPI 加速至 2.9%）壓喺一個已經在 unload 嘅 AI/半導體 trade 之上。bias 係 bearish-lean-neutral：錢正流入 healthcare/房地產等防禦，流出科技/半導體 — 典型 de-risk。唯一新鮮 catalyst 係中東油輪襲擊擴散，能源係最直接受惠。半導體我唔會而家撈底 — AVGO 週三業績報喺 meltdown 入面係火藥桶，NVDA 週三 10-Q 死線 miss 嘅話會係 compliance event 加速 AI unload。真正要我轉 outright bearish 嘅 trigger：NVDA miss 死線，或 CPI core 超 3%。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-08",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "Risk-off — NVDA 醜聞重創 semis（NVDA -5.7% / TSM -4.9% / AMD -5%），Fed 明日大概率加息壓制風險資產，金價跌穿 $3,800。",
-      "headlines": [
-        "[RECENT] NVDA -5.7% 至 $130.87，Huang 醜聞擴散（股東起訴+DOJ查Alice Huang+秘密北京協議）",
-        "[NEW] Fed 明日(Dec 9)大概率加息，Warsh 鷹派 regime 落地",
-        "[NEW] MSTR 帳面虧損首度超越市值 $27.7B vs $26.2B",
-        "[NEW] 機構量子安全方案落地：BlackRock/Fidelity 護盾 + 量子安全支付跌至 $1",
-        "[NEW] LLY retatrutide 確認最強減肥藥"
-      ],
-      "opportunities": [
-        "LLY: retatrutide 頭對頭確認最強減肥藥，股價僅 +0.3%，催化未完全反映",
-        "CRYPTO: 量子恐慌嘅結構性贏家係 quantum-safe infra，唔係直接 buy BTC",
-        "AMD: 若中國審查被誤殺（非核心風險），可能係 dip-buy 機會"
-      ],
-      "analysis": "市場核心矛盾係「NVDA 醜聞擴散 + Fed 鷹派加息」雙重打擊。NVDA 由 $243 高位跌 46%，scandal 未到終點（Lutnick 本週作證 + Dec 9 死線）。喺 risk-off 環境，value 股今年跑贏 growth（1979 年以來最佳），輪動 theme 值得重視。",
-      "risks": [
-        "NVDA 醜聞擴散至全 semis 板塊（TSM/AMD 齊跌）",
-        "Fed 明日加息 + 前瞻指引偏鷹，risk-off 加劇",
-        "MSTR 槓桿代理風險極端化，帳面虧損 > 市值"
-      ],
-      "my_take": "NVDA 醜聞擴散 + Fed 鷹派加息係當前兩大主線。NVDA 由 $243 高位跌 46%，但 scandal 未到終點（Lutnick 本週作證、Dec 9 死線）。Contrarian angle：LLY 減肥藥催化被忽略（只 +0.3%），quantum-safe infra 係 crypto 恐慌嘅真正結構性贏家，而 value 股今年跑贏 growth（1979 年以來最佳）嘅輪動先係最值得重視嘅 macro 結構。",
-      "key_takeaways": [
-        "NVDA 醜聞未到終點：Lutnick 本週作證 + Dec 9 死線",
-        "Fed 明日(Dec 9)大概率加息，Warsh 鷹派 regime 落地",
-        "Value 股今年跑贏 growth（1979 年以來最佳）— 輪動 theme",
-        "LLY retatrutide 催化被忽略，量子安全 infra 係 crypto 結構性贏家"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-08",
       "time": "08:32 HKT",
@@ -6038,6 +6006,38 @@
         "CPI Dec 10 core YoY 加速至 2.9%"
       ],
       "my_take": "唔係「AI 崩盤」係「AI 內部分裂」：半導體供應商（NVDA/TSM/AMD/MU/SOXL -5%~-13%）被 NVDA 醜聞拖落，但 AI 平台巨頭（META +4%/MSFT +1.9%/GOOGL +0.8%）逆勢上升。市場判嘅係「NVDA 有麻煩」而唔係「AI capex 死刑」，資金由賣鏟轉去用鏟。明日 FOMC 加息(4.25%)+AVGO 業績+NVDA 死線三者疊埋係本週最大波動日，semis 唔接刀，等 AVGO datacenter 指引定奪。防守 + AI 平台巨頭係強勢，LLY 係被忽略嘅催化 setup。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-08",
+      "time": "20:04 HKT",
+      "status": "success",
+      "market_direction": "美股 futures 反彈試止跌，NVDA 續拖 tech 但 cybersecurity/defensive 逆市走強；Fed Dec 9 加息前夕資金輪動向 moat/defensive，FTSE 100 創歴史新高",
+      "headlines": [
+        "[NEW] ACTION: TSLA — Tesla/SpaceX 合併談判告吹",
+        "[NEW] ACTION: CYBERSEC — 網安股成 tech selloff 避風港",
+        "[NEW] ACTION: COPPER — 美國战略储備轉向銅",
+        "[NEW] WATCH: OIL — Hormuz 油輪被襲但 Brent 跌穿 $90"
+      ],
+      "opportunities": [
+        "TSLA: 合併告吹移除治理 overhang，但失去估值催化劑",
+        "CYBERSEC: 量子安全+黑客事件雙催化，CRWD/PANW/ZS",
+        "COPPER: FCX/SCCO 受惠美國战略储備+AI 數據中心需求"
+      ],
+      "analysis": "今日亞洲/歐洲時段主線：① Tesla/SpaceX 合併告吹（新事件）② 網安股定位為 tech selloff 避風港（新輪動主題）③ 美國战略用金屬由稀土擴展到銅④ NVDA 丑聞持續（董事擬再延、中國非公開條件）⑤ Hormuz 再有油輪被襲但油價不起。Fed Dec 9 加息前夕，市場明顯輪動向 defensive/moat，成長股持續受壓。",
+      "risks": [
+        "Fed Dec 9 加息可能超預期，抑制風險資產",
+        "NVDA 10-Q 再延 + 中國協議引爆地緣政治風險",
+        "Hormuz 地緣風險仍位高位，市場可能低估"
+      ],
+      "my_take": "市場明顯輪動：回避成長/科技股，轉向 defensive、moat、網安。Fed 加息前夕還有 NVDA 丑聞，風險傷向偏好仍明顯。值得留意的是銅（美國战略储備新角度）同網安股——這兩個都是新的輪動主題，不是舊故事續報。",
+      "key_takeaways": [
+        "Tesla/SpaceX 合併告吹，移除治理 overhang",
+        "網安股是 tech selloff 中罕見避風港（新輪動）",
+        "美國战略储備由稀土擴展到銅（FCX/SCCO）",
+        "NVDA 丑聞持續：董事擬再延 + 中國非公開條件",
+        "Hormuz 油輪被襲但 Brent 跌穿 $90，風險溢價已消退"
+      ]
     }
   ],
   "news_curator": [
