@@ -6038,6 +6038,33 @@
         "NVDA 丑聞持續：董事擬再延 + 中國非公開條件",
         "Hormuz 油輪被襲但 Brent 跌穿 $90，風險溢價已消退"
       ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-08",
+      "time": "20:32 HKT",
+      "status": "success",
+      "market_direction": "Bearish — FOMC 加息前夕 + NVDA 治理危機，資金輪動去 defensive",
+      "headlines": [
+        "NVDA 股東控告董事會 + 董事擬再延業績申報，半導體重災",
+        "Tesla/SpaceX 合併談判因估值僵局告吹",
+        "FOMC Dec 8-9 會議（加息 + SEP dot plot + 記者會）",
+        "網安股成 tech selloff 避風港",
+        "美國戰略儲備由稀土擴展到銅"
+      ],
+      "focus": [
+        "CYBERSEC (CRWD/PANW/ZS) — defensive rotation 受益",
+        "COPPER (FCX/SCCO) — 戰略儲備新 theme",
+        "AVGO/ADBE — 週三業績，半導體信心 bellwether",
+        "FOMC + CPI — macro 雙重考驗"
+      ],
+      "analysis": "# 開市掃瞄 — 2026-12-08\n\n## Fed Context — macro backdrop\n\n冇新 FOMC statement（最近一份係 Oct 27-28 會議嘅 minutes，Nov 19 已發，非新 decision）。真正焦點係 **FOMC 下次會議 = Dec 8-9**（今日/聽日），**附 SEP（dot plot）+ 記者會**。Rate decision 出爐時間 = 香港時間 **Dec 10 凌晨 3AM**。\n\n市場定價係 **加息**（News Curator 明確寫「Fed Dec 9 加息前夕」）。呢個係成個星期嘅 macro 主軸 —— 加息 + SEP 一齊出，等於鷹派風險一次過釋放。CPI 緊接喺 Dec 10 晚上 9:30PM 出，形成「加息 → CPI」雙重考驗。資金已經用腳投票：QQQ -1.57% vs DIA -0.62%，defensive 明顯跑贏 tech。\n\n## 今日重點頭條（raw headlines，按 impact 排序）\n\n1. **NVDA 治理危機升級** — 股東控告董事會（因回聘 Huang 造成損害）+ 董事擬再延遲業績申報（Semafor）。NVDA 上日 -5.72%，SOXL -12.67%。半導體信心受創。\n2. **Tesla/SpaceX 合併談判告吹** — 估值僵局，突終止 mega-merger 談判。TSLA 上日大跌。\n3. **META MTIA 自研晶片 $20B** — Meta 自研 AI 晶片標價曝光，對 NVDA 依賴度下降嘅又一 signal。\n4. **J&J 指引 7-9% CAGR 至 2032** — 2029 加速，靠新藥。defensive healthcare 有基本盤支撐。\n5. **Hormuz 油輪被襲但 Brent 跌穿 $90** — 地緣風險升溫但油價唔受支持，供應擔憂被 demand 憂慮蓋過。\n6. **Nokia 跌破 buy zone** — Seeking Alpha 睇淡 NOK。\n7. **Gold 牛勢轉弱** — 多個技術分析指 XAUUSD bullish momentum fade、resistance rejection。\n8. **BTC 由低位反彈 20%** — crypto 反彈但動力存疑。\n\n## 隔夜市場\n\n- SPY -0.95% → 721.14；QQQ -1.57% → 644.16；DIA -0.62% → 504.42\n- **SPY 已跌穿 50日線（753.89）同 200日線（734.65）**，技術面偏弱。QQQ 同樣跌穿兩線。\n- VIX 22.21（-4.5%），雖然高企但反而微跌 —— 市場喺消化而非恐慌，未見 capitulation。\n- Oil（USO）-2.24%，地緣升溫但油價跌 —— 反映市場更擔心加息壓 demand。\n- Gold（GLD）-0.15%，避險情緒未完全流入黃金，資金偏向 defensive equity 而非貴金屬。\n\n## 昨日市場爆升／暴跌榜\n\n爆升榜全部係 micro-cap 中國股 / SPAC / 收購空殼（AGXI +513%、JLHL +123%、CHGA +85%、IPXG +85%、ELRY +78%）—— 純投機炒作，冇 sector theme，唔值得跟。\n\n暴跌榜同樣係 micro-cap（SXTC -94%、JYD -74% 等）—— 散戶輪動垃圾股，無啟示性。\n\n**真正 signal 喺活躍榜**：NVDA -5.72%、SOXL -12.67% —— 半導體被大規模抛售。呢個係今日要跟嘅主線，唔係 micro-cap 噪音。\n\n## 今日重點事件（macro_calendar.json 為準）\n\n今日（Dec 8）全部 MED 級別：ADP 週度就業、貿易帳、10年債拍賣、API 原油庫存 —— 冇 HIGH 事件，市場等 FOMC。\n\n本週 HIGH 事件：\n- 🔴 **Dec 10 3AM HKT — FOMC 利率決議（Dec 9 會議）** ← 全週核心\n- 🔴 Dec 10 9:30PM HKT — CPI（核心/整體 MoM & YoY）\n- 🔴 Dec 9 11PM HKT — Existing Home Sales\n- 🔴 Dec 15 9:30PM HKT — PPI\n\n## Sector Watch\n\n- **強勢/避風港**：Cybersecurity（CRWD/PANW/ZS）— tech selloff 中逆市走強，defensive moat。\n- **新主題**：Copper（FCX/SCCO）— 美國戰略儲備由稀土擴展到銅，全新輪動 story。\n- **風險**：Semiconductors — NVDA 治理危機 + 加息壓力，SOXL -12.67% 反映槓桿盤恐慌。\n- **觀望**：Energy — 地緣升溫但油價跌，demand 憂慮主導。\n\n## 機會（From News Curator consolidate）\n\n**🎯 ACTION**\n1. **CYBERSEC (CRWD/PANW/ZS)** — tech 恐慌中嘅避風港。今日部署：FOMC 前夕續強，可作 defensive 對沖。留意 FOMC 後會否因「risk-on 反彈」而被獲利回吐。\n2. **COPPER (FCX/SCCO)** — 戰略儲備新 story，唔係舊聞。今日部署：track 銅價 + FCX 走勢，係 macro 之外嘅獨立 alpha theme。\n3. **TSLA** — 合併告吹係估值利空但同時移除 uncertainty。今日部署：等消化，唔好急接刀；合併失敗可能反而令 TSLA 回歸基本面（車業務）定價。\n\n**👀 WATCH**\n- **NVDA** — 治理危機未解決，業績申報延遲係 red flag。今日部署：唔好博反彈，等業績申報時間明朗化先再評估。\n- **META** — MTIA $20B 自研晶片，長線利好 AI 成本結構，短線受 macro 壓制。\n- **OIL** — Hormuz 風險未消退但油價跌，若地緣升級油價會急彈，反向風險要留意。\n\n## 未來一個月業績重點\n\n本週：\n- **Tue Dec 8**：SNPS（$78B, AMC）、AZO（$51B, BMO）、BHP（$193B）\n- **Wed Dec 9**：🎯 **AVGO（$1.5T, AMC, est $3.45）**、🎯 **ADBE（$85B, AMC, est $5.11）** — 半導體/軟件 bellwether，喺 NVDA 危機背景下尤其關鍵\n- **Thu Dec 10**：COST（$490B, AMC, est $4.90）\n- **Mon Dec 14**：🎯 ORCL（$295B, AMC, est $1.56）\n\n下週：\n- **Thu Dec 17**：🎯 MU（$824B, AMC）、🎯 ACN（$172B, BMO）、🎯 NKE（$52B, AMC）、CTAS\n\nAVGO + ADBE 喺 FOMC 加息當晚出業績，係半導體 + 軟件信心嘅即時考驗。AVGO $1.5T 市值，guidance 會直接影響成個 AI/semis 板塊方向。\n\n## Agenda\n\n- **Dec 9**：FOMC 會議第二日 + AVGO/ADBE 業績（AMC）\n- **Dec 10**：FOMC 決議（3AM HKT）+ COST 業績 + CPI（9:30PM HKT）\n- **Dec 14**：ORCL 業績\n- **Dec 17**：MU/ACN/NKE 業績\n\nSPY 關鍵位：現價 721，上日 low 718.92 係即時支撐；跌穿就去測試下一整數位。200日線 734.65 已變阻力。反彈要收復 734-738 先算企穩。\n\n## My Take\n\n**偏 bearish/cautious。** 今週係「加息 + CPI + NVDA 治理危機」三重夾擊，資金明確去 risk。但 VIX 未爆（22 仲微跌），唔似 panic，似有序輪動。\n\n今日最緊要睇實三樣：① NVDA 治理危機有冇新發展（業績申報延遲 = 會計紅旗）；② FOMC 前夕 defensives 會否繼續跑贏；③ AVGO/ADBE 業績前瞻 —— 如果半導體龍頭 guidance 弱，會再插一刀落成個 AI trade。\n\n改變 thesis 嘅 overnight signal：如果 NVDA 突然澄清業績申報無問題 + 市場反彈收復 200日線，先考慮轉 neutral。\n",
+      "risks": [
+        "NVDA 業績申報延遲 = 會計紅旗，可能擴散到成個 semis",
+        "FOMC 加息若超預期鷹派，成長股再受壓",
+        "Hormuz 地緣若升級，油價急彈反向風險"
+      ],
+      "my_take": "Bearish。FOMC 加息 + CPI + NVDA 治理危機三重夾擊，資金有序輪動去 defensive。睇實 NVDA 業績申報進展、AVGO/ADBE 業績 guidance、同 FOMC 後 defensives 會否被 risk-on 反彈回吐。"
     }
   ],
   "news_curator": [
