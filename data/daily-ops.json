@@ -5979,6 +5979,65 @@
         "MSTR 比特幣槓桿強平風險"
       ],
       "my_take": "本週兩大 binary catalyst（鷹派加息 4.25% + 核心 CPI 加速至 2.9%）壓喺一個已經在 unload 嘅 AI/半導體 trade 之上。bias 係 bearish-lean-neutral：錢正流入 healthcare/房地產等防禦，流出科技/半導體 — 典型 de-risk。唯一新鮮 catalyst 係中東油輪襲擊擴散，能源係最直接受惠。半導體我唔會而家撈底 — AVGO 週三業績報喺 meltdown 入面係火藥桶，NVDA 週三 10-Q 死線 miss 嘅話會係 compliance event 加速 AI unload。真正要我轉 outright bearish 嘅 trigger：NVDA miss 死線，或 CPI core 超 3%。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-08",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "Risk-off — NVDA 醜聞重創 semis（NVDA -5.7% / TSM -4.9% / AMD -5%），Fed 明日大概率加息壓制風險資產，金價跌穿 $3,800。",
+      "headlines": [
+        "[RECENT] NVDA -5.7% 至 $130.87，Huang 醜聞擴散（股東起訴+DOJ查Alice Huang+秘密北京協議）",
+        "[NEW] Fed 明日(Dec 9)大概率加息，Warsh 鷹派 regime 落地",
+        "[NEW] MSTR 帳面虧損首度超越市值 $27.7B vs $26.2B",
+        "[NEW] 機構量子安全方案落地：BlackRock/Fidelity 護盾 + 量子安全支付跌至 $1",
+        "[NEW] LLY retatrutide 確認最強減肥藥"
+      ],
+      "opportunities": [
+        "LLY: retatrutide 頭對頭確認最強減肥藥，股價僅 +0.3%，催化未完全反映",
+        "CRYPTO: 量子恐慌嘅結構性贏家係 quantum-safe infra，唔係直接 buy BTC",
+        "AMD: 若中國審查被誤殺（非核心風險），可能係 dip-buy 機會"
+      ],
+      "analysis": "市場核心矛盾係「NVDA 醜聞擴散 + Fed 鷹派加息」雙重打擊。NVDA 由 $243 高位跌 46%，scandal 未到終點（Lutnick 本週作證 + Dec 9 死線）。喺 risk-off 環境，value 股今年跑贏 growth（1979 年以來最佳），輪動 theme 值得重視。",
+      "risks": [
+        "NVDA 醜聞擴散至全 semis 板塊（TSM/AMD 齊跌）",
+        "Fed 明日加息 + 前瞻指引偏鷹，risk-off 加劇",
+        "MSTR 槓桿代理風險極端化，帳面虧損 > 市值"
+      ],
+      "my_take": "NVDA 醜聞擴散 + Fed 鷹派加息係當前兩大主線。NVDA 由 $243 高位跌 46%，但 scandal 未到終點（Lutnick 本週作證、Dec 9 死線）。Contrarian angle：LLY 減肥藥催化被忽略（只 +0.3%），quantum-safe infra 係 crypto 恐慌嘅真正結構性贏家，而 value 股今年跑贏 growth（1979 年以來最佳）嘅輪動先係最值得重視嘅 macro 結構。",
+      "key_takeaways": [
+        "NVDA 醜聞未到終點：Lutnick 本週作證 + Dec 9 死線",
+        "Fed 明日(Dec 9)大概率加息，Warsh 鷹派 regime 落地",
+        "Value 股今年跑贏 growth（1979 年以來最佳）— 輪動 theme",
+        "LLY retatrutide 催化被忽略，量子安全 infra 係 crypto 結構性贏家"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-08",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "Bearish-lean-neutral — AI 內部分裂，semis 崩但平台巨頭反彈，FOMC 加息前夕 de-risk",
+      "headlines": [
+        "NVDA 醜聞擴散 -5.72%，Lutnick 本週作證 + 10-Q 死線 Dec 9 逼近",
+        "US 移除 8 艘伊朗油輪制裁 — 油價供應溢價消退 USO -2.24%",
+        "Value 跑贏 Growth 係 1979 年以來最佳 — 防守輪動確認",
+        "META +3.98% / MSFT +1.9% — AI 平台巨頭逆勢反彈 vs semis 崩"
+      ],
+      "opportunities": [
+        "LLY: retatrutide 最強減肥藥催化未 pricing（+0.31%）",
+        "META/MSFT/GOOGL: AI 平台巨頭係 semis 恐慌嘅對沖贏家",
+        "COIN: 加密反彈 +7.9%，quantum panic 可能見頂",
+        "AVGO: 明日業績 = AI 半導體需求真偽試金石"
+      ],
+      "analysis": "# 🌙 Evening Review — 2026年12月8日（美股 12/7 週一收市）\n\n## Fed Context — 鷹派加息明日定音\n\n今晚冇新 Fed press release。下次 FOMC 係 **Dec 8-9（帶 SEP + press conference）**，利率決定 **Dec 10 03:00 HKT** 公布，市場定價加 25bp 至 **4.25%**。Warsh 鷹派 regime 下，明日 FOMC 係本週最大 binary event — 加息落地 vs Trump 要求「giant cut」嘅政治拉扯。\n\n## 📰 今日重點頭條（Raw Headlines）\n\n1. **NVDA 醜聞擴散**（BBC/CBS/Investing）— Huang affair + Lutnick 本週作證 + 10-Q 死線 Dec 9 逼近。Nvidia 律師：「發現 Huang 婚外情『唔係好事』」。全日最主導。\n2. **US 移除 8 艘伊朗油輪制裁**（Investing）— 供應風險溢價消退，直接打沉油價。\n3. **Value 跑贏 Growth 係 1979 年以來最佳**（Seeking Alpha）— 防守輪動嘅宏觀確認。\n4. **Senate 確認新 SEC/CFTC 委員**（CoinDesk）— 加密監管明朗化，COIN +7.9% 反彈。\n5. **Trump 用 TikTok settlement 資助 DC 改造**（CBS/NYT）— 政治 noise。\n6. **CFTC 首設預測市場規則**（CoinDesk）。\n7. **TSM +$100B Arizona 建廠**（被 semis 恐慌淹沒）— NC NOTE 有 cover。\n\n## 📊 Market Recap\n\n- SPY $721.14 (-0.95%)、QQQ $644.16 (-1.57%)、DIA $504.42 (-0.62%)、IWM $271.44 (-1.58%)\n- VIX $23.26 (+7.34%) — 升穿 23，risk-off 升溫但未到恐慌級別\n- 全線下跌，但內部極度分化（見 Notable Movers）\n\nSector 表現：\n- 贏家：XLC **+1.74%**（通訊服務，唯一上升板塊）\n- 持平防守：XLV -0.02%、XLP -0.18%、XLF -0.35%、XLRE -0.38%\n- 輸家：XLK **-2.23%**、XLI -2.19%、XLY -2.18%、XLB -1.65%\n\n**關鍵訊號：科技內部大分裂。** XLK 被 semis 拖落 -2.23%，但 XLC +1.74% 領漲 — 資金唔係離開科技，係喺科技內部做「AI 基建賣鏟 vs AI 平台巨頭」嘅換倉。\n\n## 🔥 Notable Movers\n\n**暴跌（semis 集中營）：**\n- SOXL -12.67%（3x 半導體）、MU -6.73%、NVDA -5.72%、TSM -4.91%、AMD -4.98%、INTC -4.91%\n- AVGO -2.19%（明日業績前被砸）、ORCL -2.79%、SNOW -3.64%、TXN -2.79%\n\n**上升（AI 平台巨頭）：**\n- META **+3.98%**、MSFT +1.90%、GOOGL +0.83%、AMZN +0.29%\n- COIN **+7.92%**（加密反彈）、BTC-USD +1.53%（$47.1K）\n- LLY +0.31%（retatrutide 催化未反映）\n\n**Oil fade：** USO -2.24% — 伊朗油輪制裁移除，地緣溢價消退。\n\n## 📰 News That Mattered — NC calls 覆盤\n\n**NC 今日 calls 命中率：**\n- ✅ **NVDA WATCH**（-5.72%）— 完全命中，醜聞續發酵\n- ✅ **OIL NOTE**（供應風險消退，USO -2.24%）— 命中，且主動修正咗上輪「能源 escalation」framing\n- ✅ **TSM Arizona NOTE**（被 semis 恐慌淹沒，-4.91%）— 命中，正嘢被 panic 淹沒\n- ✅ **Value > Growth macro** — 確認（XLV/XLP 持平 vs XLK -2.23%）\n- ⚠️ **LLY ACTION**（+0.31%）— 方向啱，催化確實未反映，但股價未動 = 仲係個 setup 唔係已實現\n- ❌ **MSTR WATCH**（+1.04%）— 今日反彈，冇跌；但帳面虧損 $27.7B vs 市值 $26.2B 嘅結構性風險仍在\n\n**NC 漏咗 / raw 先見到：**\n- **COIN +7.92% + BTC 反彈** — NC 專注「quantum-safe infra 結構贏家」，但今日真正動嘅係交易所/現貨反彈。量子恐慌 narrative 可能已見頂。\n- **META +3.98% / MSFT +1.9%** — 呢個「AI 平台巨頭反彈 vs semis 崩」嘅分裂，係今日最重要但 NC 冇強調嘅結構。\n\n**Morning Scan（Dec 7）覆盤：**\n- ✅ 半導體 bearish call 命中（繼續 unload）\n- ✅ 防守相對強勢命中\n- ❌ **能源 beneficiary call 錯** — 伊朗油輪制裁移除，油價 fade。地緣 escalation 一日內反轉。\n\n## 🎯 Opportunities Carry Forward\n\n- **LLY** — retatrutide 頭對頭確認最強減肥藥，股價 +0.31% = 催化未 pricing。明日若 Fed hawkish 拖低大市，LLY 防守+催化雙重屬性係少數「可買嘅嘢」。\n- **AI 平台巨頭（META/MSFT/GOOGL）** — 今日逆勢 +4%/+1.9%/+0.8%。若明日 AVGO 業績證明 AI 需求未裂，呢批係 semis 恐慌嘅對沖贏家。資金已經喺咁做。\n- **COIN / 加密反彈** — quantum panic 可能見頂，COIN +7.9% 領先反彈。等 Fed 落地先確認。\n- **AVGO 業績（明日 AMC）** — 報喺 semis meltdown 入面，係明日 AI 半導體需求真偽嘅試金石。唔好喺業績前亂接半導體飛刀。\n\n## ⚠️ Risks / Watchlist（今晚）\n\n**今晚剩餘事件（macro_calendar.json）：**\n- 09:15pm HKT — ADP Employment（🟡 MED）\n- 09:30pm HKT — Goods Trade Balance / Balance of Trade / Exports（🟡 MED）\n- 02:00am HKT — 10-Year Note Auction（🟡 MED，拍賣需求反映加息定價）\n- 05:30am HKT — API Crude Oil Stock（🟡 MED）\n\n**明日重頭戲（HIGH）：**\n- 11:00pm HKT — Existing Home Sales（🔴 HIGH）\n- **12-10 03:00am HKT — FOMC Interest Rate（fcast 4.25% = 加息，🔴 HIGH）**\n\n**疊加風險：**\n- NVDA 10-Q 死線 Dec 9 + Lutnick 作證 — compliance event 風險\n- AVGO/ADBE 業績 AMC Dec 9 — semis 情緒試金石\n- CPI Dec 10（core YoY 加速至 2.9%）\n\n## 💡 My Take\n\n**今日最重要嘅 takeaway：唔係「AI 崩盤」，係「AI 內部分裂」。** 半導體供應商（NVDA/TSM/AMD/MU/SOXL）被 NVDA 醜聞拖落 -5%~-13%，但 AI 平台巨頭（META +4%、MSFT +1.9%、GOOGL +0.8%）逆勢上升。市場冇判「AI capex 死刑」— 佢判嘅係「NVDA 有麻煩」，資金由賣鏟轉去用鏟嘅。\n\n**明日 bias：bearish-lean-neutral，但係要等兩個 binary 清場。** FOMC 加息（4.25%）落地 + AVGO 業績 + NVDA 死線，三者疊埋係本週最大波動日。半導體我唔會而家接刀 — AVGO 業績若 datacenter 指引強，先係 semis 反彈嘅 signal；若指引弱，AI 半導體 trade 全面見頂。\n\n**真正要跟嘅結構：** 防守（Healthcare/Staples）+ AI 平台巨頭係強勢；semis 係被拋棄嘅舊愛；LLY 係被忽略嘅催化 setup。",
+      "risks": [
+        "FOMC 明日加息 4.25% — 鷹派落地壓制風險資產",
+        "NVDA 10-Q 死線 Dec 9 miss = compliance event 加速 AI unload",
+        "AVGO 業績若 datacenter 指引弱 → AI 半導體 trade 全面見頂",
+        "CPI Dec 10 core YoY 加速至 2.9%"
+      ],
+      "my_take": "唔係「AI 崩盤」係「AI 內部分裂」：半導體供應商（NVDA/TSM/AMD/MU/SOXL -5%~-13%）被 NVDA 醜聞拖落，但 AI 平台巨頭（META +4%/MSFT +1.9%/GOOGL +0.8%）逆勢上升。市場判嘅係「NVDA 有麻煩」而唔係「AI capex 死刑」，資金由賣鏟轉去用鏟。明日 FOMC 加息(4.25%)+AVGO 業績+NVDA 死線三者疊埋係本週最大波動日，semis 唔接刀，等 AVGO datacenter 指引定奪。防守 + AI 平台巨頭係強勢，LLY 係被忽略嘅催化 setup。"
     }
   ],
   "news_curator": [
