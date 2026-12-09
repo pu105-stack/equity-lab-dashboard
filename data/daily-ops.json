@@ -6067,35 +6067,6 @@
       "my_take": "Bearish。FOMC 加息 + CPI + NVDA 治理危機三重夾擊，資金有序輪動去 defensive。睇實 NVDA 業績申報進展、AVGO/ADBE 業績 guidance、同 FOMC 後 defensives 會否被 risk-on 反彈回吐。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-09",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "US session risk-off，收斂到今日 FOMC。債券交易員賭加息同時對沖 pivot。單股焦點 NVDA 醜聞擴大。金價回吐，MSFT 逆市 +4%。",
-      "headlines": [
-        "[NEW] 🎯 ALTS/401K — 勞工部開放 401(k) 投私募/另類/加密",
-        "[RECENT] ⚠️ NVDA — DOJ 起訴 + SMCI 牽連 + 信用評級風險",
-        "[NEW] ⚠️ MACRO — Fed 今日議息，交易員賭加息對沖 pivot",
-        "[NEW] ⚠️ LULU — 退出鞋類 + 銷售下滑 + 下調指引",
-        "[NEW] ⚠️ C — 監管維持 consent orders"
-      ],
-      "opportunities": [
-        "ALTS/401K: 勞工部最終規則開放 401(k) 投另類資產 → BLK/KKR/APO/BX 結構性利好"
-      ],
-      "analysis": "今日 macro 日，FOMC+CPI 接連。NVDA 醜聞擴大至 DOJ 刑事起訴 + SMCI 牽連 + 信用評級風險，貼近 52 週低位。真正未反映嘅結構性 catalyst 係 401(k) 開放另類資產。",
-      "risks": [
-        "NVDA 信用評級若被降 → 機構被動賣壓",
-        "Fed 若 hawkish 超預期 → 風險資產全面承壓",
-        "政府停擺風險逼近"
-      ],
-      "my_take": "市場同時賭加息又對沖 pivot，uncertainty 極高。401(k) 另類資產開放係長期慢火結構性入口；NVDA 信用評級係未 fully price 嘅 tail risk。",
-      "key_takeaways": [
-        "401(k) 開放另類資產 = alt managers + 加密結構性利好",
-        "NVDA 醜聞擴至刑事 + SMCI + 信用評級",
-        "Fed 今日議息 + CPI 明日"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-09",
       "time": "08:32 HKT",
@@ -6122,6 +6093,66 @@
         "CPI 聽晚 9:30pm"
       ],
       "my_take": "Dec 8 係 healthy 反彈（SPY +0.45%，VIX -6%），市場健康係「ex-NVDA」— NVDA 係 single-stock crisis 唔係 systemic。輪動方向明確：AI software/cyber 強（MSFT/SNPS/CRWD），semis hardware 弱（SMCI/AMD）。今晚 FOMC 係試金石，加息已 priced，dot plot 先係變數。neutral 等 macro 消化。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-09",
+      "time": "20:07 HKT",
+      "status": "success",
+      "market_direction": "大市反彈入 FOMC（SPY +0.45%、QQQ +0.86%），但 AI 硬體股跑輸（NVDA -0.77%、MU -1.91%）— 焦點係 NVDA 延遲 10-Q + Jensen Huang 誠信危機，同埋 Fed 加息 vs Trump 施壓減息",
+      "headlines": [
+        "[NEW] ACTION: FOMC — 預期加息 25bp，Trump 幕僚電郵 Fed 要求減息，Treasuries 已預先 rally",
+        "[NEW] ACTION: NVDA — 延遲 10-Q 今日到期 + 晶片私運中國指控，AI 硬體股跑輸 QQQ",
+        "[NEW] ACTION: Melrose — £8.8bn Advent/Bain 私有化要約，國防航太 M&A 升溫",
+        "[NEW] WATCH: BTC — 量子安全恐慌，反彈至 $48.5K 但 Strategy 未實現虧損 $24B",
+        "[NEW] WATCH: OIL — Houthi 襲利雅得 + 伊朗制裁，但 MS 下調油價預測（供應過剩）"
+      ],
+      "opportunities": [
+        "FOMC: 加息 25bp 已 price in，真正風險係 dot plot 偏鷹。Treasuries 已 rally，市場押注「最後一次加息」",
+        "NVDA: 10-Q 係 AI trade 嘅 moment of truth。晶片私運中國 + 誠信危機，若 10-Q 有問題 AI 沽售加速；clean 就 relief rally",
+        "Melrose: 國防航太係結構性 M&A 主題（Advent/Bain 出手），read-across 到 RTX/LMT/BAE"
+      ],
+      "analysis": "今日係雙 catalyst 日：FOMC 議息（3am HKT）+ NVDA 延遲 10-Q 到期。市場反彈入 FOMC，但 AI 硬體股（NVDA/MU/AMD）跑輸，反映 Nvidia 誠信危機 + 晶片私運中國指控係 stock-specific overhang，唔係 broad AI selloff。Trump 幕僚 Natalie Harp 電郵 Fed 要求減息，同預期加息 25bp 直接對撞，Fed 獨立性受政治壓力係新風險。加密貨幣量子安全恐慌係結構性 overhang，唔係週期性 dip。",
+      "risks": [
+        "Fed dot plot 偏鷹（多過一次加息路徑）→ 殺估值",
+        "NVDA 10-Q 有會計問題或 China 私運比預期嚴重 → AI 沽售加速",
+        "Trump 持續施壓 Fed 獨立性 → 長債殖利率 risk premium 上升"
+      ],
+      "my_take": "Contrarian：市場焦點錯咗 — 大家盯住「AI selloff」，但 QQQ +0.86% 而 NVDA -0.77%，呢個係 Nvidia-specific 危機 + 硬體/軟體輪動，唔係 broad AI bust。第二個 contrarian：Houthi 襲擊 + 伊朗制裁推高油價嘅敘事，但 Morgan Stanley 下調預測（2027 供應過剩）同 Goldman 睇 Gulf 出口恢復 — 地緣風險溢價已經死咗，供應過剩先係真 story。第三個：Fed 加息 25bp 但 Trump 公開要求減息，呢個係罕見 setup — 市場已經押注「最後一次加息」（Treasuries rally），真正風險係 dot plot 偏鷹。",
+      "key_takeaways": [
+        "雙 catalyst 日：FOMC + NVDA 10-Q 同步到期",
+        "AI selloff 係 Nvidia-specific，唔係 broad — 硬件跑輸軟件",
+        "地緣風險（Houthi/伊朗）冇推高油價，供應過剩先係主線",
+        "加密貨幣量子安全恐慌係結構性 overhang"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-09",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Neutral-to-Bullish（反彈入 FOMC，但 breadth 差）",
+      "headlines": [
+        "FOMC 今晚 3am HKT 議息，預期加息 25bp 至 4.25%，dot plot + 記者會",
+        "NVDA 10-Q 延遲今日到期，疊加誠信危機 + 晶片私運中國指控，AI 硬體跑輸",
+        "AVGO 今晚 AMC 業績（$1.48T）— AI 硬體 read-across 焦點",
+        "Melrose £8.8bn 私有化要約，國防航太 M&A 升溫",
+        "CPI 明晚 9:30pm HKT — 「最後一次加息」thesis 即時驗證"
+      ],
+      "focus": [
+        "FOMC dot plot（3am HKT）— 決定成個星期方向",
+        "AVGO 業績（今晚 AMC）— AI 硬體 moment of truth",
+        "NVDA 10-Q — overhang 會否解除",
+        "國防航太（RTX/LMT/BAE）— M&A read-across"
+      ],
+      "analysis": "**Fed Context — 今晚 FOMC 係 macro 主角**\n\n今晚 3am HKT FOMC 議息，macro calendar 顯示 fcast=4.25%，即預期加息 25bp（由 ~4.00% 升至 4.25%）。呢個係 2026 年罕見嘅加息 setup — 10Y Treasury yield 已企喺 5.00%，VIX 升到 22.59（+3.5%），市場喺一個高利率、高通脹嘅 macro backdrop 入市。\n\n關鍵係附帶嘅 dot plot（Interest Rate Projection）同 press conference。市場而家嘅 positioning 係「最後一次加息」— Treasuries 預先 rally，QQQ 反彈 +0.86%。真正嘅 risk 唔係加息本身（已 price in），而係 dot plot 偏鷹：如果 terminal rate 上調、暗示仲要再加，5.00% 嘅 10Y 會再衝，反彈即刻反轉。\n\n第二個變數係 Fed 獨立性。Trump 幕僚 Natalie Harp 公開電郵 Fed 要求減息，呢個政治施壓 setup 令今晚 Powell 嘅記者會 tone 比 dot plot 數字更關鍵 — 如果 Powell 暗示會屈服政治壓力，市場會讀成 dovish surprise；如果強硬捍衛獨立性，讀成 hawkish。\n\n**📰 今日重點頭條**\n\n1. FOMC 今晚議息（3am HKT）— 預期加息 25bp，dot plot + 記者會，Trump 施壓減息（Fed）\n2. NVDA 10-Q 延遲今日到期 — 疊加 Jensen Huang 誠信危機 + 晶片私運中國指控，AI 硬體股跑輸（NVDA/MU/AMD/AVGO/ASML）\n3. Samsung $14.5bn 收購 Modexus（AI 冷卻）— AI 資料中心基建整合升溫（CNBC）\n4. Tesla 分析師警告或再跌 26% — SpaceX 合併落空後估值壓力（MarketWatch, TSLA）\n5. Lululemon 退出鞋類 + 銷售下滑 — Michael Burry 唱淡（LULU）\n6. 國會趕在 shutdown deadline 前磋商 — 財政風險（CNBC）\n7. Melrose 獲 Advent/Bain £8.8bn 私有化要約 — 國防航太 M&A 升溫，read-across RTX/LMT/BAE\n8. Meta board 終止 Bosworth officer status（META）\n9. Synopsys Q4 超預期 — 晶片設計 toolchain 需求強（earnings）\n10. BTC 由 $40.8K 反彈至 $48.5K — 量子安全恐慌發酵，反彈脆弱\n\n**🌍 隔夜市場**\n\n- SPY $724.36（+0.45%）、QQQ $649.73（+0.86%）、DIA $507.52（+0.61%）— 大盤反彈入 FOMC\n- IWM $270.49（-0.35%）— 小型股走弱，breadth 差，反彈靠 mega-cap 拉動\n- QQQ +0.86% 但 NVDA -0.77%、SOXL -2.13% — 確認係 AI 硬體→軟體/大型股輪動，唔係 broad rally\n- VIX 22.59（+3.5%）— 恐慌指標升穿 20，FOMC 前避險情緒升溫\n- 10Y Treasury 5.00% — 高利率環境，加息周期 tailwind 未停\n- Gold $3,795（flat）、Oil $82.42（+0.16%）— 避險金價高位，油價冇跟地緣風險升（MS 下調 2027 預測，供應過剩主線）\n\n**📈 昨日爆升／暴跌榜**\n\n爆升榜全係 penny stocks（FAMI +273%、MYND +118%、MYSE +98%）— 冇 sector theme，單一事件驅動，唔值得跟。暴跌榜（IMUX -86% biotech 臨床失敗、WFF -84%）都係 micro-cap 垃圾股。唯一有意義嘅 signal 喺活躍榜：NVDA（-0.77%）同 SOXL（-2.13%）躋身最活躍，確認 AI 硬體沽壓係真金白銀嘅資金流，唔係 noise。\n\n**📡 今日重點事件（macro_calendar.json）**\n\n- 11:00PM HKT — Existing Home Sales（Nov）prev 3.75 fcast 3.65（HIGH）— 加息周期下樓市繼續冷卻\n- 11:30PM HKT — EIA Crude Oil Stocks（MED）fcast 1.5M\n- 3:00AM HKT — FOMC Interest Rate Decision（HIGH）fcast 4.25% — 全場主角，附 dot plot + 記者會\n\n本週 HIGH 事件：週四 Dec 10 9:30PM HKT CPI（core + headline MoM/YoY）；週二 Dec 15 PPI；週三 Dec 16 Retail Sales。\n\n**🔥 Sector Watch**\n\n- AI 硬體（semis）risk：NVDA 誠信危機 + 10-Q 延遲 = stock-specific overhang，AVGO 今晚業績係成個 AI trade 嘅 moment of truth。SOXL -2.13% 顯示槓桿資金喺撤離。\n- 國防航太 M&A momentum：Melrose £8.8bn 私有化 + 中東地緣緊張，read-across RTX/LMT/BAE。\n- AI 軟體／大型科技相對強勢：QQQ +0.86% 領先，資金由硬體輪入軟體（Synopsys Q4 超預期係佐證）。\n- 消費 risk：LULU 退出鞋類 + 銷售下滑，STLA 52 週新低，消費 discretionary 有裂痕。\n\n**🎯 Pre-market Opportunities（從 News Curator consolidate）**\n\n- FOMC（MACRO）：加息 25bp 已 price in，Treasuries 預先 rally 押注「最後一次加息」。真正 risk 係 dot plot 偏鷹 + Trump 施壓。部署：等 dot plot 出咗先出手，唔好喺決議前落 macro 賭注。\n- AVGO（今晚 AMC 業績，$1.48T）：NVDA 出事之下，AVGO 係 AI 硬體第二把交椅，今晚 guide 決定 semis 係反彈定再殺。本週最值得盯嘅 single-name catalyst。\n- NVDA：10-Q 今日到期 = AI trade 嘅 truth of mind。若如期 file + 冇新料，可視為 overhang 解除嘅反彈 trigger；若再延遲，AI 硬體殺跌加深。\n- 國防航太（RTX/LMT/BAE）：Melrose read-across，M&A 主題持續。\n- BTC（WATCH）：量子安全恐慌係結構性 overhang，反彈脆弱，Strategy 未實現虧損 $24B，唔好追。\n\n**📅 未來一個月業績重點**\n\n- 今晚 Dec 9 AMC：AVGO（$1.48T，est $3.45）— AI 硬體最重要 earnings；ADBE（$84B，est $5.11）— AI 軟體變現驗證\n- 週四 Dec 10 AMC：COST（$486B，est $4.90）— 消費龍頭，反映通脹環境下消費韌性\n- 週一 Dec 14 AMC：ORCL（$287B，est $1.56）— AI 雲基建需求驗證\n- 下週四 Dec 17：MU（$768B，est $37.95 AMC）— 記憶體週期/AI HBM；ACN（$166B BMO）— AI 企業支出\n\n**📋 Today's Agenda**\n\n- 今晚 11pm HKT：Existing Home Sales\n- 今晚 3am HKT：FOMC 決議 + dot plot + 記者會 ← 全場焦點\n- 今晚 AMC：AVGO / ADBE 業績\n- 明晚 9:30pm HKT：CPI — 「最後一次加息」thesis 即時驗證\n\nKey levels：SPY 722-725 即時 support，跌穿 $719（昨日低位）trigger FOMC 前止蝕；上方阻力 $752（50-day MA）。\n\n**💡 My Take**\n\nOverall bias：Neutral-to-bullish，但 FOMC 前唔值得加碼 macro risk。市場 rally 係單腿站立 — mega-cap 拉動、breadth 差（IWM down）、VIX 升穿 20。呢種 setup 通常係「最後一次加息」押注，一旦 dot plot 偏鷹，反彈好快 reverse。\n\n我同意 News Curator 嘅 contrarian view：呢個唔係 broad AI bust，而係 Nvidia-specific 危機 + 硬體→軟體輪動（QQQ +0.86% vs NVDA -0.77%）。但 AVGO 今晚業績係成個 thesis 嘅 risk point — 如果 AVGO guide 弱，semis 會係 broad selloff，唔止 NVDA。\n\n今日最緊要睇實三樣嘢：① FOMC dot plot（3am HKT）決定成個星期方向；② AVGO 業績（今晚 AMC）係 AI 硬體 read-across 嘅真考驗；③ NVDA 10-Q 會唔會如期 file 解除 overhang。呢個星期 macro-heavy（FOMC→CPI→PPI→Retail Sales），策略上等 FOMC dot plot 明朗化先 build conviction，唔好喺決議前同 Fed 對賭。",
+      "risks": [
+        "FOMC dot plot 偏鷹 → 5.00% 10Y 再衝，反彈反轉",
+        "CPI 明晚偏熱 → 「最後一次加息」thesis 打沉",
+        "NVDA 10-Q 再延遲 → AI 硬體殺跌加深",
+        "breadth 差（IWM down）+ VIX 升穿 20 → 反彈脆弱"
+      ],
+      "my_take": "Neutral-to-bullish，但 FOMC dot plot 係成個星期嘅方向掣。市場押注「最後一次加息」（Treasuries rally、QQQ 反彈），一旦 dot plot 偏鷹，5.00% 嘅 10Y 會再衝，反彈反轉。AI 賣壓係 Nvidia-specific 危機 + 硬體→軟體輪動，唔係 broad bust — 但 AVGO 今晚業績係 risk point。等 FOMC 明朗化先 build conviction，唔好同 Fed 對賭。"
     }
   ],
   "news_curator": [
