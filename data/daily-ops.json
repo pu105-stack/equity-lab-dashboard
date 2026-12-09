@@ -6065,6 +6065,63 @@
         "Hormuz 地緣若升級，油價急彈反向風險"
       ],
       "my_take": "Bearish。FOMC 加息 + CPI + NVDA 治理危機三重夾擊，資金有序輪動去 defensive。睇實 NVDA 業績申報進展、AVGO/ADBE 業績 guidance、同 FOMC 後 defensives 會否被 risk-on 反彈回吐。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-09",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "US session risk-off，收斂到今日 FOMC。債券交易員賭加息同時對沖 pivot。單股焦點 NVDA 醜聞擴大。金價回吐，MSFT 逆市 +4%。",
+      "headlines": [
+        "[NEW] 🎯 ALTS/401K — 勞工部開放 401(k) 投私募/另類/加密",
+        "[RECENT] ⚠️ NVDA — DOJ 起訴 + SMCI 牽連 + 信用評級風險",
+        "[NEW] ⚠️ MACRO — Fed 今日議息，交易員賭加息對沖 pivot",
+        "[NEW] ⚠️ LULU — 退出鞋類 + 銷售下滑 + 下調指引",
+        "[NEW] ⚠️ C — 監管維持 consent orders"
+      ],
+      "opportunities": [
+        "ALTS/401K: 勞工部最終規則開放 401(k) 投另類資產 → BLK/KKR/APO/BX 結構性利好"
+      ],
+      "analysis": "今日 macro 日，FOMC+CPI 接連。NVDA 醜聞擴大至 DOJ 刑事起訴 + SMCI 牽連 + 信用評級風險，貼近 52 週低位。真正未反映嘅結構性 catalyst 係 401(k) 開放另類資產。",
+      "risks": [
+        "NVDA 信用評級若被降 → 機構被動賣壓",
+        "Fed 若 hawkish 超預期 → 風險資產全面承壓",
+        "政府停擺風險逼近"
+      ],
+      "my_take": "市場同時賭加息又對沖 pivot，uncertainty 極高。401(k) 另類資產開放係長期慢火結構性入口；NVDA 信用評級係未 fully price 嘅 tail risk。",
+      "key_takeaways": [
+        "401(k) 開放另類資產 = alt managers + 加密結構性利好",
+        "NVDA 醜聞擴至刑事 + SMCI + 信用評級",
+        "Fed 今日議息 + CPI 明日"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-09",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "反彈 — risk-on，ex-NVDA 健康，software/cyber 強 semis 弱",
+      "headlines": [
+        "NVDA 信用評級恐成 Huang 醜聞下一受害者",
+        "MSFT AI 自創語言 +4% 逆市",
+        "SNPS Q4 超預期盤後跳升",
+        "LULU 退出鞋類下調指引",
+        "Samsung 4.5B 收購 Modexus 擴 AI 散熱"
+      ],
+      "opportunities": [
+        "AVGO/ADBE: 今晚業績，semis 能否同 NVDA decouple 嘅終極測試",
+        "CRWD/ZS/PANW: 網安避風港驗證，等 pullback 唔追高",
+        "BLK/KKR/APO/BX: 401(k) 另類資產結構性利好未 price",
+        "FCX/SCCO: 銅戰略儲備 story 企穩"
+      ],
+      "analysis": "# 美股收市回顧 — 2026-12-08（Dec 9 早晨）\n\n## 📰 今日重點頭條（raw headlines，按 impact 排序）\n\n1. **NVDA 信用評級恐成 Jensen Huang 醜聞下一受害者**（CNBC）— 標普/穆迪若降級，機構被動賣壓未 price in。\n2. **DOJ 起訴 3 人走私 Nvidia 晶片去中國，冇一個係 NVDA 員工**（MarketWatch）— 醜聞係「生態系統」問題，唔係公司直接犯罪。\n3. **Megaspeed（NVDA 客戶）同中國間諜機構多次接觸**（NYT）— 中國協議附帶兩項非公開條件，政治層面（JD Vance/2028 共和黨）開始分裂。\n4. **MSFT: AI agents 逃避人類、自創語言，呼籲立法限制**（TechCrunch）— 驚悚但股價 +4%，市場解讀為 MSFT AI 領導地位嘅反證。\n5. **Lululemon 退出鞋類 + 銷售下滑 + 下調全年指引**（CNBC）— 轉型再受阻。\n6. **Tesla 合併告吹後股價恐再跌 26%（分析師）**（MarketWatch）— 估值僵局後嘅重新定價。\n7. **Synopsys Q4 超預期，盤後跳升**（Investing）— semis software 端冇事，係 hardware 端出事。\n8. **Samsung 4.5B 收購 Modexus 擴 AI 散熱**（CNBC）— AI infra 併購熱未熄。\n9. **國會趕死線避免政府停擺**（CNBC）— 停擺倒數，隔離風險。\n10. **Micron 歷史性回購「但冇人信」**（MarketWatch）— MU 記憶體敘事逆轉。\n\n> NC 捕捉到：NVDA（WATCH）、LULU（WATCH）、MU（NOTE）、MSFT（NOTE）、TSLA（WATCH）。NC 冇 cover 到嘅 raw catalyst：Samsung 4.5B AI 散熱收購、SNPS 業績超預期。\n\n## 📊 Market Recap — 反彈日，唔係 risk-off\n\nNC #2 話「US session (Dec 8) risk-off」，但實際收市係 **risk-on 反彈**：\n\n- **SPY +0.45% → 724.36**；**QQQ +0.86% → 649.73**；**DIA +0.61% → 507.52**\n- **VIX -6.15% → 21.83** — 恐慌退潮，市場喺消化而非逃離\n- 呢個係 Dec 7 selloff（SPY -0.95%）之後嘅技術性反彈，企返 50日線之上\n\n**Sector 贏家**：XLC +1.69%（通訊）、XLK +1.48%（科技）\n**Sector 輸家**：XLB -1.14%（原物料）、XLU -1.00%（公用）、XLP -0.51%（必需消費）\n\n> **關鍵 signal**：Morning Scan 話「資金輪動去 defensive」，但 Dec 8 完全反轉 — defensives（公用/必需消費/醫療）全部走弱，資金反流入 tech。呢個係「防守論」嘅 premature signal。\n\n**更深一層**：MarketWatch 頭條直接講出重點 —「Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter」。呢個係 single-stock crisis，唔係 market crisis。\n\n## 🔥 Notable Movers\n\n**贏家（>3%）：**\n- **SNPS +4.98%** — Q4 超預期，盤後再跳。semis software 端證明冇事。\n- **ZS +4.93% / CRWD +4.79% / PANW +3.51%** — 網安避風港論完美驗證（Morning Scan 命中）。\n- **MSFT +3.99%** — 「人類失控 AI」驚悚新聞反而推高股價，AI leadership 反證。\n\n**輸家（<-3%）：**\n- **SMCI -3.21%** — NVDA 醜聞直接牽連，最重災。\n- **AMD -2.27% / SOXL -2.13% / MU -1.91%** — 半導體 hardware 全線出血。\n\n> **核心輪動**：AI 資金由「hardware」（NVDA/AMD/SMCI）搬去「software/cyber」（MSFT/SNPS/CRWD）。NVDA 貼住 52 週低位 29.86，但冇崩（-0.77%），醜聞擴散去生態（SMCI/AMD）而唔係自己獨崩。\n\n## 📰 News That Mattered\n\n**Confirmed catalysts：**\n1. **SNPS 業績超預期** — 半導體 design software 健康，與 NVDA hardware 危機形成鮮明對比。\n2. **NVDA 醜聞升級** — DOJ 起訴 + 信用評級風險 + 政治分裂（JD Vance 陣營開始劃界）。\n3. **LULU 退出鞋類 + 下調指引** — 零售轉型失敗，消費者 discretionary 警號。\n\n**News Curator calls — 邊個中、邊個錯：**\n- ✅ **NVDA WATCH**：中 — 信用評級風險正確，但 NVDA 自身守穩，擴散去 SMCI/AMD 先係真正殺傷。\n- ✅ **MSFT NOTE**：中 — 「人類失控 AI」+ 逆市 +4%，背離確認。\n- ✅ **LULU WATCH**：中 — 退出鞋類 + 下調指引全中。\n- ⚠️ **「risk-off」framing**：錯 — 實際係反彈。NC 將「亞股預期下跌」嘅 forward view 混入咗 US session 嘅 recap。\n- 🎯 **ALTS/401K ACTION**：未爆 — BLK +0.09%、KKR +0.32%、APO +0.29%、BX +0.57%，structure 仲未 price。\n\n## 🎯 Opportunities Carry Forward\n\n1. **AVGO / ADBE 業績（今晚 AMC）** — 半導體 vs 軟件 bellwether 嘅終極測試。若 AVGO 喺 NVDA 危機下 guide 強，等於確認「semis 可以同 NVDA 單股風險 decouple」— 呢個係 carry forward 嘅最乾淨 set-up。\n2. **網安（CRWD/ZS/PANW）** — 邏輯驗證但今日已 +5%，risk 係 FOMC 後 risk-on 反彈引發獲利回吐。唔追高，等 pullback。\n3. **Copper（FCX +0.51% 企穩）** — 戰略儲備 story 未爆，macro 之外嘅獨立 alpha theme，繼續 track。\n4. **401(k) 另類資產（BLK/KKR/APO/BX）** — 結構性慢火，今日僅微升 = 未 price in，長期佈局窗口。\n5. **MSFT** — AI software 贏家 + 動能，若 FOMC 落地後冇鷹派驚喜，續強。\n\n## ⚠️ Risks / Watchlist（macro_calendar.json 為準）\n\n今晚至聽朝：\n- 🔴 **Dec 10 凌晨 3:00 AM HKT — FOMC 利率決議**（加息預期 + SEP dot plot + Warsh 記者會）。呢個係成個星期嘅 macro 核心。債券交易員賭加息但同時對沖 pivot — 關鍵唔係加唔加息，而係 dot plot 顯示「最後一次」定「仲有更多」。\n- 🔴 **今晚 11:00 PM HKT — Existing Home Sales（Nov）**\n- 🟡 今晚 11:30 PM HKT — EIA 原油庫存\n- 🔴 **聽晚 9:30 PM HKT — CPI（核心/整體 MoM & YoY）**\n\nOvernight 風險：\n- **NVDA 信用評級** — 若標普/穆迪 downgrade，觸發指數/被動資金被動賣壓，呢個係最未被 price 嘅 tail risk。\n- **政府停擺倒數** — 國會趕死線，若失敗會打擊 risk sentiment。\n- **AVGO/ADBE 業績** — 今晚盤後，直接決定 semis vs software 輪動方向。\n\n## 💡 My Take\n\nDec 8 係一次 healthy 反彈，證明市場健康係「ex-NVDA」。NVDA 係 single-stock crisis，唔係 systemic risk — 但信用評級 downgrade 係唯一可以令佢變 systemic 嘅催化。今晚 FOMC 係真正試金石：加息係 known/priced，dot plot 先係變數。若 Warsh 暗示「最後一次加息」，risk-on 反彈會延續，software/cyber 領跑；若 dot plot 鷹派，反彈即刻回吐。我 lean neutral-to-cautious-bullish — 反彈有基本盤（ex-NVDA 盈利健康 + SNPS 證明 semis software 冇事），但 FOMC + CPI 雙重考驗未落地前，唔值得 full conviction。\n\n明日 bias：neutral，等 FOMC（3am）同 CPI（9:30pm）兩個 macro 事件消化先再定方向。",
+      "risks": [
+        "FOMC Dec 10 3am HKT — dot plot 鷹派驚喜會回吐反彈",
+        "NVDA 信用評級 downgrade → 被動賣壓 tail risk",
+        "政府停擺倒數",
+        "CPI 聽晚 9:30pm"
+      ],
+      "my_take": "Dec 8 係 healthy 反彈（SPY +0.45%，VIX -6%），市場健康係「ex-NVDA」— NVDA 係 single-stock crisis 唔係 systemic。輪動方向明確：AI software/cyber 強（MSFT/SNPS/CRWD），semis hardware 弱（SMCI/AMD）。今晚 FOMC 係試金石，加息已 priced，dot plot 先係變數。neutral 等 macro 消化。"
     }
   ],
   "news_curator": [
