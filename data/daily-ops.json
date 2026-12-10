@@ -6153,6 +6153,71 @@
         "breadth 差（IWM down）+ VIX 升穿 20 → 反彈脆弱"
       ],
       "my_take": "Neutral-to-bullish，但 FOMC dot plot 係成個星期嘅方向掣。市場押注「最後一次加息」（Treasuries rally、QQQ 反彈），一旦 dot plot 偏鷹，5.00% 嘅 10Y 會再衝，反彈反轉。AI 賣壓係 Nvidia-specific 危機 + 硬體→軟體輪動，唔係 broad bust — 但 AVGO 今晚業績係 risk point。等 FOMC 明朗化先 build conviction，唔好同 Fed 對賭。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-10",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "Fed 鷹派加息 25bp 落地 + Warsh 預告 2027 兩次加息；指數喺 50 日均線下，今晚 CPI 定後市",
+      "headlines": [
+        "[NEW] 🎯 AVGO — Q4 超預期 + AI 晶片收入 +245% + $20B 回購，AI 硬體嘅「乾淨」對沖",
+        "[NEW] ⚠️ MACRO — Fed 加息 25bp 至 4-4.25%（全票通過），Warsh 預告 2027 再加兩次 + 棄用 dot plot",
+        "[RECENT] ⚠️ NVDA — 補交延遲 10-Q：SEC/DOJ/Commerce 調查 Megaspeed + Huang 薪金降至 $1（續報·新角度）",
+        "[NEW] ⚠️ ADBE — Q4 beat 但 FY27 指引差 $1B，新 CEO 首份業績拖累軟件板塊",
+        "[NEW] ⚠️ MACRO/China — 中國信貸市場近年最大拋售，引發蔓延擔憂",
+        "[NEW] ⚠️ GLD/Gold — Fed 加息後 XAUUSD 企 $3,815 pivot，今晚 CPI 定突破方向",
+        "[RECENT] ⚠️ BTC — 27% 崩跌冇去槓桿，或有另一輪拋售；年內 -40%",
+        "[NEW] 📌 CHWY — 業績 beat + $1.25B 回購引爆 28% 爆升（momentum play）",
+        "[NEW] 📌 MACRO — House 通過禁止總統/議員炒股票法案",
+        "[NEW] 📌 RIVN/TSLA — Rivian 整合 Anthropic Claude AI + Tesla 式駕駛技術",
+        "[NEW] 📌 SEMI/China — 中國推 0.1nm X-ray 機用於先進晶片逆向工程",
+        "[RECENT] 📌 ETH — Ethereum 爭做量子抗性，超前 Bitcoin？（續報）"
+      ],
+      "opportunities": [
+        "AVGO: AI 晶片 +245% + $20B 回購，clean AI 對沖",
+        "Fed: 加息 25bp + 2027 兩次 + 棄用 dot plot，鷹派落地"
+      ],
+      "analysis": "US session 主線係 Fed 鷹派加息 + AVGO/ADBE 業績。AVGO 業績反證 AI demand 真實，係 clean AI 對沖；NVDA 補交 10-Q 揭露 SEC/DOJ/Commerce 調查；ADBE 指引 miss 拖累軟件板塊。China 信貸拋售係 macro tail risk。",
+      "risks": [
+        "China 信貸拋售蔓延",
+        "Warsh 失業月加息 = 1982 以來第三次，歷史偏 bearish",
+        "BTC 槓桿未清，或有另一輪拋售"
+      ],
+      "my_take": "最值錢訊號係 AVGO 反證 AI demand 真實。但 Warsh 失業月加息係歷史 bearish signal + China 信貸 tail risk，唔好急追 risk，等今晚 CPI 確認。",
+      "key_takeaways": [
+        "Fed 加息 25bp 至 4-4.25%，全票通過，2027 再加兩次",
+        "AVGO AI 晶片 +245%，clean AI 對沖",
+        "NVDA 10-Q 揭露 SEC/DOJ/Commerce 調查",
+        "ADBE 指引 miss $1B，軟件板塊陰霾"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-10",
+      "time": "08:31 HKT",
+      "status": "success",
+      "market_direction": "利空出盡 — flat + VIX 跌吸收鷹派 Fed，AVGO 反證 AI demand",
+      "headlines": [
+        "FOMC 加息 25bp 落地，棄用 dot plot，Warsh 預告 2027 兩次加息",
+        "AVGO Q4 超預期 + AI 晶片 +245% + $20B 回購",
+        "NVDA 延遲 10-Q 補交 + SEC/DOJ/Commerce 三線調查",
+        "ADBE Q4 beat 但 FY27 指引差 $1B，股價 -5.66%",
+        "眾議院通過禁中國車法案（至 2042）"
+      ],
+      "opportunities": [
+        "AVGO: clean AI 對沖，業績後 $20B 回購 + AI 晶片 +245%",
+        "SMH/半導體: 資金由 defensive 回流 AI 硬體，反彈延續",
+        "防禦股輪動: 今晚 CPI 若 soft，XLV/XLP 轉弱係 risk-on 訊號"
+      ],
+      "analysis": "# 美股收市回顧 — 2026-12-09（12/10 08:30 HKT）\n\n## 今日重點頭條\n- 【fed】FOMC 加息 25bp 至 4.00-4.25%（全票通過），棄用 dot plot，Warsh 預告 2027 兩次加息\n- 【AVGO】Q4 超預期，AI 晶片 +245%，$20B 回購 — 反證 AI demand 真實\n- 【NVDA】延遲 10-Q 補交：SEC/DOJ/Commerce 三線調查 + Huang 薪金 $1\n- 【ADBE】Q4 beat 但 FY27 指引差 $1B，股價 -5.66%\n- 【CNBC/SCMP】眾議院通過禁中國車法案（至 2042）+ 推進禁議員炒股法案\n- 【China】信貸拋售蔓延 — tail risk\n\n## Market Recap\n指數消化日 — 鷹派 Fed 落地後市場冇 panic，反而利空出盡。\n- SPY +0.05%、QQQ +0.61%、Dow -0.01%：指數層面 flat\n- VIX -5.04% 到 20.73：恐慌緩和，冇因加息而 risk-off\n- 半導體反彈：SMH +3.04%，資金回流 AI 硬體\n- 防禦轉弱：XLV -0.70%、XLP -0.64%（healthcare/staples 吐回），XLB +1.27%、XLI +1.09% 領先\n\nMorning Scan（12/9）押注「最後一次加息」，結果 dot plot 被棄用 + Warsh 預告 2027 兩次加息 — thesis 方向錯咗，但市場用 flat + VIX 跌吸收，係利空出盡訊號。\n\n## Notable Movers\n- CHWY +28.25%：momentum 爆發（Viper feed 已 capture）\n- ADBE -5.66%：Q4 beat 但 FY27 指引差 $1B，軟件陰霾\n- NVDA +2.28%：SEC/DOJ/Commerce 調查 + 延遲 10-Q 之下反彈 — 壞消息已定價\n- AVGO +1.39%：業績後上漲，AI 晶片 +245% + $20B 回購\n- GLD +2.35%：CPI 前黃金走強，$3,815 pivot\n- BTC +5.95%：反彈但槓桿未清（NC 有 flag）\n\n## News That Mattered\n1. Fed 鷹派落地（棄用 dot plot + 2027 兩次加息）— 比市場預期鷹，但已提前 de-risk\n2. AVGO 業績反證 AI demand 真實 — 對比 NVDA 醜聞，資金喺 AI 硬體搵「乾淨」承接\n3. NVDA 10-Q 補交 + 三線調查 — compliance overhang 未解除但已定價\n4. ADBE 指引差 $1B — 軟件板塊陰霾\n5. China 信貸拋售 + 禁中國車法案 — macro tail risk\n\n## Opportunities Carry Forward\n- AVGO：clean AI 對沖，業績後 $20B 回購 + AI 晶片 +245%\n- 半導體反彈延續（SMH +3%）：資金由 defensive 回流 AI 硬體\n- 今晚 CPI 若 soft → risk-on 延續，防禦股（XLV/XLP）轉弱係輪動訊號\n\n## Risks\n- 今晚 CPI 21:30 HKT（HIGH）：core CPI 若 >3%，「鷹派 Fed + 高通脹」重燃 selloff\n- Initial Jobless Claims 21:30 HKT（MED）\n- 30-Year Bond Auction 02:00 AM HKT（MED）— 長債需求測試\n- China 信貸拋售 — tail risk，未反映喺美股\n- Warsh 2027 兩次加息 — 中線利率 ceiling\n\n## My Take\n今日市場用「flat + VIX 跌」吸收一個鷹派 Fed，係利空出盡，加上 AVGO 反證 AI demand，bias 轉 neutral-to-constructive。但今晚 CPI 係方向掣：core 超 3% 會重燃 selloff；soft 就 de-risk 繼續 unwind，AI 硬體（AVGO/SMH）係最佳承接位。NVDA compliance overhang + China 信貸拋售仍然係 ceiling，唔好追得過盡。\n",
+      "risks": [
+        "今晚 CPI 21:30 HKT（HIGH）— core 超 3% 重燃 selloff",
+        "China 信貸拋售 — tail risk 未反映喺美股",
+        "Warsh 2027 兩次加息 — 中線利率 ceiling",
+        "NVDA compliance overhang 未解除"
+      ],
+      "my_take": "FOMC 鷹派加息（棄 dot plot + 2027 兩次）落地，市場用 flat + VIX 跌吸收，利空出盡；AVGO 業績反證 AI demand，bias 轉 neutral-to-constructive。今晚 CPI 係方向掣：core 超 3% 重燃 selloff，soft 就 de-risk unwind，AI 硬體（AVGO/SMH）最佳承接位。"
     }
   ],
   "news_curator": [
