@@ -6155,44 +6155,6 @@
       "my_take": "Neutral-to-bullish，但 FOMC dot plot 係成個星期嘅方向掣。市場押注「最後一次加息」（Treasuries rally、QQQ 反彈），一旦 dot plot 偏鷹，5.00% 嘅 10Y 會再衝，反彈反轉。AI 賣壓係 Nvidia-specific 危機 + 硬體→軟體輪動，唔係 broad bust — 但 AVGO 今晚業績係 risk point。等 FOMC 明朗化先 build conviction，唔好同 Fed 對賭。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-10",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "Fed 鷹派加息 25bp 落地 + Warsh 預告 2027 兩次加息；指數喺 50 日均線下，今晚 CPI 定後市",
-      "headlines": [
-        "[NEW] 🎯 AVGO — Q4 超預期 + AI 晶片收入 +245% + $20B 回購，AI 硬體嘅「乾淨」對沖",
-        "[NEW] ⚠️ MACRO — Fed 加息 25bp 至 4-4.25%（全票通過），Warsh 預告 2027 再加兩次 + 棄用 dot plot",
-        "[RECENT] ⚠️ NVDA — 補交延遲 10-Q：SEC/DOJ/Commerce 調查 Megaspeed + Huang 薪金降至 $1（續報·新角度）",
-        "[NEW] ⚠️ ADBE — Q4 beat 但 FY27 指引差 $1B，新 CEO 首份業績拖累軟件板塊",
-        "[NEW] ⚠️ MACRO/China — 中國信貸市場近年最大拋售，引發蔓延擔憂",
-        "[NEW] ⚠️ GLD/Gold — Fed 加息後 XAUUSD 企 $3,815 pivot，今晚 CPI 定突破方向",
-        "[RECENT] ⚠️ BTC — 27% 崩跌冇去槓桿，或有另一輪拋售；年內 -40%",
-        "[NEW] 📌 CHWY — 業績 beat + $1.25B 回購引爆 28% 爆升（momentum play）",
-        "[NEW] 📌 MACRO — House 通過禁止總統/議員炒股票法案",
-        "[NEW] 📌 RIVN/TSLA — Rivian 整合 Anthropic Claude AI + Tesla 式駕駛技術",
-        "[NEW] 📌 SEMI/China — 中國推 0.1nm X-ray 機用於先進晶片逆向工程",
-        "[RECENT] 📌 ETH — Ethereum 爭做量子抗性，超前 Bitcoin？（續報）"
-      ],
-      "opportunities": [
-        "AVGO: AI 晶片 +245% + $20B 回購，clean AI 對沖",
-        "Fed: 加息 25bp + 2027 兩次 + 棄用 dot plot，鷹派落地"
-      ],
-      "analysis": "US session 主線係 Fed 鷹派加息 + AVGO/ADBE 業績。AVGO 業績反證 AI demand 真實，係 clean AI 對沖；NVDA 補交 10-Q 揭露 SEC/DOJ/Commerce 調查；ADBE 指引 miss 拖累軟件板塊。China 信貸拋售係 macro tail risk。",
-      "risks": [
-        "China 信貸拋售蔓延",
-        "Warsh 失業月加息 = 1982 以來第三次，歷史偏 bearish",
-        "BTC 槓桿未清，或有另一輪拋售"
-      ],
-      "my_take": "最值錢訊號係 AVGO 反證 AI demand 真實。但 Warsh 失業月加息係歷史 bearish signal + China 信貸 tail risk，唔好急追 risk，等今晚 CPI 確認。",
-      "key_takeaways": [
-        "Fed 加息 25bp 至 4-4.25%，全票通過，2027 再加兩次",
-        "AVGO AI 晶片 +245%，clean AI 對沖",
-        "NVDA 10-Q 揭露 SEC/DOJ/Commerce 調查",
-        "ADBE 指引 miss $1B，軟件板塊陰霾"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-10",
       "time": "08:31 HKT",
@@ -6218,6 +6180,59 @@
         "NVDA compliance overhang 未解除"
       ],
       "my_take": "FOMC 鷹派加息（棄 dot plot + 2027 兩次）落地，市場用 flat + VIX 跌吸收，利空出盡；AVGO 業績反證 AI demand，bias 轉 neutral-to-constructive。今晚 CPI 係方向掣：core 超 3% 重燃 selloff，soft 就 de-risk unwind，AI 硬體（AVGO/SMH）最佳承接位。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-10",
+      "time": "20:04 HKT",
+      "status": "success",
+      "market_direction": "AI 融資憂慮主導 — Nscale 暫停 $45B Anthropic 數據中心拖低期貨；今晚 CPI 前市場謹慎",
+      "headlines": [
+        "[NEW] AI Capex: Nscale 暫停 $45B Anthropic 數據中心，AI 融資憂慮拖低期貨",
+        "[RECENT] Quantum→Equities: IBM Quantum Day + Deutsche Bank 唱好 post-quantum security",
+        "[RECENT] NVDA: grand jury 傳票 + Huang 今日眾議院閉門聽證",
+        "[NEW] MACRO: 今晚 21:30 CPI，Core YoY 預期 2.9%",
+        "[RECENT] Gold: 2013 年以來最差年度，MSCI + WGC 仍睇復甦"
+      ],
+      "opportunities": [
+        "Quantum→Equities (IBM, QBTS): IBM Quantum Day 今日 + Deutsche Bank 唱好 post-quantum security"
+      ],
+      "analysis": "AI 融資憂慮主導本 session。Nscale 暫停 $45B Anthropic 數據中心係 AI capex 熊論首個實證。量子主題轉向股市。CPI 今晚 binary。",
+      "risks": [
+        "AI capex 融資收緊 → NVDA/AVGO 硬件需求受壓",
+        "NVDA grand jury 傳票 + 8 宗股東訴訟 + 閉門聽證",
+        "CPI Core YoY 加速至 2.9% 或再壓黃金 + 成長股"
+      ],
+      "my_take": "量子主題今日由 crypto 正式轉向股市。Nscale 暫停 $45B 數據中心係 AI capex 熊論第一個實證。CPI 今晚 binary。",
+      "key_takeaways": [
+        "Quantum→Equities 係今輪真正新角度",
+        "Nscale 暫停 = AI capex 熊論實證",
+        "CPI Core YoY 2.9% 預期係今晚關鍵"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-10",
+      "time": "20:32 HKT",
+      "status": "success",
+      "market_direction": "Neutral-Bearish — Fed 全票加息 + 等 CPI 確認",
+      "headlines": [
+        "Fed 加息 25bp 至 4.00-4.25%（12-0 全票）",
+        "Nscale 暫停 $45B Anthropic 數據中心，AI 融資憂慮",
+        "NVDA grand jury 傳票 + Huang 閉門聽證"
+      ],
+      "focus": [
+        "Quantum → Equities (IBM, QBTS) — 由 crypto 轉向股市嘅獨立主題",
+        "AI Capex 熊論 (NVDA, AVGO) — Nscale $45B 暫停係實證",
+        "CPI 今晚 21:30 — Core YoY 預期 2.9%"
+      ],
+      "analysis": "## Fed Context — 加息 25bp，全票通過，非常 Hawkish\n\nFOMC 12月8-9日會議以 **12-0 全票加息 25bp**，聯邦基金利率升至 **4.00-4.25%**。呢個係罕見嘅全票加息，statement 語氣極度強硬：\n\n- **「Inflation remains elevated」** — 通脹仲係高企\n- **「The Committee will deliver price stability」** — 直接宣示要壓低通脹\n- 經濟活動「expanding at a strong pace」，就業「kept pace with the workforce」，生產力「strong」，資本投資「robust」\n\nFT 頭條 **「Trump's fury at the Fed」** 呼應呢個決定 — Fed 喺特朗普施壓下依然加息，政治張力升溫。\n\n**下次 FOMC：Jan 26-27, 2027**。今晚 21:30 HKT 嘅 CPI 係加息後第一個重大數據驗證 — Core YoY 預期 **2.9%（前值 2.6%）**，若真係加速到 2.9% 會完全印證 Fed 嘅加息決定，進一步壓成長股同黃金。\n\n**呢個 macro backdrop 對今日分析嘅影響：**\n1. 加息 + 通脹加速 = risk-off 環境，高估值成長股/AI 首當其衝\n2. 資金輪動入價值/防守（工業、地產、公用）嘅趨勢會持續\n3. 黃金受壓（加息推高 real yield），已錄 2013 年來最差年度\n4. AI capex 熊論有咗實證 — Nscale 暫停 $45B 數據中心\n\n## 📰 今日重點頭條（Raw Headlines）\n\n1. **[FOMC]** Fed 加息 25bp 至 4.00-4.25%（12-0 全票）— 全市場\n2. **[Investing]** Nscale 暫停 $45B Anthropic 數據中心，AI 融資憂慮拖低期貨 — NVDA/AVGO\n3. **[Investing]** 美國國會議員將喺機密情報簡報中質詢 Nvidia CEO 黃仁勳 — NVDA\n4. **[FT]** Trump's fury at the Fed — 政治張力\n5. **[Seeking Alpha]** Snowline Gold：金價下跌 + 長週期 = 等待 — GLD\n6. **[Investing]** Birkenstock 預測 FY27 銷售及盈利遜預期 — BIRK\n7. **[TradingView]** ADBE 跌破年度低位（195.19 失守再穿低兩仙）— ADBE\n8. **[Investing]** News Corp 更新 $10 億回購計劃 — NWSA\n9. **[TradingView]** AVGO：強勁業績，但週線修正完未？— AVGO\n10. **[Oilprice]** 歐洲天然氣價格近兩月低位（LNG 湧入）— UNG\n\n## 🌍 隔夜市場\n\n- **SPY** $724.75（+0.05%）| **QQQ** $653.69（+0.61%）| **DIA** $507.60（+0.02%）— 指數近乎平收，反映 FOMC 前嘅觀望\n- **VIX** 21.48（+3.62%）— 恐慌指數升，市場緊張情緒升溫\n- **歐洲天然氣** 近兩月低位，LNG 供應湧入壓低價格\n- **黃金** 高位回落約三分一，2013 年來最差年度，加息環境下 real yield 上升續壓金價\n\n## 📈 昨日市場爆升／暴跌榜\n\n**爆升榜（全部 penny stocks，冇 institutional 意義）：**\n- FAMI +493%（Farmmi，農業小盤）\n- XHG +147% | DTSS +105% | MOBX +87% | AVXX +67%\n\n**暴跌榜（小盤為主）：**\n- IVA -83%（Inventiva，臨床試驗失敗）| CURR -63% | YAAS -61%\n\n**活躍榜（有資訊量）：**\n- **NVDA** +2.28% @ $132.82 — 最活躍大盤，資金喺法律風險下仍吸納\n- **SOXL** +10.41%（半導體 3x 槓桿 ETF）— 半導體反彈\n- FFAI +58.69%（Faraday Future，meme）\n\n**Sector theme：** Movers 大部分係 single-event / penny stock，冇共同 sector。但 SOXL 活躍 + NVDA 反彈顯示半導體有資金回補，呢個同 Nscale 暫停 $45B 嘅熊論形成張力。\n\n## 📡 今日重點事件（SOURCE OF TRUTH: macro_calendar.json）\n\n**今晚 21:30 HKT（8:30am ET）— CPI 數據（今日最重要）：**\n- 🔴 **Core Inflation YoY (Nov)**: prev 2.6% → **fcast 2.9%**（加速，係加息嘅核心原因）\n- 🔴 **Core Inflation MoM (Nov)**: prev 0.3% → fcast 0.2%\n- 🔴 **Inflation Rate YoY (Nov)**: prev 3.7% → fcast 3.7%\n- 🔴 **Inflation Rate MoM (Nov)**: prev 0.4% → fcast -0.1%\n- 🟡 **Initial Jobless Claims**: prev 181K → fcast 191K\n\n**未來 7 日 HIGH 事件：**\n- Tue Dec 15: PPI MoM\n- Wed Dec 16: Retail Sales MoM\n- Thu Dec 17: Housing Starts + Building Permits\n\n## 🔥 Sector Watch（上一交易日 NASDAQ）\n\n**Momentum：**\n- **Industrials +3.0%** — 最強，資金輪動入工業/價值\n- **Real Estate +2.6%** — 防守性反彈\n- **Utilities +1.6%** — 防守資金流入\n- **Technology +1.4%** — 半導體帶動\n\n**Risk：**\n- **Consumer Cyclical -1.4%** — 最弱，消費信心疲弱\n- **Communication Services -1.1%** — 繼續受壓\n\n**Rotation signal：** 資金由成長/消費轉向工業、地產、公用 — 典型 risk-off 輪動，同 Fed 加息 + 通脹加速嘅環境一致。\n\n## 🎯 Pre-market Opportunities（News Curator Consolidate）\n\n- **Quantum → Equities（IBM, QBTS）** — 量子主題今日由 crypto 正式轉向股市。IBM Quantum Day 今日 + Deutsche Bank 唱好 post-quantum security。呢個係今輪真正嘅新角度，係加息環境下難得嘅獨立主題。\n- **AI Capex 熊論（NVDA, AVGO）** — Nscale 暫停 $45B Anthropic 數據中心係 AI capex 熊論嘅第一個實證，直接打擊 AI trade。NVDA 又爆出 grand jury 傳票 + 8 宗股東訴訟 + Huang 閉門聽證。雖然昨日 NVDA 仍反彈 +2.28%，但催化劑偏負面。\n- **GLD/Gold** — 加息推高 real yield，金價續壓，MSCI + WGC 仍睇復甦但短期逆風明顯。\n\n## 📅 未來一個月業績重點\n\n**本週：**\n- **Thu Dec 10 | COST | $481B AMC** — 今晚業績，消費巨企，睇會員消費力 + 通脹轉嫁能力\n- **Mon Dec 14 | ORCL | $294B AMC 🎯** — 雲/AI 基建，Oracle 係 AI capex 嘅直接受益者，Nscale 暫停令市場對其前景有疑問\n- **Tue Dec 15 | BHP | $192B** — 礦業巨企，睇大宗商品需求（中國石油需求史上最大跌幅係警號）\n- **Thu Dec 17 | MU | $753B AMC 🎯** — 記憶體巨企，AI 需求核心，呢個係半導體/AI capex 論嘅關鍵驗證\n- **Thu Dec 17 | ACN | $169B BMO 🎯** — 諮詢巨企，睇企業 IT 支出\n- **Thu Dec 17 | NKE | $51B AMC 🎯** — 消費風向標，配合 Consumer Cyclical 最弱嘅背景\n\n## 📋 Today's Agenda\n\n- **今晚 21:30 HKT CPI** — 今日唯一嘅 binary event，Core YoY 若真加速到 2.9% 會印證 Fed 加息，續壓成長股/黃金\n- **COST 業績（今晚 AMC）** — 消費板塊催化劑\n- **NVDA** — Huang 閉門聽證 + grand jury 傳票後續，法律風險溢價可能擴大\n- **SPY 關鍵位：** 50日線 $751 係阻力，200日線 $735 附近係 support，現價 $724 已跌破 200日線，下方睇 $714（昨日低點）\n\n## 💡 My Take\n\n**市場 bias：Neutral-Bearish（等 CPI 確認）**\n\nFed 以 12-0 全票加息係一個非常強硬嘅 signal — 佢哋唔理政治壓力，直接宣示要壓低通脹。呢個對高估值成長股同黃金係持續逆風。加上 AI capex 熊論有咗第一個實證（Nscale 暫停 $45B），而 NVDA 又爆出法律風險，成個 AI trade 嘅催化劑偏負面。\n\n但今日唔係單邊下跌日 — 半導體昨日仍反彈，VIX 21.48 未到恐慌水平，而且資金正輪動入工業/地產/公用。今日最緊要睇實 **21:30 CPI**：Core YoY 若加速到 2.9%，會係 second punch（加息 + 通脹確認），成長股/AI/黃金繼續受壓；若回落，市場會短暫喘息，輪動入價值嘅趨勢照舊。\n\n唯一獨立嘅 bright spot 係 **量子主題（IBM, QBTS）** — 由 crypto 轉向股市，係加息環境下難得唔受 macro 影響嘅獨立催化劑。",
+      "risks": [
+        "CPI Core YoY 加速到 2.9% 會續壓成長股/黃金",
+        "AI capex 熊論擴散（Nscale 暫停）",
+        "NVDA 法律風險（grand jury + 股東訴訟）"
+      ],
+      "my_take": "Fed 12-0 全票加息 25bp 至 4.00-4.25%，極度 hawkish，係今日最大 macro signal。今晚 21:30 CPI（Core YoY 預期 2.9% vs 前值 2.6%）係 binary 事件 — 若加速會印證加息決定，續壓成長股/AI/黃金。AI capex 熊論有咗實證（Nscale 暫停 $45B），NVDA 疊加法律風險。唯一獨立 bright spot 係量子主題（IBM/QBTS）由 crypto 轉向股市。資金正輪動入工業/地產/公用，risk-off 環境下防守為先，等 CPI 確認方向。"
     }
   ],
   "news_curator": [
