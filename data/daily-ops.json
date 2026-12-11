@@ -6235,40 +6235,6 @@
       "my_take": "Fed 12-0 全票加息 25bp 至 4.00-4.25%，極度 hawkish，係今日最大 macro signal。今晚 21:30 CPI（Core YoY 預期 2.9% vs 前值 2.6%）係 binary 事件 — 若加速會印證加息決定，續壓成長股/AI/黃金。AI capex 熊論有咗實證（Nscale 暫停 $45B），NVDA 疊加法律風險。唯一獨立 bright spot 係量子主題（IBM/QBTS）由 crypto 轉向股市。資金正輪動入工業/地產/公用，risk-off 環境下防守為先，等 CPI 確認方向。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-11",
-      "time": "08:04 HKT",
-      "status": "success",
-      "market_direction": "風險情緒惡化 — Fed 鷹派加息 + 核心通脹頑固觸發週四拋售，Dow 瀉 1,100 點，AI 股、貴金屬、加密貨幣全面捱沽，資金湧向美元避險",
-      "headlines": [
-        "[NEW] 📡 MACRO/Israel: Netanyahu 下台，Eisenkot 接任總理",
-        "[RECENT] ⚠️ MACRO: 11月 CPI 核心服務 3.6% 創 17 個月新高，higher-for-longer 確認",
-        "[RECENT] ⚠️ NVDA: 市值蒸發近 $1 萬億 + Huang 聽證遭炮轟",
-        "[RECENT] ⚠️ PRECIOUS_METALS: 白銀 -8%、金價 $3,681",
-        "[NEW] 📡 COST: Costco Q1 銷售 +12.7% 消費韌性"
-      ],
-      "opportunities": [
-        "COST: Costco Q1 銷售 +12.7%，高通脹下消費韌性強，防禦輪動受惠者（但 EPS 部分靠稅務收益）",
-        "AFRM: 獲 FDIC 批准自設銀行，結構性降低資金成本，中線利好",
-        "MU: 記憶體上升週期 + 歷史性回購 vs 大市 risk-off，等 AI 恐慌退潮後或領先反彈",
-        "Israel/Eisenkot: 新政府地緣取向係下一個最大變數，若降溫利好風險資產"
-      ],
-      "analysis": "risk-off 核心係 regime shift 確認：Fed 喺 Warsh 領導下，即使頭條 CPI 轉負都照加、仲預告 2027 再加兩次。核心服務通脹 3.6%（17 個月新高）坐實 higher-for-longer。成長股估值係結構性逆風。真正催化劑喺以色列：Netanyahu 下台、Eisenkot 接任，若新政府喺 Gaza/伊朗戰事降溫，地緣溢價回落可能係下一個 risk-on 觸發點。",
-      "risks": [
-        "NVDA: 市值蒸發近 $1 萬億 + DOJ/SEC 調查未了結，AI 硬體板塊最大風險",
-        "貴金屬/加密: 鷹派 Fed + 美元年度高位，美元見頂前勿接刀",
-        "晶片出口管制法案受阻，半導體政策不確定性上升"
-      ],
-      "my_take": "短期策略：防禦輪動（消費必需品、價值）> 撈底 AI/半導體。等兩個信號先轉向：(1) 美元見頂、(2) NVDA 調查明朗化。喺呢兩個信號出現前，貴金屬、AI、crypto 都係「唔好接刀」。以色列政權交接係最值得跟進嘅變數。",
-      "key_takeaways": [
-        "Fed 鷹派加息 + 核心服務通脹頑固 = higher-for-longer 主軸，成長股估值續受壓",
-        "以色列政壇地震（Netanyahu→Eisenkot）係下一個最大變數",
-        "NVDA $1 萬億市值蒸發 + 調查未了結 = AI 硬體板塊最大風險",
-        "白銀 -8%、金價 $3,681 屬恐慌性 flush，但美元見頂前勿接刀",
-        "防禦/價值相對跑贏（Costco 消費韌性為證）"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-11",
       "time": "08:32 HKT",
@@ -6295,6 +6261,62 @@
         "以色列政權交接 — 地緣變數"
       ],
       "my_take": "Fed 鷹派加息 + 核心服務 CPI 3.6%（17個月新高）確認 higher-for-longer，Dow 瀉 1,587 點，AI/貴金屬/crypto 全面捱沽。防守輪動係唯一贏家。喺美元見頂 + NVDA 調查明朗化前勿接刀，下一個催化係下週一 PPI。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-11",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 全面去槓桿：SPY -2.9%、QQQ -3.2%，Real Estate 同 Tech 最傷。兩條主線：AI 融資憂慮 + Fed 鷹派。",
+      "headlines": [
+        "[RECENT] WATCH: AI Capex — Nscale 考慮出售 West Virginia 園區（$45B Anthropic 合約）",
+        "[NEW] WATCH: DLR/EQIX — Mizuho 下調目標價，資料中心 REITs 遭 AI narrative headwinds 拋售",
+        "[RECENT] WATCH: NVDA — Huang 聽證會被斥「反情報災難」，市值蒸發 $964B",
+        "[RECENT] WATCH: PFG — 網絡事件鎖 401(k) 用戶，股價 -8.7%",
+        "[RECENT] WATCH: MACRO — UBS 預測 2027 再加兩次息，美元抽升"
+      ],
+      "opportunities": [
+        "PFG: 網絡事件若只係服務中斷（非資料外洩），-8.7% 可能係 overreaction",
+        "DLR/EQIX: AI 資料中心 REITs 遭拋售，若 AI capex 憂慮過度，或係「picks and shovels」超賣"
+      ],
+      "analysis": "兩條主線驅動 risk-off：① AI 融資憂慮（Nscale 賣園區、Mizuho downgrade 資料中心 REITs）② Fed 鷹派（UBS 兩次加息預測、美元抽升、債券反彈）。Real Estate -2.86% / Tech -2.64% 領跌，消費防守 -0.69% / 工業 -0.62% 企得最穩。",
+      "risks": [
+        "AI 融資憂慮持續發酵，資料中心產業鏈遭拋售",
+        "Fed 鷹派轉向更激進，全球股票基金連續流出",
+        "連黃金都跌 4%，流動性擠壓可能加劇"
+      ],
+      "my_take": "Risk-off 未見底，但資金喺搵避風港（防守/工業最穩）。PFG 網絡事件或係 overreaction。米價急升係被忽略嘅 food inflation 訊號，或令 Fed 更難轉鴿。",
+      "key_takeaways": [
+        "AI capex 融資憂慮由 Nscale 蔓延至資料中心 REITs（DLR/EQIX）",
+        "Fed 鷹派確立：UBS 預測 2027 兩次加息，美元抽升",
+        "NVDA 市值蒸發 $964B，貼近年低 $124.50",
+        "避風港：消費防守 + 工業最穩，債券反彈"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-11",
+      "time": "20:32 HKT",
+      "status": "success",
+      "market_direction": "Bearish — Fed 加息 25bp regime shift + AI capex 融資憂慮",
+      "headlines": [
+        "Fed 12-0 加息 25bp 至 4.00-4.25%",
+        "NVDA -5.46%，Huang 聽證會被斥，市值蒸發 $964B",
+        "DLR/EQIX 被 Mizuho 降級，AI narrative headwinds",
+        "金價 -4%、原油 8 個月低位迫近 $70"
+      ],
+      "focus": [
+        "半導體（NVDA/SOXL）— AI capex 融資憂慮重災區",
+        "防守/工業 — risk-off 避風港",
+        "PFG — 網絡事件 -8.7% 或 overreaction"
+      ],
+      "analysis": "# Morning Scan — 2026-12-11\n\n## Fed Context\nFed 喺 12月9日 FOMC 以 **12-0 全票加息 25bp**，聯邦基金利率上調至 **4.00–4.25%**。呢個係一個鷹派意外——市場原本預期 hold 甚至減息，結果係加息。Statement 語氣偏鷹：「Economic activity is expanding at a strong pace」+「Inflation remains elevated」。GDP 強、生產力強、資本開支穩健、失業率持平，但通脹仲係高企——Fed 明確話要「deliver price stability」，即係加息周期未結束。UBS 已預測 2027 年再加兩次息。\n\n呢個係 macro regime shift：Fed 由「等通脹落」轉向「主動加息壓通脹」。後果：美元抽升、金價跌 4%、原油跌至 8 個月低位迫近 $70、全球股票基金連續流出。Risk-off 係 macro-driven，唔係單一事件。\n\n## 隔夜市場\n- SPY -2.93% (703.5)、QQQ -3.23% (632.6)、DIA -3.16% (491.58)、IWM -3.05% (264.13)\n- 全面同步去槓桿：唔止科技，道指同 small cap 都跌 3%+\n- VIX 25.12（高位但未恐慌，year high 40 遠未到）\n- 金價 -4%（加息 → 強美元 → 貴金屬承壓），原油 8 個月低位迫近 $70\n- 半導體最傷：SOXL -15%、NVDA -5.46%\n\n## 昨日市場爆升／暴跌榜\n- Gainers（微盤股 pump，非主流）：CNEY +594%、YSXT +530%、OLOX +125%\n- Losers（微盤股）：FAMI -87%、XHG -63%、MEI -57%\n- Most Active（真正 signal）：NVDA -5.46%、SOXL -15.23%、OLOX +125%\n- Sector theme：AI/半導體係重災區，唔係 broad rotation——係單一主題（AI capex）嘅融資憂慮集中引爆。\n\n## 今日重點\n- FOMC 加息 25bp 後續消化（12月9日決定，市場第二日繼續反應）\n- 下週二 PPI（Nov）— 通脹數據，直接測試「inflation remains elevated」narrative\n- 下週三 Retail Sales、下週四 Housing Starts + Building Permits\n\n## Sector Watch\n- 防守/工業最穩：consumer staples -0.69%、industrials -0.62%\n- 重災：Real Estate -2.86%（資料中心 REITs 被 Mizuho 降級）、Tech -2.64%\n- AI capex 融資憂慮：Nscale 考慮賣 West Virginia 園區（$45B Anthropic 合約）→ 資料中心需求見頂 signal\n- Rotation：資金由高 beta（AI/半導體）流向防守\n\n## 機會\n- PFG：網絡事件鎖 401(k) 用戶 -8.7%，若只係服務中斷（非資料外洩）可能 overreaction\n- 防守/工業：risk-off 避風港，但唔係 alpha 來源\n- 無強 ACTION——今朝係 WATCH-heavy session，risk-off 唔撈底\n\n## 業績（下週）\n- Mon Dec 14 ORCL AMC（🎯）— AI 資料中心需求 signal\n- Tue Dec 15 BHP、HEI\n- Thu Dec 17 MU AMC（🎯）— 記憶體/半導體 bellwether，半導體暴跌後最關鍵\n- Thu Dec 17 ACN BMO（🎯）— AI 服務需求\n- Thu Dec 17 NKE AMC（🎯）— 消費\n\n## My Take\nBearish。Fed 加息 25bp 係 regime shift，市場未完全 price in。同步 -3% 之後或有技術性反彈，但基本面（加息 Fed + AI capex 融資憂慮 + 通脹高企）指向繼續去槓桿。今日最緊要睇：半導體會唔會繼續失血、NVDA 年低守唔守得住。下週二 PPI 係下一個 catalyst——若 PPI 再熱，confirm 加息方向，risk-off 加劇；若 PPI 降溫，或觸發反彈。\n",
+      "risks": [
+        "NVDA 若穿年低，半導體繼續失血",
+        "下週二 PPI 再熱 → confirm 加息方向 → risk-off 加劇",
+        "AI capex 融資鏈（Nscale 賣園區）擴散至資料中心 REITs"
+      ],
+      "my_take": "Bearish。Fed 12月9日 12-0 加息 25bp 係 regime shift——通脹高企迫使 Fed 重啟收緊，市場未完全 price in。同步 -3% 後或有技術性反彈，但 AI capex 融資憂慮疊加加息，指向繼續去槓桿。今日睇實半導體（NVDA 年低）同下週二 PPI。"
     }
   ],
   "news_curator": [
