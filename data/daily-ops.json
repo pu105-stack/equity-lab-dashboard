@@ -6233,6 +6233,68 @@
         "NVDA 法律風險（grand jury + 股東訴訟）"
       ],
       "my_take": "Fed 12-0 全票加息 25bp 至 4.00-4.25%，極度 hawkish，係今日最大 macro signal。今晚 21:30 CPI（Core YoY 預期 2.9% vs 前值 2.6%）係 binary 事件 — 若加速會印證加息決定，續壓成長股/AI/黃金。AI capex 熊論有咗實證（Nscale 暫停 $45B），NVDA 疊加法律風險。唯一獨立 bright spot 係量子主題（IBM/QBTS）由 crypto 轉向股市。資金正輪動入工業/地產/公用，risk-off 環境下防守為先，等 CPI 確認方向。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-11",
+      "time": "08:04 HKT",
+      "status": "success",
+      "market_direction": "風險情緒惡化 — Fed 鷹派加息 + 核心通脹頑固觸發週四拋售，Dow 瀉 1,100 點，AI 股、貴金屬、加密貨幣全面捱沽，資金湧向美元避險",
+      "headlines": [
+        "[NEW] 📡 MACRO/Israel: Netanyahu 下台，Eisenkot 接任總理",
+        "[RECENT] ⚠️ MACRO: 11月 CPI 核心服務 3.6% 創 17 個月新高，higher-for-longer 確認",
+        "[RECENT] ⚠️ NVDA: 市值蒸發近 $1 萬億 + Huang 聽證遭炮轟",
+        "[RECENT] ⚠️ PRECIOUS_METALS: 白銀 -8%、金價 $3,681",
+        "[NEW] 📡 COST: Costco Q1 銷售 +12.7% 消費韌性"
+      ],
+      "opportunities": [
+        "COST: Costco Q1 銷售 +12.7%，高通脹下消費韌性強，防禦輪動受惠者（但 EPS 部分靠稅務收益）",
+        "AFRM: 獲 FDIC 批准自設銀行，結構性降低資金成本，中線利好",
+        "MU: 記憶體上升週期 + 歷史性回購 vs 大市 risk-off，等 AI 恐慌退潮後或領先反彈",
+        "Israel/Eisenkot: 新政府地緣取向係下一個最大變數，若降溫利好風險資產"
+      ],
+      "analysis": "risk-off 核心係 regime shift 確認：Fed 喺 Warsh 領導下，即使頭條 CPI 轉負都照加、仲預告 2027 再加兩次。核心服務通脹 3.6%（17 個月新高）坐實 higher-for-longer。成長股估值係結構性逆風。真正催化劑喺以色列：Netanyahu 下台、Eisenkot 接任，若新政府喺 Gaza/伊朗戰事降溫，地緣溢價回落可能係下一個 risk-on 觸發點。",
+      "risks": [
+        "NVDA: 市值蒸發近 $1 萬億 + DOJ/SEC 調查未了結，AI 硬體板塊最大風險",
+        "貴金屬/加密: 鷹派 Fed + 美元年度高位，美元見頂前勿接刀",
+        "晶片出口管制法案受阻，半導體政策不確定性上升"
+      ],
+      "my_take": "短期策略：防禦輪動（消費必需品、價值）> 撈底 AI/半導體。等兩個信號先轉向：(1) 美元見頂、(2) NVDA 調查明朗化。喺呢兩個信號出現前，貴金屬、AI、crypto 都係「唔好接刀」。以色列政權交接係最值得跟進嘅變數。",
+      "key_takeaways": [
+        "Fed 鷹派加息 + 核心服務通脹頑固 = higher-for-longer 主軸，成長股估值續受壓",
+        "以色列政壇地震（Netanyahu→Eisenkot）係下一個最大變數",
+        "NVDA $1 萬億市值蒸發 + 調查未了結 = AI 硬體板塊最大風險",
+        "白銀 -8%、金價 $3,681 屬恐慌性 flush，但美元見頂前勿接刀",
+        "防禦/價值相對跑贏（Costco 消費韌性為證）"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-11",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "Bearish — higher-for-longer 確認，risk-off 拋售",
+      "headlines": [
+        "CPI 核心服務 3.6% YoY 17個月新高，Fed 鷹派獲驗證",
+        "Dow 瀉 1,587 點（-3.13%），VIX +26.5% 至 26.23",
+        "Netanyahu 下台，Eisenkot 接任以色列總理",
+        "NVDA grand jury 傳票 + Huang 機密證詞觸怒國會",
+        "AVGO 業績勝預期 +2%，AI 硬體唯一贏家"
+      ],
+      "opportunities": [
+        "AVGO: AI 硬體相對強勢 + 業績確定性",
+        "COST: 消費韌性 +12.7%，防守輪動受惠",
+        "AFRM: FDIC 批准銀行，結構性催化",
+        "MU: 記憶體週期 intact，等 AI 恐慌退潮"
+      ],
+      "analysis": "## 今日重點頭條（Raw Headlines）\n\n1. **[Wolf Street]** 11月 CPI 核心服務 3.6% YoY 創 17 個月新高 — Fed 鷹派加息獲數據驗證，觸發拋售（MACRO）\n2. **[BBC]** Netanyahu 被國會推翻，Gadi Eisenkot 贏信任投票接任以色列總理 — 地緣取向轉變\n3. **[Wired]** Jensen Huang 機密證詞觸怒眾院情報委員會 + NVDA grand jury 傳票 — AI 龍頭誠信危機深化（NVDA/INTC）\n4. **[Investing]** Costco Q1 FY2027 銷售 +12.7%、EPS 勝預期（稅項增益）— 消費韌性（COST）\n5. **[Investing]** AFRM 獲 FDIC 批准自設銀行 — 結構性降低資金成本（AFRM）\n6. **[Seeking Alpha]** Broadcom：Hock Tan 唱好 2029 展望 — AI 硬體業績後唯一強勢（AVGO）\n7. **[CBS]** 美加關係緊張，五角大樓計劃削減合作 — 盟友裂痕（地緣）\n8. **[Investing]** 政府 shutdown 時鐘倒數，參院轉向窄版撥款法案 — 財政風險\n9. **[Investing]** Planet Labs Q3 營收 +32% 但股價盤後下滑 — 成長股估值壓力（PL）\n\n## 📊 Market Recap\n\nFed 鷹派加息 + 核心服務 CPI 3.6%（17個月新高）雙重打擊，週四出現 broad risk-off 拋售，量能顯著放大（SPY 69M vs 前日 46.5M，+48%）：\n\n- **Dow** -3.13%（-1,587 點）→ 49,148\n- **S&P 500** -2.91% → 7,046\n- **Nasdaq** -3.03% → 23,334\n- **NDX** -3.25% → 25,980\n- **VIX** +5.5 點（+26.5%）→ 26.23\n\nSector 分化明顯，防守輪動係唯一贏家：\n- 最傷：SMH 半導體 -5.11%、XLK 科技 -4.15%、XLB 原物料 -3.92%、XLI 工業 -3.63%\n- 最韌：XLP 必需消費 -1.62%、XLC 通訊 -1.63%、XLE 能源 -1.64%、XLU 公用 -1.92%、XLRE 地產 -1.88%\n\n## 🔥 Notable Movers\n\n- **AVGO +1.99%** — 唯一顯著贏家：業績勝預期 + Hock Tan 唱好 2029，AI 硬體「moment of truth」過關\n- 貴金屬崩跌：SLV -7.62%、GLD -4.13%（金價 $3,681）\n- 加密/量子/Crypto proxy 重災：MSTR -8.23%、QBTS -7.32%、COIN -6.33%\n- AI/半導體捱沽：AMD -6.94%、NVDA -5.46%（市值蒸發近 $1T）、ASML -4.75%、PLTR -4.00%、MU -3.97%\n- 相對韌：TSLA -0.33%、AFRM -1.22%、COST -1.38%\n\n## 📰 News That Mattered\n\n1. **CPI 核心服務 3.6% 17個月新高** — 今日拋售嘅核心催化。Fed 12-0 全票加息決策被數據完全驗證，higher-for-longer 由「市場憂慮」變成「數據事實」。呢個係結構性 macro shift，唔係一次性事件。\n2. **NVDA 誠信危機深化** — Huang 機密證詞觸怒國會 + grand jury 傳票，overhang 未解除。疊加 NYT「Sign of A.I. Slowdown」頭條，AI 主題由「貴但會成長」變成「貴且有信貸風險」。\n3. **AVGO 業績過關但 read-across 負面** — AVGO 自身 +2%，但 SMH 仍 -5.11%，顯示市場唔肯俾 AI 硬體板塊整體 credit，只有個別業績確定性強嘅贏家。\n4. **以色列政權交接** — Netanyahu 下台、Eisenkot 接任，中東地緣取向係下一個變數。\n\nNC 今朝嘅 calls 檢討：COST（消費韌性）✅、AFRM（FDIC 銀行）✅、NVDA risk ✅、貴金屬 risk ✅、MACRO higher-for-longer ✅。MU（記憶體反彈）❌ 今日照跌 -3.97%，等 AI 恐慌退潮嘅前提未成立。\n\n## 🎯 Opportunities Carry Forward\n\n- **AVGO** — AI 硬體板塊唯一相對強勢，業績確定性 + 管理層唱好 2029。若 AI 恐慌退潮，AVGO 係龍頭 leader，值得跟進相對強度。\n- **COST** — 消費韌性實證（+12.7% 銷售），防守輪動受惠者，業績 beat 後抗跌。\n- **AFRM** — FDIC 批准銀行係結構性催化，獨立於 AI 恐慌，資金成本降低係長期護城河。\n- **MU** — 記憶體上升週期 intact，NC 標記「等 AI 恐慌退潮後或領先反彈」，等美元見頂 / NVDA 調查明朗化兩個信號再考慮。\n\n## ⚠️ Risks / Watchlist\n\n- **今晚週五數據真空** — Dec 11 美股時段冇主要 macro（只有 Baker Hughes 鑽井數），可能技術性反彈或繼續 liquidation，冇 catalyst 嘅反彈易成 dead-cat bounce。\n- **下週一 Dec 15 9:30pm HKT — PPI MoM（HIGH）** — 若 PPI 同 CPI 一樣偏熱，印證成本端通脹，再壓成長股。\n- **下週二 Dec 16 9:30pm HKT — Retail Sales（HIGH）** — 消費強弱驗證，直接影響防守輪動嘅持續性。\n- **NVDA 調查未了結** — grand jury + 機密證詞，係 AI 板塊最大 overhang。\n- **以色列政權交接** — 地緣取向變數，影響油價 / 避險資金。\n\n## 💡 My Take\n\n今日係「higher-for-longer」由憂慮變成事實嘅 risk-off 日：Fed 鷹派加息 + 核心服務 CPI 3.6% 17個月新高，Dow 瀉 1,587 點，AI/半導體/貴金屬/crypto 全面捱沽，防守輪動係唯一贏家。\n\n最重要 takeaway：核心服務 CPI 加速係結構性信號，唔係一次性。喺美元見頂 + NVDA 調查明朗化兩個信號出現前，貴金屬、AI、crypto 都係「唔好接刀」，防守輪動（消費/能源/公用）會持續。\n\n明日 bias：Neutral-to-Bearish。週五數據真空可能有技術性反彈，但真正催化係下週一 PPI — 反彈除非有明確 catalyst，否則係 dead-cat bounce。",
+      "risks": [
+        "下週一 Dec 15 PPI（HIGH）— 若偏熱再壓成長股",
+        "下週二 Dec 16 Retail Sales（HIGH）",
+        "NVDA 調查未了結 — AI 板塊最大 overhang",
+        "以色列政權交接 — 地緣變數"
+      ],
+      "my_take": "Fed 鷹派加息 + 核心服務 CPI 3.6%（17個月新高）確認 higher-for-longer，Dow 瀉 1,587 點，AI/貴金屬/crypto 全面捱沽。防守輪動係唯一贏家。喺美元見頂 + NVDA 調查明朗化前勿接刀，下一個催化係下週一 PPI。"
     }
   ],
   "news_curator": [
