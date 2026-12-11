@@ -6317,6 +6317,41 @@
         "AI capex 融資鏈（Nscale 賣園區）擴散至資料中心 REITs"
       ],
       "my_take": "Bearish。Fed 12月9日 12-0 加息 25bp 係 regime shift——通脹高企迫使 Fed 重啟收緊，市場未完全 price in。同步 -3% 後或有技術性反彈，但 AI capex 融資憂慮疊加加息，指向繼續去槓桿。今日睇實半導體（NVDA 年低）同下週二 PPI。"
+    },
+    {
+      "pipeline": "每週篩選",
+      "date": "2026-12-12",
+      "time": "06:03 HKT",
+      "status": "success",
+      "market_direction": "Bearish — Fed 12-0 全票加息 25bp + 棄用 dot plot + Warsh 預告 2027 兩次加息，核心服務 CPI 3.6% 17 個月新高確認 higher-for-longer。全面 risk-off 去槓桿（SPY -3%），但內部極度分化：防守輪動 + 乾淨 event-driven 贏，semis/貴金屬/crypto 重災。",
+      "opportunities": [
+        "🎯 機會 AVGO: AI 硬體板塊唯一「過關」嘅贏家：Q4 超預期 + AI 晶片營收 +245% + $20B 回購 + Hock Tan 唱好 2029。喺 NVDA 誠信危機拖累成個 semis（SMH -5%）嘅時候，AVGO 逆市 +2% —— 市場用真金白銀投票：AI demand 係真，但只肯俾「乾淨」嘅贏家 credit。業績確定性 + 相對強度係 risk-off 環境下最乾淨嘅長倉。",
+        "🎯 機會 COST: 消費韌性實證：Q1 FY2027 銷售 +12.7%、EPS 勝預期（稅項增益），業績 beat 後喺大盤 -3% 日僅 -1.4%，抗跌明顯。係鷹派 Fed + 高利率環境下典型防守輪動受惠者 —— 會員制現金流穩定、定價權強，唔靠 AI 敘事。risk-off 中少數有基本面支撐嘅「避風港」。",
+        "🎯 機會 AFRM: FDIC 批准 Affirm 自設銀行，結構性降低資金成本（由第三方銀行資金轉向自有存款）。呢個係長期護城河級別嘅催化，獨立於 AI 恐慌同 Fed 加息嘅 macro 逆風。喺成個星期 risk-off 中股價僅 -1.2%，資金流確認事件係真。係少數有「結構性 event catalyst」而唔係靠 macro 嘅標的。",
+        "🎯 機會 LLY: retatrutide 頭對頭確認係最強減肥藥，但股價僅 +0.3% —— 催化被 Fed 恐慌完全淹沒、未 pricing。防守（healthcare）+ 催化雙重屬性：加息環境下高成長醫藥係避風港，而減肥藥管線係少數確定性 growth。業績催化未反映 = 係個 setup，唔係已實現，適合分批留意。"
+      ],
+      "watches": [
+        "📡 值得關注 NVDA: 本週最大二元賭注，風險端主導但回調極深。誠信危機深化：Huang 機密證詞觸怒眾院情報委員會 + grand jury 傳票 + 市值蒸發近 $1T（-46% 自 $243 高位）。基本面仍強（Data Center 佔 90% 營收），壞消息或已大量定價（Dec 10 一度 +2.3%「壞消息已定價」）。唔接刀 —— 等 grand jury 結果 + 美元見頂兩個信號先判斷 buy the dip，反彈屬 relief 而唔係趨勢反轉。",
+        "📡 值得關注 MU: 記憶體上行週期 + HBM 需求 intact，但市場「唔信」：Bernstein 目標價下調 41% + 「歷史性回購但冇人信」+ 照跌 -3.97%/-6.73%。12/17 業績係 AI 恐慌後記憶體 demand 嘅終極驗證 —— 若 HBM/data center 需求 confirm，MU 會領先反彈；若指引弱，記憶體「上行週期」敘事破產。由機會降級到值得關注，等 12/17 先落注。",
+        "📡 值得關注 CRWD: NSA post-quantum mandate + 銀行 cyber overhaul 係結構催化，tech selloff 中逆市走強（+4.79%）驗證避風港論。但出現 contrarian signal：Michael Burry 沽空網絡安全 + 70x forward P/E 喺鷹派 Fed 下係最脆嘅 multiple 收縮對象 + FOMC 後 risk-on 反彈或觸發獲利回吐。催化真但估值貴 —— 等 pullback 唔追高。",
+        "📡 值得關注 META: AI 內部分裂嘅贏家端：資金由「賣鏟」（semis 崩 -5~-13%）轉去「用鏟」嘅平台巨頭（META +4% 逆市）。MTIA 自研晶片 $20B 降低對 NVDA 依賴 = 成本結構利好。但 Fed 會議紀要首度點名「AI 基建債務」為頭號金融穩定風險，hyperscaler capex 喺加息環境下係雙面刃 —— 若 AI 回報失望，平台巨頭嘅高估值同樣受壓。兩面：相對強勢 vs 系統性 AI 信貸風險。"
+      ],
+      "risks": [
+        "⚠️ 風險 MSTR: 量子恐慌 + 鷹派加息雙殺：BTC 跌勢未止，mNAV 跌破 1（~0.70x）令「發股買 BTC」accretion 引擎反轉成稀釋；帳面虧損 $27.7B 已超越市值 $26.2B。槓桿倉位若 BTC 再跌可能觸發強制平倉形成負反饋，hidden tail risk，冇 near-term catalyst。上週已 flag，本週 -8.23% 續證。",
+        "⚠️ 風險 USO: 地緣溢價結構性死咗：霍爾木茲襲擊只令油價跳 2% 即回吐，市場 trade 2027 年 Rystad 500 萬桶/日過剩而唔係戰爭。疊加 contango 結構性拖累（USO 近月 -5.1% vs USL +0.5%），油價 8 個月低位迫近 $70。期望報酬 -17%、R/R 0.5x，追高係逆風操作。",
+        "⚠️ 風險 DLR: 資料中心 REITs 被 Mizuho 下調（「AI narrative headwinds」）+ Nscale 考慮賣 $45B Anthropic 園區 = AI capex 需求見頂嘅第一手實證。若 hyperscaler 融資鏈斷裂，資料中心 REITs 係第一線受衝擊（Real Estate 板塊 -2.86% 全場最傷之一）。AI capex 熊論由「憂慮」開始有實證，唔好喺呢度接刀。"
+      ],
+      "analysis": "每週篩選 — 2026-12-12\n\n## 宏觀背景\n鷹派 Fed regime shift 由「憂慮」變「事實」：FOMC 12-0 全票加息 25bp 至 4.00-4.25%、棄用 dot plot、Warsh 預告 2027 兩次加息；核心服務 CPI 3.6% 創 17 個月新高 = higher-for-longer 係結構性信號，唔係一次性。10Y 企穩 5% 上方、美元抽升、金價 -4%、原油 8 個月低位迫近 $70、全球股票基金連續流出。\n\n## 🎯 機會\n- AVGO — AI 硬體板塊唯一「過關」嘅贏家：Q4 超預期 + AI 晶片營收 +245% + $20B 回購 + Hock Tan 唱好 2029。喺 NVDA 誠信危機拖累成個 semis（SMH -5%）嘅時候，AVGO 逆市 +2% —— 市場用真金白銀投票：AI demand 係真，但只肯俾「乾淨」嘅贏家 credit。業績確定性 + 相對強度係 risk-off 環境下最乾淨嘅長倉。（催化：Q4 超預期 + AI 晶片 +245% + $20B 回購（12/9 已公布））\n- COST — 消費韌性實證：Q1 FY2027 銷售 +12.7%、EPS 勝預期（稅項增益），業績 beat 後喺大盤 -3% 日僅 -1.4%，抗跌明顯。係鷹派 Fed + 高利率環境下典型防守輪動受惠者 —— 會員制現金流穩定、定價權強，唔靠 AI 敘事。risk-off 中少數有基本面支撐嘅「避風港」。（催化：Q1 銷售 +12.7% 業績 beat + 防守輪動）\n- AFRM — FDIC 批准 Affirm 自設銀行，結構性降低資金成本（由第三方銀行資金轉向自有存款）。呢個係長期護城河級別嘅催化，獨立於 AI 恐慌同 Fed 加息嘅 macro 逆風。喺成個星期 risk-off 中股價僅 -1.2%，資金流確認事件係真。係少數有「結構性 event catalyst」而唔係靠 macro 嘅標的。（催化：FDIC 批准自設銀行（結構性降低資金成本））\n- LLY — retatrutide 頭對頭確認係最強減肥藥，但股價僅 +0.3% —— 催化被 Fed 恐慌完全淹沒、未 pricing。防守（healthcare）+ 催化雙重屬性：加息環境下高成長醫藥係避風港，而減肥藥管線係少數確定性 growth。業績催化未反映 = 係個 setup，唔係已實現，適合分批留意。（催化：retatrutide 頭對頭最強減肥藥（催化未反映））\n\n## 📡 值得關注\n- NVDA — 本週最大二元賭注，風險端主導但回調極深。誠信危機深化：Huang 機密證詞觸怒眾院情報委員會 + grand jury 傳票 + 市值蒸發近 $1T（-46% 自 $243 高位）。基本面仍強（Data Center 佔 90% 營收），壞消息或已大量定價（Dec 10 一度 +2.3%「壞消息已定價」）。唔接刀 —— 等 grand jury 結果 + 美元見頂兩個信號先判斷 buy the dip，反彈屬 relief 而唔係趨勢反轉。（催化：grand jury 傳票 + Huang 證詞後續 + 調查明朗化）\n- MU — 記憶體上行週期 + HBM 需求 intact，但市場「唔信」：Bernstein 目標價下調 41% + 「歷史性回購但冇人信」+ 照跌 -3.97%/-6.73%。12/17 業績係 AI 恐慌後記憶體 demand 嘅終極驗證 —— 若 HBM/data center 需求 confirm，MU 會領先反彈；若指引弱，記憶體「上行週期」敘事破產。由機會降級到值得關注，等 12/17 先落注。（催化：12/17 業績（記憶體/AI 需求驗證））\n- CRWD — NSA post-quantum mandate + 銀行 cyber overhaul 係結構催化，tech selloff 中逆市走強（+4.79%）驗證避風港論。但出現 contrarian signal：Michael Burry 沽空網絡安全 + 70x forward P/E 喺鷹派 Fed 下係最脆嘅 multiple 收縮對象 + FOMC 後 risk-on 反彈或觸發獲利回吐。催化真但估值貴 —— 等 pullback 唔追高。（催化：NSA quantum mandate + Burry 沽空對沖）\n- META — AI 內部分裂嘅贏家端：資金由「賣鏟」（semis 崩 -5~-13%）轉去「用鏟」嘅平台巨頭（META +4% 逆市）。MTIA 自研晶片 $20B 降低對 NVDA 依賴 = 成本結構利好。但 Fed 會議紀要首度點名「AI 基建債務」為頭號金融穩定風險，hyperscaler capex 喺加息環境下係雙面刃 —— 若 AI 回報失望，平台巨頭嘅高估值同樣受壓。兩面：相對強勢 vs 系統性 AI 信貸風險。（催化：MTIA 自研晶片 $20B + AI 資金換倉）\n\n## ⚠️ 風險\n- MSTR — 量子恐慌 + 鷹派加息雙殺：BTC 跌勢未止，mNAV 跌破 1（~0.70x）令「發股買 BTC」accretion 引擎反轉成稀釋；帳面虧損 $27.7B 已超越市值 $26.2B。槓桿倉位若 BTC 再跌可能觸發強制平倉形成負反饋，hidden tail risk，冇 near-term catalyst。上週已 flag，本週 -8.23% 續證。（催化：BTC 跌勢 + mNAV<1 + 槓桿強平風險）\n- USO — 地緣溢價結構性死咗：霍爾木茲襲擊只令油價跳 2% 即回吐，市場 trade 2027 年 Rystad 500 萬桶/日過剩而唔係戰爭。疊加 contango 結構性拖累（USO 近月 -5.1% vs USL +0.5%），油價 8 個月低位迫近 $70。期望報酬 -17%、R/R 0.5x，追高係逆風操作。（催化：Rystad 2027 過剩 + contango 拖累）\n- DLR — 資料中心 REITs 被 Mizuho 下調（「AI narrative headwinds」）+ Nscale 考慮賣 $45B Anthropic 園區 = AI capex 需求見頂嘅第一手實證。若 hyperscaler 融資鏈斷裂，資料中心 REITs 係第一線受衝擊（Real Estate 板塊 -2.86% 全場最傷之一）。AI capex 熊論由「憂慮」開始有實證，唔好喺呢度接刀。（催化：Mizuho 下調 + Nscale 賣園區（AI capex 見頂））",
+      "my_take": "本週宏觀主軸由「憂慮」變成「事實」：Fed 12-0 全票加息 + 棄 dot plot + Warsh 預告 2027 兩次，核心服務 CPI 3.6% 17 個月新高 —— higher-for-longer 係結構性，唔係一次性。呢個環境下高估值 long-duration 資產（AI/semis/SaaS/crypto/貴金屬）全面受壓，資金輪動去三個方向：(1) 防守/價值（COST 消費韌性、LLY healthcare、工業）(2) 乾淨 event-driven（AVGO 業績過關、AFRM 銀行、LLY 催化未反映）(3) AI 內部換倉 —— 由「賣鏟」semis 轉去「用鏟」平台巨頭（META +4%）。最重要 takeaway：呢個唔係「AI 崩盤」，係「AI 內部分裂」+「去偽存真」。AVGO 用 $21.7B AI 晶片收入證明 demand 真實，但資金只肯俾「乾淨」贏家 credit。NVDA 係最大二元賭注（誠信危機 vs -46% 回調），MU 等 12/17 業績驗證記憶體週期。三大 tail risk 要避開：MSTR（BTC+量子雙殺+槓桿強平）、USO（過剩+contango）、DLR（資料中心 REITs，AI capex 見頂實證）。Timing 結論：下週二 PPI + 週三 Retail Sales 係下個 catalyst。若 PPI 再熱 confirm 加息方向，risk-off 加劇；若降溫或觸發技術性反彈（但係 dead-cat bounce）。保持防守，唔撈底 semis，等 NVDA 調查明朗化 + 美元見頂兩個信號先加 risk。",
+      "focus": [
+        "AI 半導體乾淨龍頭: AVGO",
+        "防守輪動/消費韌性: COST, LLY",
+        "Fintech event: AFRM",
+        "AI 半導體二元: NVDA, MU",
+        "AI 平台巨頭換倉: META",
+        "網絡安全: CRWD",
+        "風險源: MSTR, USO, DLR"
+      ]
     }
   ],
   "news_curator": [
