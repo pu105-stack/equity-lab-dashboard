@@ -6352,6 +6352,66 @@
         "網絡安全: CRWD",
         "風險源: MSTR, USO, DLR"
       ]
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-14",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "美股期貨週一高開，油價弱、金價續跌、Bitcoin 近 $48K 10 週跌浪",
+      "headlines": [
+        "[NEW] ACTION: MP — 稀土短缺 + G20 Trump-Xi 會面",
+        "[RECENT] WATCH: MACRO — Warsh 殺死 Fed put，本週 FOMC + 三大央行加息",
+        "[NEW] WATCH: ORCL — 今日業績，61% off high",
+        "[RECENT] WATCH: CRYPTO — Ledger 漏洞 + Bitcoin 盜幣",
+        "[NEW] WATCH: CRYPTO — Tether 凍結 $1.5B 涉 Binance hack",
+        "[RECENT] WATCH: TECH — 晶片抵押 AI 債務破 $200bn"
+      ],
+      "opportunities": [
+        "MP: 稀土短缺 + G20 Trump-Xi 會面，稀土成貿易談判籌碼",
+        "ORCL: 今日業績，距離高位 61%，binary catalyst"
+      ],
+      "analysis": "本週市場三重壓力：Fed 鷹派 + G20 貿易不確定 + 加密貨幣安全危機",
+      "risks": [
+        "Fed put 已死，本週 FOMC",
+        "Bitcoin 量子安全危機 + Ledger 盜幣",
+        "Tether 凍結涉 Binance hack"
+      ],
+      "my_take": "稀土係最乾淨 catalyst（G20 + 短缺 + 中國籌碼）。加密貨幣量子安全危機係被低估結構性 risk。",
+      "key_takeaways": [
+        "G20 本週 Miami，稀土成籌碼",
+        "FOMC 週 + ECB/BOE/BOJ 齊加息",
+        "Bitcoin 量子安全危機未解除"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-14",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "Neutral-Bullish — 技術反彈 + AI 硬體動能，但 PPI 前觀望、偏熱即轉 Bearish",
+      "headlines": [
+        "AVGO +8.72% / AFRM +7.35% / MU +6.62% — 上週「乾淨 AI 贏家」thesis 兌現",
+        "XLE -4.81% / USO -5.47% — 油價 8 個月低位，地緣溢價結構性死咗",
+        "MSTR -6.48% — BTC 量子恐慌 + mNAV <1，10 週跌浪",
+        "FOMC 上週已開（12-0 加息 25bp + Warsh 預告 2027 加息），本週真 macro 係 PPI + Retail Sales",
+        "ORCL 今晚業績（61% off high）+ G20 Trump-Xi 稀土 catalyst"
+      ],
+      "opportunities": [
+        "ORCL: 今晚業績，AI infra 板塊試金石，binary catalyst",
+        "MP: G20 Trump-Xi 稀土籌碼 + 短缺，週五 -2.92% 未 pricing",
+        "AVGO: AI 營收 +245% 已證實，乾淨 AI 贏家動能延續",
+        "AFRM: FDIC 銀行批准結構性催化，資金流確認",
+        "MU: 記憶體週期 intact，半導體乾淨贏家代表"
+      ],
+      "analysis": "## 📰 今日重點頭條（週末 raw news landscape）\n\n過去 24 小時 raw headlines 顯示市場喺上週四 -3.13% 崩盤後逐步喘定，但結構性風險正在醞釀：\n\n1. **期貨週一高開**（CNBC）— 連續下跌週後反彈嘗試，但僅屬技術性\n2. **ORCL 今日業績，距離高位 61%**（TradingView）— binary catalyst，AI 基礎設施業績嘅試金石\n3. **Houthis 聲稱襲擊沙特霍爾木茲繞道**（TradingView）— 但油價冇反應（USO -5.47%），地緣溢價已死\n4. **Gold COT：對沖基金喺金價跌 25% 後仍長倉**（TradingView）— 貴金屬弱勢未完\n5. **Vitalik「冇沽貨」+ 比特幣 OG 開發者支持緊急 fork + P-521**（Cointelegraph）— 量子安全危機升級\n6. **UBER CEO 內部買入 $10M 股票**（Investing.com）— insider 信號\n7. **ES1! 守住 6,990.50 sweep，7,133.88 pivot 迎 Fed week**（TradingView）— 技術支撐位\n8. **CICC 超越 Morgan Stanley 成香港最大 dealmaker**（Bloomberg）— 非核心\n\nNC 捕捉到嘅：ORCL 業績、MP 稀土、crypto 量子危機、Fed put 已死。miss 咗：Houthis 地緣事件（但市場已證明唔再 trade 呢條線）、UBER insider buy。\n\n## 📊 Market Recap — 上週五（Dec 11）技術性反彈，AI 硬體領漲、能源崩盤\n\n上週四 Dow -3.13%（-1,587 點）崩盤後，週五出現分化式反彈：\n- **S&P 500 +0.28%（7,066）**、**Nasdaq +1.09%（23,588）**、**Dow -0.31%（48,994）**\n- **SPY +0.25%**、**QQQ +1.26%**、**VIX -11.36% 回落至 23.25**（由 26.23）\n- 方向：科技/半導體領漲，能源/防守股領跌 — 唔係全面 recovery，係**資金重新配置**\n\nSector 贏家：XLC +1.32%、XLK +1.21%、XLY +0.80%\nSector 輸家：XLE -4.81%、XLU -2.50%、XLP -0.70%、XLF -0.66%\n\n關鍵 signal：SMH +3.27% vs XLE -4.81% — 一日內嘅極端分化，證明市場唔係無差別 risk-off，而係**有選擇性地投「乾淨嘅 AI 贏家」、棄「結構性過剩嘅能源」**。\n\n## 🔥 Notable Movers — 贏家有催化，輸家證結構\n\n**贏家（>3%）：**\n- **AVGO +8.72%**（350.80）— AI 營收 +245% + $20B 回購，上週「乾淨 AI 贏家」thesis 完全兌現，5 日 +13%\n- **AFRM +7.35%**（66.17）— FDIC 批准自設銀行，結構性降低資金成本，上週 flag 嘅機會直接 hit\n- **MU +6.62%**（756.75）— 記憶體週期 intact，5 日 +11.6%，等 AI 恐慌退潮後領漲\n- **SMH +3.27%** — 半導體整體反彈，NVDA +1.56% 屬滯後（誠信危機 overhang 未清）\n\n**輸家（<-3%）：**\n- **MSTR -6.48%**（60.16）— BTC 代理，mNAV <1 + 量子恐慌，上週風險 call 續證\n- **USO -5.47%**（128.87）— 油價 8 個月低位，地緣溢價結構性死咗\n- **XLE -4.81%** — 能源板塊崩盤，oversupply narrative 主導\n- **MP -2.92%**（35.23）— 稀土，G20 catalyst 未 pricing（見下文 carry forward）\n\n上週 Weekly Screen 四個機會嘅週五成績單：AVGO ✅ +8.72%、AFRM ✅ +7.35%、COST ❌ -1.64%（防守輪動暫歇）、LLY ⏸ +0.36%（催化仍被 Fed 恐慌壓住）。\n\n## 📰 News That Mattered — 三條主線\n\n1. **Fed 鷹派 confirmed（FOMC Dec 8-9 已開）**：12-0 全票加息 25bp 至 4.00-4.25%，棄用 dot plot，Warsh 預告 2027 兩次加息。「Fed put 已死」由預期變事實。⚠️ **NC 講「本週 FOMC」係錯誤 — FOMC 上週已開完**，本週真正嘅 macro 係 PPI + Retail Sales。\n\n2. **AI 硬體內部分化**：AVGO/MU 用業績證明 AI demand 係真，但只肯俾「冇誠信危機」嘅贏家 credit。NVDA grand jury 傳票 + Huang 聽證會災難 = $964B 市值蒸發，僅 +1.56% 弱反彈。AI capex 熊論（Nscale 賣 $45B 園區）同 AI 硬體強勁業績並存 — **市場喺呢個矛盾中揀咗相信有真金白銀業績嘅公司**。\n\n3. **Crypto 量子危機升級**：Ledger/Taproot 私鑰漏洞、比特幣盜幣、Tether 凍結 $1.5B 涉 Binance hack、OG 開發者支持緊急 fork + P-521。BTC 近 $48K 10 週跌浪。呢個唔係短期 noise，係**結構性安全 risk** — 量子 fork 若成真，成個 BTC 生態要硬分叉。\n\n## 🎯 Opportunities Carry Forward\n\n1. **ORCL（今晚業績）**：距離高位 61%，binary catalyst。雲端/資料庫 AI 需求若強，會為成個 AI 基礎設施板塊提供新嘅 confirmation；若弱，AI capex 熊論再添一實證。建議留意業績後 AI infra 板塊嘅連鎖反應，而唔係單賭 ORCL 本身。\n\n2. **MP（稀土）**：NC ACTION item — G20 Trump-Xi 會面 + 稀土短缺，稀土成貿易談判籌碼。但週五 MP -2.92%，catalyst 完全未 pricing。若 G20 有稀土/關稅具體訊號，MP 係最乾淨嘅 event-driven long。\n\n3. **AVGO / AFRM 動能延續**：上週 flag 嘅兩個機會週五分別 +8.72% / +7.35%，資金流確認 catalyst 係真。risk-off 環境下少數有「基本面 + 相對強度」嘅長倉，值得持續跟進。\n\n4. **MU 記憶體週期**：+6.62% / 5 日 +11.6%，等 AI 恐慌退潮後領漲。半導體內部「乾淨贏家」嘅代表。\n\n## ⚠️ Risks / Watchlist\n\n1. **本週二 Dec 15 PPI（HIGH，21:30 HKT）**：若偏熱，進一步驗證「higher for longer」，成長股/貴金屬再受壓。上週四 CPI 核心服務 3.6% 已令 Fed 鷹派獲驗證，PPI 係第二隻靴。\n\n2. **本週三 Dec 16 Retail Sales（HIGH）**：消費數據強勁 = 加息空間更大，防守輪動（COST 等）可能逆轉。\n\n3. **Crypto 量子安全危機 / MSTR**：mNAV <1、BTC 10 週跌浪、量子 fork 呼聲。MSTR 槓桿倉位若 BTC 再跌可能觸發強制平倉，hidden tail risk。\n\n4. **能源結構性過剩**：Houthis 襲擊都推唔郁油價，證明市場 trade 2027 年 500 萬桶/日過剩而唔係戰爭。USO contango 結構性拖累未變。\n\n## 💡 My Take\n\n上週五嘅反彈係「選擇性 recovery」唔係「全面反轉」：市場用真金白銀投票，獎勵 AVGO/AFRM/MU 呢啲有真催化嘅贏家，懲罰能源/MSTR 呢啲結構性過剩或誠信危機標的。本週真正嘅 macro 考驗係 PPI + Retail Sales（唔係 NC 誤講嘅「本週 FOMC」— 嗰個上週已開完）。Fed put 已死、AI 內部分化、crypto 量子危機三條主線會繼續發酵。今日 ORCL 業績係 AI infra 板塊嘅第一個試金石，G20 稀土係最乾淨嘅 event-driven 機會。\n\nTomorrow's bias：Neutral-to-Bullish（技術反彈 + AI 硬體動能），但 PPI 前市場會傾向觀望，若 PPI 偏熱即刻轉 Bearish。\n",
+      "risks": [
+        "本週二 PPI（HIGH）— 偏熱再壓成長股/貴金屬",
+        "本週三 Retail Sales（HIGH）— 消費強勁 = 加息空間更大",
+        "Crypto 量子 fork + MSTR mNAV <1 — hidden tail risk",
+        "能源結構性過剩 — Houthis 都推唔郁油價"
+      ],
+      "my_take": "上週五係選擇性反彈：市場獎勵 AVGO/AFRM/MU 等有真催化嘅「乾淨 AI 贏家」，懲罰能源/MSTR 等結構性過剩或誠信危機標的。本週 macro 考驗係 PPI（週二）+ Retail Sales（週三），唔係 NC 誤講嘅「本週 FOMC」（上週已開完）。ORCL 今晚業績係 AI infra 試金石，MP 稀土係最乾淨 event-driven 機會。"
     }
   ],
   "news_curator": [
