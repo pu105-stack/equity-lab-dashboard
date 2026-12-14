@@ -6354,37 +6354,6 @@
       ]
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-14",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "美股期貨週一高開，油價弱、金價續跌、Bitcoin 近 $48K 10 週跌浪",
-      "headlines": [
-        "[NEW] ACTION: MP — 稀土短缺 + G20 Trump-Xi 會面",
-        "[RECENT] WATCH: MACRO — Warsh 殺死 Fed put，本週 FOMC + 三大央行加息",
-        "[NEW] WATCH: ORCL — 今日業績，61% off high",
-        "[RECENT] WATCH: CRYPTO — Ledger 漏洞 + Bitcoin 盜幣",
-        "[NEW] WATCH: CRYPTO — Tether 凍結 $1.5B 涉 Binance hack",
-        "[RECENT] WATCH: TECH — 晶片抵押 AI 債務破 $200bn"
-      ],
-      "opportunities": [
-        "MP: 稀土短缺 + G20 Trump-Xi 會面，稀土成貿易談判籌碼",
-        "ORCL: 今日業績，距離高位 61%，binary catalyst"
-      ],
-      "analysis": "本週市場三重壓力：Fed 鷹派 + G20 貿易不確定 + 加密貨幣安全危機",
-      "risks": [
-        "Fed put 已死，本週 FOMC",
-        "Bitcoin 量子安全危機 + Ledger 盜幣",
-        "Tether 凍結涉 Binance hack"
-      ],
-      "my_take": "稀土係最乾淨 catalyst（G20 + 短缺 + 中國籌碼）。加密貨幣量子安全危機係被低估結構性 risk。",
-      "key_takeaways": [
-        "G20 本週 Miami，稀土成籌碼",
-        "FOMC 週 + ECB/BOE/BOJ 齊加息",
-        "Bitcoin 量子安全危機未解除"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-14",
       "time": "08:32 HKT",
@@ -6412,6 +6381,63 @@
         "能源結構性過剩 — Houthis 都推唔郁油價"
       ],
       "my_take": "上週五係選擇性反彈：市場獎勵 AVGO/AFRM/MU 等有真催化嘅「乾淨 AI 贏家」，懲罰能源/MSTR 等結構性過剩或誠信危機標的。本週 macro 考驗係 PPI（週二）+ Retail Sales（週三），唔係 NC 誤講嘅「本週 FOMC」（上週已開完）。ORCL 今晚業績係 AI infra 試金石，MP 稀土係最乾淨 event-driven 機會。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-14",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 反彈日 — 油價暴跌 -5.5%、市場憧憬 Santa rally 但期權到期逼近",
+      "headlines": [
+        "[RECENT] WATCH OIL — 伊朗戰爭升級但油價暴跌，供應溢價蒸發",
+        "[NEW] ACTION BP — $3.6bn 退出北海",
+        "[NEW] ACTION RIO — 集資 $7bn 加速銅投資",
+        "[NEW] ACTION COIN — staking 裁定非證券",
+        "[NEW] WATCH MSFT — 雲端一個月內第二次大故障",
+        "[NEW] WATCH MACRO — 中國稅改刺激消費"
+      ],
+      "opportunities": [
+        "BP: $3.6bn 退出北海 + Iran war windfall，現金回流股東故事",
+        "RIO/SCCO: 銅超級週期，$7bn 加速投資",
+        "COIN: staking 非證券裁定，regulatory 利好",
+        "KALU: 鋁短缺加劇，借貸成本 10%"
+      ],
+      "analysis": "伊朗戰爭升級但油價 -5.5%，市場定價 de-escalation 而非供應中斷。結構性金屬（銅/鋁）與能源股 capital return 故事係真正機會。",
+      "risks": [
+        "MSFT 雲端連續故障，AI infra 單一供應商風險",
+        "$7.7萬億期權到期，波動放大",
+        "NVDA 面對 guidance 下調壓力，AI capex 見頂 narrative"
+      ],
+      "my_take": "新聞同市場背離嘅典型日：追戰爭頭條做多油係陷阱。跟結構性金屬同 capital return 故事。",
+      "key_takeaways": [
+        "油價無視戰爭升級暴跌",
+        "銅/鋁結構性多頭",
+        "Coinbase regulatory 贏面"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-14",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Neutral（熊市反彈）",
+      "headlines": [
+        "FOMC 12-0 加息 25bp 至 4.00-4.25%，Warsh 徹底殺死 Fed put",
+        "伊朗戰爭升級但油價單日 -5.5% — 市場定價 de-escalation",
+        "ORCL 今晚業績（AMC）— AI infra 信心頭號催化劑"
+      ],
+      "focus": [
+        "半導體（SOXL +10%、NVDA、MRVL）— 反彈 leader",
+        "ORCL（今晚 AMC 業績）— AI infra 催化劑",
+        "銅/鋁（RIO、KALU）— 金屬結構性分化"
+      ],
+      "analysis": "## Fed Context — 宏觀背景\n\n**12月9日 FOMC 一致通過（12-0）加息 25bp 至 4.00-4.25%。** 聲明罕見強硬：*「Inflation remains elevated... The Committee will deliver price stability.」* Warsh 主導嘅 Fed 已經徹底殺死 Fed put。10 年債息 4.93%（上週一度破 5%）。經濟強勁（productivity strong、capital investment robust），所以 Fed 有晒加息空間。呢個係今日所有分析嘅底層框架：**加息週期 + 高息 + 強美元**。\n\n## 🌍 隔夜市場\n\n- **SPY $705.29（+0.25%）/ QQQ $640.57（+1.26%）/ DIA $490.21（-0.28%）** — 星期五技術反彈，但三隻指數全部喺 50 日（$749）同 200 日（$735）均線之下。結構上仲係 downtrend，反彈只係跌深反抽。\n- **VIX 23.6** — 偏高但未到極端。\n- **油價 WTI $77.9** — 星期五單日 -5.5%，今日最反直覺嘅訊號。\n- **金價 $3,721（高位回落 33%）**、**BTC 由 $55K 腰斬至 $26K** — 全面 risk-off 未完。\n- **美元指數 $105.78** 強勢、**TLT $81.78**（債券弱）。\n- 但星期五見到 risk-on 板塊領先（工業 +3.16%、通訊 +2.05%、科技 +1.74%）— 係「聖誕反彈」early signal。\n\n## 📈 昨日爆升暴跌榜\n\n- **爆升榜全係 penny stock / reverse-split artifact**（CENN +2205%、DGNX +919%、GMHS +573%、NXTC +209%）— noise，唔係 institution 行為，直接 ignore。\n- **真正 signal 喺 active list：** SOXL +10.37%（3x 半導體）、NVDA +1.56%、MRVL +2.54% — 半導體係反彈 leader。ANT（Anthropic）+4.68%、SPCX（SpaceX）+3.98% — AI/太空題材仲有資金追。\n- **暴跌榜：** NIVF -64%、LVWR -62%、FBLG -62% — 細價股繼續被洗。\n\n## 📡 今日重點事件\n\n- 今日無 HIGH 級別 US 數據（得國庫券拍賣 MED）。\n- **週二 PPI MoM（Nov）** — 加息週期下，PPI 若熱會火上加油。\n- **週三 Retail Sales（Nov）**。\n- **週四 Housing Starts + Building Permits**。\n- 今晚最大 catalyst 唔係 macro，係 **ORCL 業績（AMC）**。\n\n## 🔥 Sector Watch\n\n- **強勢：** 半導體（SOXL +10%、MRVL +2.5%、NVDA +1.6%）、工業 +3.16%。\n- **弱勢：** 公用事業 -3.41%、必需消費 -1.73% — 高息環境下 defensives 被棄、utilities 受加息直接打擊。\n- **Rotation：** 資金由 defensive 轉向 cyclical/科技 — 反彈健康信號，但未確認 trend reversal。\n\n## 🎯 機會（From News Curator）\n\n- **BP** — $3.6bn 退出北海 + 戰爭 windfall = 資本回報故事。但油價 -5.5% 打壓 short-term（BP 星期五 -5.5%）。等油價企穩先入，唔好接刀。\n- **RIO** — $7bn 集資加碼銅，銅超級週期。+0.96% 相對強，銅/鋁結構性故事比油乾淨。\n- **COIN** — staking 裁定非證券，罕見 regulatory 贏。但 -3%，監管利好未反映，等市場消化。\n- **鋁** — KALU 被 WF 升級 Overweight、SCCO 被降級 Underweight — 金屬內部分化（鋁 > 銅）。鋁短缺 + 10% 借貸成本。\n\n## 📅 未來一個月業績重點\n\n- **今晚 ORCL（$293B，AMC）🎯** — AI infra 指標，cloud 增長 + OCI backlog 係重點。\n- **週四 MU（$804B，AMC）🎯** — 記憶體超級週期，HBM 需求係核心。\n- **週四 ACN（$161B，BMO）🎯** — 企業 IT 支出溫度計。\n- **週四 NKE（$51B，AMC）🎯** — 消費力指標。\n- **週二 BHP（$190B）** — 礦業巨頭。\n- 下週無 notable — 業績高峰集中喺本週。\n\n## 📋 Agenda\n\n- **今日：ORCL 業績（今晚 AMC）頭號 catalyst。**\n- 週二：PPI + BHP 業績。\n- 週三：Retail Sales。\n- 週四：MU + ACN + NKE 業績三重奏 + Housing Starts。\n- 全週：$7.7 萬億期權到期（OpEx）逼近，波動放大。\n- **SPY 關鍵位：** support $700 / $680，resistance $711（星期五 high）/ $735（200MA）。\n\n## 💡 My Take\n\n市場 bias 係**「熊市中嘅戰術反彈」— Neutral 偏謹慎**。Fed 加息週期 + 10Y >4.9% + 指數全部喺均線之下，呢啲係結構性逆風。但星期五見到 semis 帶頭嘅 risk-on 反彈，加上今晚 ORCL 業績可能係 AI infra 信心嘅催化劑。\n\n**今日最緊要睇實 ORCL 業績。** 如果 cloud/OCI 增長強，帶動成個 AI infra 板塊（NVDA、MRVL、CRWV）反彈；如果 miss，semis 反彈會熄火。\n\n**第二個：油價會唔會繼續跌。** 伊朗戰爭升級但油價 -5.5%，市場定價 de-escalation。油價穿 $75 → 能源股（BP、XOM）仲有下跌空間；反彈 → 能源股 capital return 故事入場位。\n\n**第三：週二 PPI。** 加息週期下，hot 通脹數據會 trigger 更鷹 Fed 定價，打擊反彈。\n\n**改變 thesis 嘅 signal：** SPY 收復 200MA（$735）先轉 bullish；跌穿 $700 再探 $680。\n",
+      "risks": [
+        "Fed 加息週期 + 10Y >4.9% 結構性逆風",
+        "週二 PPI 若熱會打擊反彈",
+        "$7.7 萬億 OpEx 逼近，波動放大"
+      ],
+      "my_take": "熊市中嘅戰術反彈，Neutral 偏謹慎。Fed 加息 + 10Y>4.9% 係結構性逆風，但 semis 帶頭 risk-on 反彈。今日頭號 catalyst 係 ORCL 業績——AI infra 信心嘅試金石。油價/伊朗背離係陷阱，唔好追戰爭頭條。"
     }
   ],
   "news_curator": [
