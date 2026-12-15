@@ -6438,6 +6438,64 @@
         "$7.7 萬億 OpEx 逼近，波動放大"
       ],
       "my_take": "熊市中嘅戰術反彈，Neutral 偏謹慎。Fed 加息 + 10Y>4.9% 係結構性逆風，但 semis 帶頭 risk-on 反彈。今日頭號 catalyst 係 ORCL 業績——AI infra 信心嘅試金石。油價/伊朗背離係陷阱，唔好追戰爭頭條。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-15",
+      "time": "08:04 HKT",
+      "status": "success",
+      "market_direction": "Risk-off：美元20個月高位 + 鷹派Fed，SPY -1.1% 破位（2018以來最差12月開局），但 Oracle 業績 beat 提振科技期貨",
+      "headlines": [
+        "[NEW] ACTION: ORCL — 業績 beat，雲端 revenue +80%、AI revenue +146%，但 backlog 下滑 $664B→$638B",
+        "[NEW] WATCH: NVDA — 參議員要求即時停售中國 AI 晶片 + Huang 證詞披露停售最新系統",
+        "[RECENT] WATCH: GOLD — 美元 20 個月高位，金價距高位 -34%，peak hawkishness 辯論",
+        "[RECENT] WATCH: OIL — 續報：OPEC 中東產油國回復戰前產量，地緣溢價消退"
+      ],
+      "opportunities": [
+        "ORCL: 雲端 inflection 真實（OpenAI 數據中心提早完工、AI revenue +146%），但 RPO 下滑 + 巨額 capex 係警號，股價仍 -60% 距高位",
+        "NVDA: 出口管制結構性負面，但股價已腰斬，大部份已反映，等 G20 Trump-Xi 結果",
+        "GLD: 技術破位但 \"peak hawkishness\" 論開始浮現（Axel Merk / Jeff Clark），PPI 係關鍵 catalyst"
+      ],
+      "analysis": "US session risk-off 延續。鷹派 Fed + 強美元係主線，科技股殺估值（NVDA 腰斬、ORCL -60%、SPY -11% 破 50/200 日均線）。Oracle 業績係唯一亮點：雲端 +80%、AI revenue +146% 證明 AI demand 未壞，但 RPO 首見下滑反映大客戶消化前期採購。NVDA 中國出口管制再升級（參議員即時停售 + Huang 證詞停售最新系統），ASML 捲入出口管制爭議。黃金續跌但開始有人喊 peak hawkishness 買點。油價回復戰前供應水平。",
+      "risks": [
+        "NVDA 中國/東南亞出口管制升級",
+        "Oracle RPO backlog 首見下滑",
+        "美元 20 個月高位壓制商品 + 新興市場",
+        "2018 以來最差 12 月開局，動能弱"
+      ],
+      "my_take": "主線係 risk-off 估值重置，但基本面未壞——Oracle 業績證明 AI demand 仍強（雲端 +80%、AI revenue +146%）。Contrarian angle：多人開始講 peak hawkishness，若 PPI/Retail Sales 轉弱，Fed 可能轉鴿，係 risk-off 尾聲訊號。但要等數據確認，唔好提早抄底。留意 Micron (MU) 本週業績，係 AI buildout 下一個 test。",
+      "key_takeaways": [
+        "Oracle beat 但 backlog 下滑——非 clean beat",
+        "NVDA 出口管制再升級，但股價已腰斬",
+        "美元 20 個月高位 + 鷹派 Fed 係主線",
+        "無 FOMC 本週（日曆確認，NC#1 提法有誤）",
+        "PPI 今日 + Retail Sales 明日係本週 macro 關鍵"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-15",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "Risk-off：SPY -1.11%、QQQ -1.37%、VIX +5.85%，成長股領跌，防禦唯一綠",
+      "headlines": [
+        "Oracle beats 但 backlog 下滑 $664B→$638B（ORCL）",
+        "NVDA 中國 AI 晶片停售壓力 -3.07%",
+        "美元 20 個月高位，金價距高位 -34%（GLD/GDX 破位）",
+        "Big Tech AI funding spree 壓市（Bloomberg）"
+      ],
+      "opportunities": [
+        "MU: 本週業績係 AI buildout 下一個試金石",
+        "SMH: peak hawkishness contrarian 最敏感反彈標的",
+        "ORCL: backlog vs 雲端加速矛盾，post-mortem 跟進"
+      ],
+      "analysis": "📊 美股收市回顧 — 2026-12-15（US session: 12/14 Mon）\n\n📰 今日重點頭條\n1. Oracle beats — 雲端 revenue +80%、AI revenue +146%，但 RPO/backlog $664B→$638B 下滑（ORCL）【NC ACTION】\n2. NVDA 中國壓力 — 參議員要求即時停售中國 AI 晶片，Huang 證詞披露已停售最新系統（NVDA）【NC WATCH】\n3. 金價崩 — 美元 20 個月高位，金價距高位 -34%，GOLD 破位（GLD/GDX）【NC WATCH】\n4. Big Tech AI funding spree 壓市 — Bloomberg 專題：AI 融資狂潮係市場壓力來源\n5. OPEC 中東產油國回復戰前產量 — 油價供應面壓力（USO）【NC WATCH】\n6. 白宮幕僚介入安撫 Nvidia/Jensen Huang — AI 晶片出口議題政治化\n7. Trump 簽 $500B 印度貿易協議\n8. 美擬售 F-35 予土耳其（俄羅斯導彈承諾後）\n\n📊 Market Recap\nSPY -1.11% / QQQ -1.37% / DIA -1.00% / IWM -0.89%\nVIX +5.85% → 24.61（elevated，risk-off 未緩解）\n全部主要指數下跌，成長股（QQQ）領跌 — 典型 risk-off 結構。\nSector：XLU +0.81%（防禦）、XLY +0.14%（唯一 green 板塊）；XLK -1.85%、XLC -1.92%、SMH -2.85%（科技/半導體領跌）。XLB -1.52%、XLF -1.20%。\n美元強勢 + 鷹派 Fed 係主線，gold miners GDX -3.74% 最傷。\n\n🔥 Notable Movers\nNVDA -3.07% — 中國 AI 晶片停售壓力，政治化風險，跌破 $124。\nGDX -3.74% / GLD -1.59% — 美元強勢 + 實際利率上行，黃金破位，距高位 -34%。\nSMH -2.85% — 半導體全線受壓（NVDA 拖累 + AI capex 融資憂慮）。\nORCL +1.46%（盤後曾彈至 +6.5% 再回落）— 業績 beat 但 backlog 下滑，sell-the-news 訊號。\nMU -2.26% — 本週業績前壓力。\n\n📰 News That Mattered（NC calls 覆盤）\nNC ACTION ORCL：中咗業績 beat（雲端 +80%、AI +146%），但「backlog 下滑 $664B→$638B」被 NC 講中 — 盤後先彈後回，證實市場對 AI infra 疑慮未消。\nNC WATCH NVDA：中 — 中國停售壓力係今日 -3% 主因。\nNC WATCH GOLD：中 — 美元高位 + 金價破位。\nNC WATCH OIL：半中 — OPEC 回復產量，但 USO 反而 +0.54%（地緣溢價抵銷）。\nNC 冇 cover：白宮幕僚介入安撫 Nvidia（政治化角度）、Big Tech AI funding 壓市（Bloomberg 深度）、Trump $500B 印度貿易協議。\n\n🎯 Opportunities Carry Forward\nMU（Micron）本週業績 — 下一個 AI buildout 試金石。ORCL 證明 AI demand 強，但 backlog 下滑係警號。MU 係 memory 周期 + AI HBM 需求直接 indicator。\nPeak hawkishness contrarian — 若今晚 PPI 轉弱，risk-off 尾聲訊號。半導體（SMH）係最敏感反彈標的。\nORCL post-mortem — backlog 下滑 vs 雲端加速嘅矛盾，聽日盤前睇 analyst 點定調。\n\n⚠️ Risks / Watchlist\n今晚 21:30 HKT PPI MoM（HIGH）— 今晚最重要事件。熱 PPI → 印證鷹派 Fed 續壓成長股；冷 PPI → peak hawkishness 反彈。\n今晚 21:30 Core PPI + NY Empire State — 補充訊號。\n聽日 21:30 Retail Sales MoM（HIGH）— 消費數據，驗證 Fed 收緊有冇根據。\nNVDA 中國停售政治風險 — 隨時有新 headline，中國 AI 晶片係最大 geopolitics 變數。\nMU 業績 — 本週，AI memory 需求驗證。\n\n💡 My Take\n今日係 risk-off regime 嘅延續 — 美元 20 個月高位 + 鷹派 Fed（12/9 加息 25bp 係 regime shift）壓住成個市場。成長股領跌、防禦板塊（utilities）唯一綠，係典型 de-risking 結構。但 Oracle 業績 beat 證明 AI demand 基本盤未壞 — 問題係估值 + 融資成本，唔係需求。\n\n最重要 takeaway：今晚 PPI 係 binary 事件。若 PPI 轉冷，市場開始 price in peak hawkishness，呢個係 risk-off 尾聲第一個確認訊號 — 半導體會係最強反彈。但唔好提早抄底，等數據。\n\nTomorrow bias：Neutral 偏謹慎，等今晚 PPI + 聽日 Retail Sales 兩個 data point 確認方向。",
+      "risks": [
+        "今晚 21:30 HKT PPI MoM（HIGH）— binary 事件",
+        "聽日 21:30 Retail Sales MoM（HIGH）",
+        "NVDA 中國停售政治風險隨時有 new headline"
+      ],
+      "my_take": "Risk-off regime 延續（美元高位 + 鷹派 Fed），但 Oracle 業績證明 AI demand 基本盤未壞。今晚 PPI 係 binary 事件 — 轉冷即 price in peak hawkishness，半導體最強反彈；但等數據，唔好提早抄底。"
     }
   ],
   "news_curator": [
