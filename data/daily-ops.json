@@ -6440,39 +6440,6 @@
       "my_take": "熊市中嘅戰術反彈，Neutral 偏謹慎。Fed 加息 + 10Y>4.9% 係結構性逆風，但 semis 帶頭 risk-on 反彈。今日頭號 catalyst 係 ORCL 業績——AI infra 信心嘅試金石。油價/伊朗背離係陷阱，唔好追戰爭頭條。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-15",
-      "time": "08:04 HKT",
-      "status": "success",
-      "market_direction": "Risk-off：美元20個月高位 + 鷹派Fed，SPY -1.1% 破位（2018以來最差12月開局），但 Oracle 業績 beat 提振科技期貨",
-      "headlines": [
-        "[NEW] ACTION: ORCL — 業績 beat，雲端 revenue +80%、AI revenue +146%，但 backlog 下滑 $664B→$638B",
-        "[NEW] WATCH: NVDA — 參議員要求即時停售中國 AI 晶片 + Huang 證詞披露停售最新系統",
-        "[RECENT] WATCH: GOLD — 美元 20 個月高位，金價距高位 -34%，peak hawkishness 辯論",
-        "[RECENT] WATCH: OIL — 續報：OPEC 中東產油國回復戰前產量，地緣溢價消退"
-      ],
-      "opportunities": [
-        "ORCL: 雲端 inflection 真實（OpenAI 數據中心提早完工、AI revenue +146%），但 RPO 下滑 + 巨額 capex 係警號，股價仍 -60% 距高位",
-        "NVDA: 出口管制結構性負面，但股價已腰斬，大部份已反映，等 G20 Trump-Xi 結果",
-        "GLD: 技術破位但 \"peak hawkishness\" 論開始浮現（Axel Merk / Jeff Clark），PPI 係關鍵 catalyst"
-      ],
-      "analysis": "US session risk-off 延續。鷹派 Fed + 強美元係主線，科技股殺估值（NVDA 腰斬、ORCL -60%、SPY -11% 破 50/200 日均線）。Oracle 業績係唯一亮點：雲端 +80%、AI revenue +146% 證明 AI demand 未壞，但 RPO 首見下滑反映大客戶消化前期採購。NVDA 中國出口管制再升級（參議員即時停售 + Huang 證詞停售最新系統），ASML 捲入出口管制爭議。黃金續跌但開始有人喊 peak hawkishness 買點。油價回復戰前供應水平。",
-      "risks": [
-        "NVDA 中國/東南亞出口管制升級",
-        "Oracle RPO backlog 首見下滑",
-        "美元 20 個月高位壓制商品 + 新興市場",
-        "2018 以來最差 12 月開局，動能弱"
-      ],
-      "my_take": "主線係 risk-off 估值重置，但基本面未壞——Oracle 業績證明 AI demand 仍強（雲端 +80%、AI revenue +146%）。Contrarian angle：多人開始講 peak hawkishness，若 PPI/Retail Sales 轉弱，Fed 可能轉鴿，係 risk-off 尾聲訊號。但要等數據確認，唔好提早抄底。留意 Micron (MU) 本週業績，係 AI buildout 下一個 test。",
-      "key_takeaways": [
-        "Oracle beat 但 backlog 下滑——非 clean beat",
-        "NVDA 出口管制再升級，但股價已腰斬",
-        "美元 20 個月高位 + 鷹派 Fed 係主線",
-        "無 FOMC 本週（日曆確認，NC#1 提法有誤）",
-        "PPI 今日 + Retail Sales 明日係本週 macro 關鍵"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-15",
       "time": "08:32 HKT",
@@ -6496,6 +6463,65 @@
         "NVDA 中國停售政治風險隨時有 new headline"
       ],
       "my_take": "Risk-off regime 延續（美元高位 + 鷹派 Fed），但 Oracle 業績證明 AI demand 基本盤未壞。今晚 PPI 係 binary 事件 — 轉冷即 price in peak hawkishness，半導體最強反彈；但等數據，唔好提早抄底。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-15",
+      "time": "20:04 HKT",
+      "status": "success",
+      "market_direction": "科技股 AI 賣壓持續，NVDA 跌至 19 個月低位；資金流向防禦/價值，S&P 供給過剩",
+      "headlines": [
+        "[NEW] ACTION: AZN — $11.2B 收購 Rhythm 進軍肥胖症",
+        "[NEW] WATCH: TSLA — 歐盟批准輔助駕駛",
+        "[RECENT] WATCH: NVDA — 19 個月低位 + Amazon 分期付款",
+        "[NEW] WATCH: MACRO — S&P 目標下調 (Warsh Fed)"
+      ],
+      "opportunities": [
+        "AZN: $11.2B 收購 RYTM 切入罕見肥胖 niche",
+        "TSLA: 歐盟 FSD 批准（有限制）"
+      ],
+      "analysis": "亞洲/歐洲時段主軸：AI 股賣壓蔓延（NVDA 跌至 Huang 回歸前水平、Amazon 獲一年付款期），肥胖藥 M&A 升溫（AZN 收購 Rhythm），G20 地緣（Trump 印度協議、聚焦中國）。市場避險情緒未除，sell-side 下調 S&P 目標。",
+      "risks": [
+        "NVDA 需求讓步訊號 + 中國晶片停售，AI capex 憂慮",
+        "Warsh Fed hawkish，估值持續受壓",
+        "中國通縮 + 投資下滑",
+        "Crypto 黑客 $9.6B 破紀錄"
+      ],
+      "my_take": "AI 貿易出現第一道裂痕——Nvidia 主動俾 Amazon 一年付款期，係需求轉弱嘅 leading indicator，配合中國晶片停售同 S&P 目標下調，科技股估值重估未完。反觀肥胖藥賽道持續整合（AZN 加碼），係少數仍有 M&A 溢價嘅領域。防守性觀察：央行高位沽金、中國通縮、美元八週連漲——risk-off 未完。",
+      "key_takeaways": [
+        "NVDA 19 個月低位，Amazon 獲一年付款期 = 需求讓步",
+        "AZN $11.2B 收購 Rhythm 進軍肥胖症",
+        "TSLA 歐盟輔助駕駛批准",
+        "S&P 目標下調 (Warsh Fed)",
+        "澳洲央行沽半倉黃金"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-15",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Bearish / 防禦主導",
+      "headlines": [
+        "JPMorgan/Jefferies 下調 2027 S&P 目標 — Warsh Fed 前景籠罩",
+        "NVDA 跌至 19 個月低位 — Amazon 分期付款 = 需求讓步",
+        "AZN $11.2B 收購 Rhythm 進軍罕見肥胖症",
+        "今晚 PPI (fcast -0.2%) 係通脹 narrative 關鍵"
+      ],
+      "focus": [
+        "NVDA / MU — semi 賣壓 + 週四業績",
+        "AZN — 肥胖藥 M&A 溢價",
+        "TSLA — 歐盟輔助駕駛批准",
+        "PPI — 今晚通脹數據決定 hawkish 壓力"
+      ],
+      "analysis": "## Fed Context — 宏觀背景\n\n**12月9日 FOMC 加息 25bp 至 4.00–4.25%（12-0 全票通過）嘅餘震仲未散。** 呢個係鷹派意外——市場原本預期 pause，但 Warsh 領導下嘅 Fed 罕見一致加息，聲明直言「Inflation remains elevated」。呢個星期市場持續消化緊後果：\n\n- **JPMorgan + Jefferies 今日下調 2027 S&P 目標** — 直接歸因「Kevin Warsh 嘅 Fed 令前景蒙陰」\n- **前 Fed 副主席預測 Warsh 2027 想再加兩次息**；St. Louis 分行 Musalem 亦話「仲要再加幾次」\n- 市場心態：*「Markets Are Freaking Out & Warsh Is Okay With That」* — 央行無意救市\n- **下次 FOMC：1月27-28日**（冇 dot plot 壓力前，市場要熬過成個 12 月同 1 月嘅 hawkish 環境）\n\n**點影響今日：** 通脹數據變成最敏感 trigger。今晚 PPI（fcast -0.2% vs prev +0.3%）如果見到實質性通縮，會暫時舒緩 hawkish 壓力；但 PPI 反彈就會再推高「more hikes」預期，科技股繼續捱打。\n\n## 📰 今日重點頭條\n\n- **[JPMorgan/Jefferies 下調 2027 S&P 目標]** — Warsh Fed 前景籠罩，sell-side 開始投降 (MarketWatch/NC)\n- **[NVDA 跌至 19 個月低位]** — Amazon 分期付款 = 需求讓步，AI 貿易第一道裂痕\n- **[AZN $11.2B 收購 Rhythm (RYTM)]** — 罕見肥胖症賽道 M&A 加碼\n- **[TSLA 獲歐盟批准輔助駕駛]** — 有限制條款，Musk 股價反彈\n- **[BTC 跌穿 $45K]** — $9.6B 黑客破紀錄，加密市場恐慌\n- **[中國 11 月數據失望]** — 通縮持續，拖累全球需求預期\n- **[央行高位沽金]** — 金價距高位 -34%，美元 20 個月高位\n- **[ORCL 業績緩解 AI 憂慮]** — Wall St futures 反彈，但 semi 仍未穩\n\n## 🌍 隔夜市場（12/14 收市）\n\n- **SPY $697.43（-1.11%）**、**QQQ $631.80（-1.37%）**、**DIA $485.31（-1.00%）** — 全線下跌，科技領跌\n- **VIX 23.82** — 高於 50 日平均（20.8），risk-off 未完\n- **TLT $82.34（+0.68%）** — 債券上揚，資金避險\n- **GLD $335.36（-1.59%）** — 金價續跌，央行沽金\n- **USO $129.57（+0.54%）** — 油價微升\n- **UUP $30.30（+0.43%）** — 美元創 20 個月高位，八週連漲\n\n## 📈 昨日市場爆升／暴跌榜\n\n**爆升榜（多為 penny/meme，非機構質素）：**\n- ESYN +217%、RPGL +99%、GNLN +80%、MSAI +79%、BIYA +57%\n- 全部係微市值投機盤，無跟進價值\n\n**暴跌榜：**\n- CABA -70.8%（Cabaletta Bio — 臨床失敗）、EVRL -53%、CRIS -35%（Curis）、LVWR -35%（LiveWire）\n- **Biotech 成重災區** — 多隻臨床/生科股單日腰斬\n\n**活躍榜（資金焦點）：**\n- **NVDA -3.07%**（第三活躍，$123.62）— AI 賣壓核心\n- **SOXL -8.95% / SOXS +9.98%** — 3x 半導體多空 ETF 極端分化，semi 係震央\n- **INTC -5.11%** — 半導體持續捱打\n- **TQQQ -4.05%** — 3x 科技槓桿暴跌\n- ANT（Anthropic）+1.3%、SPCX（SpaceX）+1.5% — 新股焦點\n\n**Sector theme：** 明顯係 **AI/半導體驅動嘅 risk-off**，唔係 single-event。資金由科技逃向防禦。\n\n## 📡 今日重點事件（macro_calendar.json）\n\n- 🟡 **09:15PM HKT** — ADP Employment Change (prev 9,000)\n- 🟡 **09:30PM HKT** — NY Empire State Manufacturing (prev 7.8, fcast 9.5)\n- 🔴 **09:30PM HKT** — **PPI MoM (prev +0.3%, fcast -0.2%)** ← 今日主角\n- 🟡 **09:30PM HKT** — Core PPI MoM (prev 0.3%, fcast 0.2%)\n\n**本週 HIGH 事件：** 週三 Retail Sales、週四 Housing Starts/Building Permits\n\n## 🔥 Sector Watch\n\n- **🟢 Utilities +2.33%** — 防禦資金避風港，唯一大幅上揚嘅 sector\n- **🟢 Industrials +0.21%** — 相對抗跌\n- **🔴 Communication Services -2.70%** — 最差，科技/媒體重災\n- **🔴 Technology -2.10%** — AI/semi 賣壓\n- **🔴 Energy -2.07%** — 油價雖穩但能源股遭拋\n\n**Rotation：** 資金明確由 Growth（科技/通訊）流向防禦（公用/工業），配合債券上揚 = classic risk-off rotation。\n\n## 🎯 Pre-market Opportunities\n\n**ACTION（今日部署）：**\n- **AZN** — $11.2B 收購 RYTM 進軍罕見肥胖症。肥胖藥係少數仲有 M&A 溢價嘅賽道（早前 Lilly/Novo 主導）。留意收購帶動成個 rare obesity 板塊重估。\n- **TSLA** — 歐盟批准輔助駕駛（有限制條款），係 FSD 歐洲商業化第一步。Musk 股價反彈，但 SpaceX 交易陰影未散，屬事件驅動嘅短線催化。\n\n**WATCH（今日睇實）：**\n- **NVDA** — 19 個月低位 + Amazon 分期付款（需求讓步）。今晚 PPI 決定佢係反彈定再跌。週四 MU 業績係 semi 板塊關鍵 test。\n- **MU** — 週四業績（🎯），semi 板塊 sentiment 風向標。\n- **ACN / NKE** — 週四業績（🎯），消費/IT 服務需求確認。\n- **MACRO** — 今晚 PPI 係通脹 narrative 關鍵，決定 hawkish 壓力會唔會緩和。\n\n## 📅 未來一個月業績重點\n\n**呢個星期（關鍵日：週四 Dec 17）：**\n- **MU（🎯 Micron）** — semi 記憶體龍頭，業績係成個 AI/semi 板塊 sentiment test。NVDA 賣壓下，MU 指引直接影響半導體反彈信心\n- **ACN（🎯 Accenture）** — IT 服務龍頭，企業 AI 支出直接指標\n- **NKE（🎯 Nike）** — 消費需求確認，中國市場係關鍵\n- **CTAS** — Cintas，商業服務防禦股\n- **BHP / HEI** — 今日（Dec 15）\n\n**一月（銀行業績季開鑼）：**\n- **JPM（$804B）**、**WFC**、**C** — Jan 14 銀行業績，hawkish Fed 下 NIM 受益 vs 信貸風險嘅拉鋸\n\n## 📋 Today's Agenda\n\n- **今晚 09:30PM HKT — PPI** 係全日焦點，fcast -0.2% 嘅通縮讀數如果兌現，短線舒緩 hawkish 壓力\n- **SPY 關鍵位：** support $690（11 月低位附近），resistance $705（previous close）\n- **半導體係 risk barometer：** NVDA $123、INTC $52、SOXL $30 嘅走向決定今日科技股情緒\n\n## 💡 My Take\n\n**Bias：Bearish / 防禦主導。**\n\n12月9日 Warsh Fed 鷹派加息（25bp 至 4.00-4.25%，全票通過）係成個 risk-off 根源。JPMorgan/Jefferies 今日下調 S&P 目標只係 sell-side 追認嘅開始。核心矛盾：**央行明確話「inflation remains elevated」兼預告仲會再加息，但 AI 估值泡沫同時開始裂開**（NVDA 19 個月低位 + Amazon 分期付款 = 需求讓步）。\n\n**今日最緊要睇實：今晚 PPI。** fcast -0.2% 如果兌現，係一個月嚟第一個實質性通縮 signal，可以暫時緩和 hawkish 預期、俾科技股一個喘息機會。但 PPI 反彈就會火上加油——「more hikes」+ AI 賣壓 = 更深調整。\n\n**改變 thesis 嘅 overnight signal：** 暫時冇見到 reverse 訊號。防禦（Utilities/TLT/美元）持續走強，科技/半導體未見底。我嘅傾向：**等 PPI 落地 + 週四 MU 業績，先判斷 semi 有冇反彈資格。** 現階段唔急於撈底，防禦倉優於進攻。",
+      "risks": [
+        "PPI 反彈推高 more hikes 預期",
+        "AI/semi 賣壓未見底",
+        "中國通縮拖累全球需求",
+        "BTC 跌穿 $45K + $9.6B 黑客 = 加密市場風險"
+      ],
+      "my_take": "Bearish / 防禦主導。Warsh Fed 鷹派加息餘震未散，AI 估值開始裂開（NVDA 19 個月低位）。今晚 PPI 係關鍵——通縮讀數可短暫舒緩，反彈則加深調整。等 PPI + 週四 MU 業績先判斷 semi 反彈資格，唔急於撈底。"
     }
   ],
   "news_curator": [
