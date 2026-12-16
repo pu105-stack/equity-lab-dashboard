@@ -6524,38 +6524,6 @@
       "my_take": "Bearish / 防禦主導。Warsh Fed 鷹派加息餘震未散，AI 估值開始裂開（NVDA 19 個月低位）。今晚 PPI 係關鍵——通縮讀數可短暫舒緩，反彈則加深調整。等 PPI + 週四 MU 業績先判斷 semi 反彈資格，唔急於撈底。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-16",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "Risk-off 大跌市：Dow -800 點抹去 2026 升幅，NVDA 跌穿 $120 year low，AI trade de-rating 擴散，BTC 跌穿 $44K。10Y 債息升穿 4.8%，Warsh Fed 加息預期重燃。",
-      "headlines": [
-        "[NEW] ACTION: GRAL — FDA 廣泛批准 Galleri 多癌篩查測試，但股價 -11%",
-        "[NEW] WATCH: WT — SEC no-action 批准 tokenized 股指 ETF",
-        "[RECENT] WATCH: NVDA — 跌至 year low $119，Dow 抹去全年升幅",
-        "[NEW] WATCH: AI trade 擴散 — Oracle 質疑反映整個 AI trade 不確定性",
-        "[NEW] WATCH: MU — 業績 Dec 17，2028 記憶體價格警告",
-        "[RECENT] WATCH: CRYPTO — BTC 跌穿 $44K，量子恐懼"
-      ],
-      "opportunities": [
-        "GRAL: FDA 廣泛批准 Galleri 多癌篩查血液測試，實質 catalyst + Medicare 覆蓋 angle，但 -11% 反映 sell the news + 臨床效用質疑，等定價穩定",
-        "WT: SEC no-action 批准 tokenized 股指 ETF，$16T RWA 市場大門打開，監管里程碑 real"
-      ],
-      "analysis": "Risk-off 主導。AI/mega-cap 領跌，NVDA -50% in 50 days 跌穿 $120 year low。宏觀根本係 Warsh Fed 加息預期 + 10Y >4.8%。油價逆霍爾木茲油輪遇襲續跌，供過於求憂慮蓋過地緣風險。",
-      "risks": [
-        "AI trade de-rating 未見底，NVDA $120 失守後或再下試",
-        "Memory chip downturn 憂慮升溫，MU 業績前 volatility 高",
-        "BTC 量子簽名遷移恐慌，30 日跌 30%"
-      ],
-      "my_take": "Risk-off 未見底，但兩個反直覺 signal：GRAL 利好卻 -11% 反映資金撤離高 beta growth；油價跌穿地緣風險反映 supply glut 定價。等 Retail Sales（今日）+ Micron earnings（Dec 17）定方向。AI trade contrarian 買點開始浮現但未到極端。",
-      "key_takeaways": [
-        "NVDA 跌至 year low $119，Dow 抹去 2026 全年升幅",
-        "GRAL FDA 批准卻 -11%，資金撤離高 beta growth",
-        "油價續跌儘管霍爾木茲油輪遇襲，地緣溢價已死",
-        "10Y 債息升穿 4.8%，Warsh Fed 加息預期係 risk-off 根本"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-16",
       "time": "08:33 HKT",
@@ -6580,6 +6548,67 @@
         "BTC $44K 量子恐慌，破 $40K 觸發 MSTR 槓桿風險"
       ],
       "my_take": "PPI headline 轉冷但 core 加速（+0.4% MoM / +4.9% YoY），市場信 core，Warsh Fed 加息預期重燃，Dow -800 抹去全年升幅。但結構係週期/小型股領跌（IWM -1.67%），mega-cap tech 相對抗跌（QQQ -0.83%），AI 內部 quality rotation（ORCL +9.86% vs NVDA -3.56%）。明日 bias Bearish-to-Neutral，等 Retail Sales + MU 業績。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-16",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "美股續弱，S&P -1.3% 距高位 -12%；NVDA 由10月高位腰斬拖累 AI trade；AMD/AVGO 逆市輪動向上",
+      "headlines": [
+        "NVDA 由10月高位腰斬，Huang 再爆更多外國情婦 (FT/CNBC/Guardian, 2026-12-16)",
+        "美股升幅蒸發，Dow/Nasdaq 抹去 2026 全年升幅 (Bloomberg/CNBC, 2026-12-16)",
+        "中國10年期債息創歷史新低，BofA 警示衰退風險 (CoinDesk, 2026-12-16)",
+        "英國通脹企穩 3.6%，BoE 議息逼近 (Guardian, 2026-12-16)",
+        "日圓續跌逼近干預水位，BoJ 議息前 USDJPY 區間頂 (Al Jazeera, 2026-12-16)",
+        "BTC 續跌，Trump 家族加密財富蒸發 (CNBC, 2026-12-16)"
+      ],
+      "opportunities": [
+        "[NEW] 🎯 AMD/AVGO — NVDA 醜聞資金輪動至競爭對手：NVDA -3.6% 跌至 year low $119，但 AMD +1.8%、AVGO +0.5% 逆市向上。BBC 昨問「醜聞會否幫到對手晶片商」，今日 price action 正在確認。",
+        "[RECENT] ⚠️ NVDA — 續報：股價由10月高位腰斬（$243→$119），再爆更多外國情婦。醜聞 12/10 起源（辭職+$1薪金），今日係新角度。",
+        "[NEW] ⚠️ MACRO 中國 — 10年期債息創歷史新低，BofA 警示衰退風險；同場亞洲煤炭價三年高（寒潮），中國需求兩極化。",
+        "[NEW] ⚠️ MACRO 英國 — 通脹企穩 3.6%，BoE 議息決策逼近，軟 CPI 令 GBP 承壓。",
+        "[NEW] ⚠️ MACRO 日本 — 日圓續跌逼近干預水位，BoJ 議息前 USDJPY 區間頂。",
+        "[RECENT] 📌 OIL — Goldman 預測 Hormuz 後能源投資潮，但油價持續疲弱（背離）。",
+        "[NEW] 📌 BYD — 警告英國對中國電動車加徵關稅衝擊。",
+        "[RECENT] 📌 BTC — 續報：Trump 家族加密財富蒸發，BTC 於 $47K 爭持。"
+      ],
+      "analysis": "今日主線仍是 NVDA 醜聞後遺症——股價由10月高位腰斬，且再有「更多外國情婦」新料。關鍵背離係 AMD/AVGO 逆市向上，資金正由 NVDA 輪動到競爭對手，BBC 的「醜聞幫到對手？」問題正被 price action 證實。宏觀層面三路風險並行：中國債息創新低（衰退信號）、英國通脹 3.6% 待 BoE、日圓逼近干預水位待 BoJ。油價與 Goldman 能源投資潮預測明顯背離，反映市場仍在定價緩和而非中斷。",
+      "risks": [
+        "NVDA 醜聞持續發酵，AI trade 龍頭失錨，拖累整個半導體/科技板塊",
+        "中國10年期債息歷史新低 + BofA 衰退警示，全球增長憂慮升溫",
+        "日圓逼近干預水位，BoJ 若出手可能觸發套息交易平倉波動"
+      ],
+      "my_take": "市場正在做一個經典的「龍頭失錨、資金輪動」動作：NVDA 腰斬但 AMD/AVGO 綠盤，說明醜聞係個股層面風險、唔係 AI trade 終結。真正要睇嘅係——如果 NVDA 董事會唔能證明 Huang 清白（RCM 今日直接點名質問），AI 算力需求會唔會延遲兌現，令整個 AI capex 鏈（SMCI 已跌至 year low 附近）再浸一浸。宏觀上中國債息創新低係最值得警惕嘅信號，佢可能預示緊全球增長下行而唔只係中國本地。短期我傾向防守：追 AMD/AVGO 嘅相對強勢，同時留意 BoJ 干預風險嘅套息平倉衝擊。",
+      "key_takeaways": [
+        "NVDA 腰斬但 AMD/AVGO 綠盤 = 資金輪動，非 AI trade 終結",
+        "中國10年期債息歷史新低係最警惕宏觀信號",
+        "BoJ 干預 + BoE 議息雙重央行動向逼近"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-16",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Neutral-to-Bearish — 龍頭失錨 + 鷹派 Fed 餘震",
+      "headlines": [
+        "NVDA 醜聞續爆，股價腰斬 50%",
+        "資金輪動至 AMD/AVGO 逆市向上",
+        "中國10年期債息歷史新低"
+      ],
+      "focus": [
+        "AMD/AVGO — NVDA 醜聞資金輪動相對強勢",
+        "MU — 週四業績係 AI 算力需求晴雨表",
+        "零售銷售 — 今晚消費韌性測試"
+      ],
+      "analysis": "## Fed Context — 宏觀背景\n\n12月9日 FOMC 加息 25bp 至 4.00–4.25%（12-0 全票通過）嘅鷹派餘震仍未散。呢個係罕見嘅「聖誕前加息」，聲明罕見強硬：通脹未達標、冇任何減息時間表。今個星期無 FOMC（下次係 2027年1月，日期待定），所以 Fed 唔係本週變數，但佢嘅鷹派 stance 係整個 macro backdrop 嘅底色：\n\n- 10年期債息 4.86% 高位企穩，DXY 106.4 走強（+0.44%），金價 -1.66% 跌至 $3,676 —— 經典 hawkish 組合：資金棄黃金、買美元。\n- VIX 24.5 持續偏高，反映市場喺消化「加息 + 增長憂慮」雙重壓力。\n\n對今日嘅啟示：**risk-off 未完，但唔係 panic。** 市場係有序回落，唔係崩盤。今日真正要睇嘅係美國零售銷售（消費韌性測試）同 NVDA 醜聞嘅發酵方向。\n\n## 📰 今日重點頭條\n\n1. **NVDA 醜聞續爆**（Bloomberg/CNBC）—— Jensen Huang 承認與更多外國國籍人士有婚外情，股價由10月高位腰斬 50%。RCM 直接點名質問董事會，Kaplan Fox 號召股東喺 1月8日前尋求領導層變革。\n2. **資金輪動至 AMD/AVGO** —— NVDA 醜聞資金流向競爭對手，AMD +1.8%、AVGO +0.5% 逆市向上。\n3. **中國軍方 79 次試圖採購 Nvidia 出口管制晶片**（StockAnalysis）—— 出口管制主題再升溫。\n4. **$200M 被盜 Nvidia 晶片喺加州尋回** —— 供應鏈安全隱患。\n5. **美股漲幅蒸發，經濟增長憂慮升溫**（Bloomberg）—— S&P -1.3% 距高位 -12%。\n6. **中國10年期債息跌至歷史新低**（BofA 警示衰退風險）—— 全球增長下行信號。\n7. **亞洲煤價三年新高**（OilPrice）—— 中國寒潮刺激需求。\n8. **英國 CPI 3.6%** —— BoE 議息逼近，通脹黏性。\n9. **日圓逼近干預水位** —— BoJ 議息前，套息平倉風險。\n10. **美股期貨微升，科技股帶動反彈嘗試**（Investing）—— 今日開市前有技術反彈苗頭。\n\n## 🌍 隔夜市場\n\n- **美股（上個交易日）**：SPY -1.27% 收 $688.57，QQQ -0.83% 收 $626.53，DIA -1.60% 收 $477.56。三個指數全部喺 50日/200日均線之下 —— 技術上明確下跌趨勢。\n- **SPY 距高位 -11.9%**（年高 $781.62 → $688.57），正式踏入修正區（correction）邊緣。\n- **VIX 24.49** —— 偏高但未到恐慌水平（30+）。\n- **債息**：10Y 4.86% 高位企穩，對成長股/科技股估值構成壓力。\n- **美元**：DXY 106.4 走強，反映 hawkish Fed。\n- **金價**：$3,676（-1.66%）回落，資金撤出避險資產 —— 反映「美元流動性」主導多過典型避險。\n- **油價**：WTI $77.24（+1.52%），Goldman 能源投資潮 vs 油價疲弱嘅背離值得留意。\n\n## 📈 昨日市場爆升／暴跌榜\n\n**爆升榜（多為微市值/penny stock，雜訊主導）：**\n- BZAI +155.97%（$0.21）—— Blaize Holdings，AI edge 晶片，penny stock 急升\n- NWGL +142.06%、PPCB +95.80%、SPWH +92.81%、HAIN +81.40%\n\n**暴跌榜：**\n- FOFO -65.48%、CSTE -62.64%、PMAX -60.02%、BMDSX/BMDIX（Baird 中盤基金 -51%/-46%）\n\n**活躍榜（呢個先係真信號）：**\n- NVDA -3.56%（最活躍，醜聞拖累）\n- SOXL -1.86%（半導體 3x ETF，確認半導體賣壓）\n- BZAI +155.97%（投機資金）\n\n**Sector theme：** 爆升榜全部係 penny stock / 微市值，冇機構資金主導嘅 mega-cap。真正嘅 sector signal 係半導體（NVDA、SOXL）主導跌幅 —— 呢個唔係 broad market selloff，而係 **AI/半導體龍頭失錨**帶動嘅板塊調整。AMD/AVGO 逆市向上說明係「個股輪動」多過「AI trade 終結」。\n\n## 📡 今日重點事件（macro_calendar.json）\n\n今晚 HKT（= 美國今日日間）：\n- 🔴 **09:30PM HKT — 零售銷售 MoM（11月）**，prev=0.2 —— 今日最重要數據，測試美國消費韌性\n- 🟡 09:30PM HKT — 零售銷售除汽車 MoM（11月），prev=0.6，fcast=-0.1（市場預期轉負！）\n- 🟡 10:15PM HKT — 工業生產 MoM（11月），prev=-0.4，fcast=0.1\n- 🟡 10:45PM HKT — S&P Global 製造業/服務業 PMI 初值（12月），fcast 54\n- 🟡 11:30PM HKT — EIA 原油庫存\n\n**本週後續 HIGH：**\n- 🔴 週四 12/17 — 新屋開工 + 建築許可（11月）\n- 🔴 週三 12/23 — 核心 PCE MoM + GDP Q3 終值 + 耐用品訂單 + 個人收入/支出（重磅組合）\n\n**Geopolitical/Regulatory：** 中國軍方 79 次採購 Nvidia 管制晶片（出口管制升溫）；英國對 Netflix/Disney 設內容規管；VW 董事會批准 Audi 美國設廠。\n\n## 🔥 Sector Watch\n\n- **半導體（Risk → Rotation）：** NVDA 醜聞係龍頭失錨，但 AMD/AVGO 逆市向上。板塊內部資金輪動，唔係全面撤離。留意 SMCI（跌至 year low 附近）—— 佢係 AI capex 鏈嘅溫度計。\n- **能源（Momentum）：** 油價 +1.52%、亞洲煤價三年新高、Goldman 能源投資潮。能源係少數有基本面支撐嘅 value 板塊。\n- **AI 算力鏈（Risk）：** 若 NVDA 董事會唔能證明 Huang 清白，AI capex 需求可能延遲兌現，SMCI/ORCL/相關鏈再浸。\n- **美元相關（逆風）：** DXY 走強，壓制大宗商品出口商同新興市場。\n\n## 🎯 Pre-market Opportunities（從 News Curator 整合）\n\n**🎯 ACTION — AMD / AVGO（相對強勢輪動）**\n- 邏輯：NVDA 醜聞資金流向競爭對手，AMD +1.8%、AVGO +0.5% 逆市向上。\n- 今日部署：呢個係「相對強勢」交易，唔係基本面反轉。若 NVDA 今日再跌，AMD/AVGO 嘅相對 alpha 會繼續。但要小心——如果醜聞升級成 AI trade 整體質疑，AMD/AVGO 最終都會被拖累。**宜短線跟相對強勢，唔好重倉。**\n\n**⚠️ WATCH — NVDA（風險主導）**\n- 邏輯：股價腰斬 + 更多情婦披露 + 中國軍方晶片醜聞 + 股東行動。\n- 今日部署：**避開。** 董事會回應 + 1月8日股東行動 deadline 係關鍵催化。今日若反彈係「死貓彈」定真反轉，睇成交量。\n\n**📌 WATCH — 宏觀風險：**\n- 中國10年期債息歷史新低 → 全球增長下行信號\n- 日圓逼近干預水位 → BoJ 議息前套息平倉風險（若日圓急升，全球 carry trade 平倉會衝擊風險資產）\n\n## 📅 未來一個月業績重點\n\n**本週（週四 12/17 密集日）：**\n- 🎯 **MU（美光）AMC** —— AI 記憶體需求指標。喺 NVDA 醜聞陰影下，MU 嘅指引會係 AI 算力需求嘅重要晴雨表。\n- 🎯 **ACN（Accenture）BMO** —— AI 服務需求 / 企業 IT 支出。佢嘅 AI booking 數字會反映企業 AI 落地速度。\n- 🎯 **NKE（Nike）AMC** —— 消費板塊，同今晚零售銷售數據呼應。\n- **CTAS（Cintas）BMO** —— 就業市場 proxy（企業制服/設施服務）。\n\n**下週（週二 12/22）：**\n- **BHP** —— 大宗商品/中國需求指標。\n\n**重點：** 週四 MU + ACN + NKE 三連發，喺 NVDA 醜聞 + 鷹派 Fed 背景下，MU 嘅 AI 需求指引最關鍵——如果 MU 指引強，證明 AI capex 冇被 NVDA 醜聞打斷；如果指引弱，AI trade 會再浸一浸。\n\n## 📋 Today's Agenda\n\n- **今晚催化劑：** 09:30PM HKT 零售銷售（HIGH）—— 消費韌性測試\n- **本週催化劑：** 週四（12/17）MU/ACN/NKE 業績 + 新屋開工；週三（12/23）核心 PCE + GDP 終值\n- **SPY 關鍵位：** 支持 $680（心理關口）→ $670；阻力 $700（前收）→ $712（50日線下方第一阻力）\n- **NVDA 關鍵：** 今日會唔會再破新低？成交量係判斷反彈真偽嘅關鍵\n\n## 💡 My Take\n\n**Market bias：Neutral-to-Bearish（防守）。**\n\n市場做緊一個「龍頭失錨 + 鷹派 Fed」嘅組合。NVDA 腰斬係個股層面醜聞（AMD/AVGO 綠盤證明資金未離場 AI），但 macro 底色係真正嘅逆風：Fed 罕見地喺12月加息、10Y 4.86%、DXY 走強、VIX 24.5。呢個組合對高估值成長股（尤其 AI 算力鏈）最不利。\n\n**今日最緊要睇實：**\n1. **今晚零售銷售** —— 若消費數據弱（尤其除汽車 MoM 預期 -0.1% 再失守），增長憂慮會加劇，risk-off 會再深一浸。\n2. **NVDA 董事會/黃仁勳回應** —— 醜聞會唔會升級成 governance 危機（RCM 點名 + 1月8日股東行動）。\n3. **日圓干預風險** —— 若 BoJ 議息前日圓急升，套息平倉會成為隱形殺手。\n\n**會改變我 thesis 嘅信號：** 若零售銷售強 + NVDA 止跌企穩（成交縮量），我會轉 neutral，視今日為修正尾聲；若兩者都弱，就係「AI trade 質疑 + 消費放緩」雙殺，防守位要再拉高。",
+      "risks": [
+        "NVDA 董事會 governance 危機升級",
+        "日圓干預觸發套息平倉",
+        "零售銷售轉弱加劇增長憂慮"
+      ],
+      "my_take": "Neutral-to-Bearish（防守）。龍頭失錨 + 鷹派 Fed 組合。NVDA 醜聞係個股層面（AMD/AVGO 綠盤證明資金未離場 AI），但 macro 逆風（10Y 4.86%、DXY 走強、VIX 24.5）對高估值 AI 算力鏈最不利。今日睇零售銷售 + NVDA 董事會回應 + 日圓干預風險。"
     }
   ],
   "news_curator": [
