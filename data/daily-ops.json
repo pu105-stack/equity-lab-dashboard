@@ -6522,6 +6522,64 @@
         "BTC 跌穿 $45K + $9.6B 黑客 = 加密市場風險"
       ],
       "my_take": "Bearish / 防禦主導。Warsh Fed 鷹派加息餘震未散，AI 估值開始裂開（NVDA 19 個月低位）。今晚 PPI 係關鍵——通縮讀數可短暫舒緩，反彈則加深調整。等 PPI + 週四 MU 業績先判斷 semi 反彈資格，唔急於撈底。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-16",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 大跌市：Dow -800 點抹去 2026 升幅，NVDA 跌穿 $120 year low，AI trade de-rating 擴散，BTC 跌穿 $44K。10Y 債息升穿 4.8%，Warsh Fed 加息預期重燃。",
+      "headlines": [
+        "[NEW] ACTION: GRAL — FDA 廣泛批准 Galleri 多癌篩查測試，但股價 -11%",
+        "[NEW] WATCH: WT — SEC no-action 批准 tokenized 股指 ETF",
+        "[RECENT] WATCH: NVDA — 跌至 year low $119，Dow 抹去全年升幅",
+        "[NEW] WATCH: AI trade 擴散 — Oracle 質疑反映整個 AI trade 不確定性",
+        "[NEW] WATCH: MU — 業績 Dec 17，2028 記憶體價格警告",
+        "[RECENT] WATCH: CRYPTO — BTC 跌穿 $44K，量子恐懼"
+      ],
+      "opportunities": [
+        "GRAL: FDA 廣泛批准 Galleri 多癌篩查血液測試，實質 catalyst + Medicare 覆蓋 angle，但 -11% 反映 sell the news + 臨床效用質疑，等定價穩定",
+        "WT: SEC no-action 批准 tokenized 股指 ETF，$16T RWA 市場大門打開，監管里程碑 real"
+      ],
+      "analysis": "Risk-off 主導。AI/mega-cap 領跌，NVDA -50% in 50 days 跌穿 $120 year low。宏觀根本係 Warsh Fed 加息預期 + 10Y >4.8%。油價逆霍爾木茲油輪遇襲續跌，供過於求憂慮蓋過地緣風險。",
+      "risks": [
+        "AI trade de-rating 未見底，NVDA $120 失守後或再下試",
+        "Memory chip downturn 憂慮升溫，MU 業績前 volatility 高",
+        "BTC 量子簽名遷移恐慌，30 日跌 30%"
+      ],
+      "my_take": "Risk-off 未見底，但兩個反直覺 signal：GRAL 利好卻 -11% 反映資金撤離高 beta growth；油價跌穿地緣風險反映 supply glut 定價。等 Retail Sales（今日）+ Micron earnings（Dec 17）定方向。AI trade contrarian 買點開始浮現但未到極端。",
+      "key_takeaways": [
+        "NVDA 跌至 year low $119，Dow 抹去 2026 全年升幅",
+        "GRAL FDA 批准卻 -11%，資金撤離高 beta growth",
+        "油價續跌儘管霍爾木茲油輪遇襲，地緣溢價已死",
+        "10Y 債息升穿 4.8%，Warsh Fed 加息預期係 risk-off 根本"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-16",
+      "time": "08:33 HKT",
+      "status": "success",
+      "market_direction": "Risk-off 續跌 — Dow -800 抹去全年升幅，核心 PPI 偏熱重燃加息預期；但係週期/小型股領跌，mega-cap tech 相對抗跌，AI 內部 quality rotation",
+      "headlines": [
+        "核心 PPI +0.4% MoM 超預期（headline -0.1% 能源拖累）— 加息預期重燃",
+        "Dow -800 點抹去 2026 全年升幅，DIA -1.60%",
+        "NVDA 跌穿 $120 至 $119.22 year low（-3.56%）",
+        "ORCL +9.86% 反彈 — AI 內部 quality rotation"
+      ],
+      "opportunities": [
+        "MU: Dec 17 業績係 semi make-or-break，HBM 指引定 AI 恐慌見唔見底",
+        "ORCL: quality rotation 信號，AI 內部揀有業績兌現贏家",
+        "GRAL: FDA 批准係真 catalyst，-11% 係高 beta 撤離，等企穩"
+      ],
+      "analysis": "📊 美股收市回顧 — 2026-12-16（US session: 12/15 Tue）\n\n═══════════════════════════════════════\n📰 今日重點頭條\n═══════════════════════════════════════\n1. PPI 核心通脹偏熱 — headline -0.1%（能源 -6.8% 拖累），但 Core PPI +0.4% MoM（超預期 +0.2%）/ +4.9% YoY（續升）— 今日唯一 macro 主軸【NC WATCH MACRO】\n2. NVDA 跌穿 $120 至 $119.22 year low（-3.56%）— 中國晶片停售 + grand jury 傳票 + Amazon 分期付款三重壓力【NC WATCH】\n3. ORCL +9.86% 反彈 — AI revenue +146% 實質數據獲資金回流，與 NVDA 跌勢背離\n4. GRAL -11.19% — FDA 廣泛批准 Galleri 多癌篩查測試，但 sell the news + 臨床效用質疑【NC ACTION】\n5. WT -4.42% — SEC no-action 批准 tokenized 股指 ETF（$16T RWA 大門），但 risk-off 下被無視【NC WATCH】\n6. BTC -2.51% → $44.5K，量子簽名遷移恐慌，30 日跌 30%【NC WATCH】\n7. 油價續跌 USO -1.68% — 供過於求蓋過地緣（霍爾木茲油輪遇襲都托唔起）【NC WATCH】\n8. MU +0.49% 企穩 — 業績（Dec 17）前，2028 記憶體價格警告 + 評級下調懸頂【NC WATCH】\n\n（raw DB headlines 過去 24h 屬低訊號 — 主要係 TradingView 圖表 setup、insider 減持、外匯短線、體育；material catalyst 全部由 NC 捕捉，冇重大遺漏。）\n\n═══════════════════════════════════════\n📊 Market Recap\n═══════════════════════════════════════\n- DIA -1.60%（477.56）— Dow -800 點，抹去 2026 全年升幅\n- SPY -1.27%（688.57）、QQQ -0.83%（626.53）、IWM -1.67%（256.57）\n- VIX +3.21% → 25.40（再升，risk-off 未緩解）\n- 10Y 債息 4.84%（企穩 4.8% 之上，Warsh 加息預期重燃）\n\nSector（由差到好）：\n- XLB -2.24%、XLE -2.26%、XLI -1.83% — 週期股最傷（Dow 成份重災）\n- XLF -1.58%、XLY -1.53%、XLV -1.41%、XLP -1.29%、SMH -1.28%\n- XLK -0.78%、XLC -0.77%、XLU -0.62%、XLRE -0.07% — 防禦/房地產最抗跌\n\n關鍵 signal：呢個唔係「科技股崩盤」— QQQ 只跌 0.83%，係「利率敏感週期 + 小型股」領跌（IWM -1.67% 最差、Dow -800）。市場喺 pricing「核心通脹黏住 → Warsh Fed 再加息」→ 高息壓 cyclicals/small-caps，而 mega-cap tech（除 NVDA）相對抗跌。防禦（XLU/XLRE/黃金 GLD +1.12%）係唯一資金去處。\n\n═══════════════════════════════════════\n🔥 Notable Movers\n═══════════════════════════════════════\n- NVDA -3.56% → $119.22 year low — 跌穿 $120 心理關口，中國停售政治風險 + 需求讓步（Amazon 分期）持續壓\n- ORCL +9.86% → $108.32 — 業績後第二日反彈，AI revenue +146% 實質數據 vs 市場「AI trade 見頂」narrative，資金揀「有真金白銀業績」嘅 AI 贏家\n- GRAL -11.19% → $87 — FDA 批准係真 catalyst，但高 beta 生物科技喺 risk-off 下被無差別沽\n- WT -4.42% → $17.53 — SEC no-action 監管里程碑，但 $16T RWA 故事喺避險日冇人理\n- MU +0.49% → $743.26 — 業績前企穩（Dec 17），semi 板塊 sentiment 風向標\n- GLD +1.12% — 黃金反彈，避險資金回流（vs 前日 -1.59% 破位）\n- USO -1.68% — 油價續跌，supply glut 定價蓋過地緣\n\n═══════════════════════════════════════\n📰 News That Mattered — NC calls 覆盤 + PPI binary 檢討\n═══════════════════════════════════════\n\n【PPI binary 結果：headline 轉冷、core 偏熱 — 「peak hawkishness」thesis 失敗】\n\nMorning Scan 噚晚定調：「PPI 轉冷 → price in peak hawkishness → 半導體最強反彈」。結果 headline PPI 確實轉冷（-0.1% MoM，能源 -6.8% / 汽油 -15.6% 主導），但 Core PPI +0.4% MoM（vs fcast +0.2%）超預期，YoY +4.9% 不跌反升。市場揀咗睇 core，唔係 headline。\n\n→ 教訓：喺 Warsh Fed regime 下，能源驅動嘅 headline 通縮係陷阱。市場知道 Fed 睇 core，而 core 仲加速緊。所以「PPI 冷 = Fed relief」呢個直覺今次完全唔 work — 半導體冇反彈（SMH -1.28%、NVDA -3.56%），反而核心通脹黏住嘅「more hikes」narrative 重燃，Dow 直接 -800 點。\n\n【NC calls 命中檢討】\n- ✅ NC WATCH NVDA year low — 中，-3.56% 至 $119.22\n- ✅ NC WATCH AI trade de-rating 擴散 — 中，但有 nuance：QQQ 只 -0.83%、ORCL +9.86%，係「quality rotation」多過無差別 de-rating\n- ✅ NC WATCH BTC 量子恐慌 — 中，$44.5K\n- ✅ NC WATCH oil glut — 中，USO -1.68%\n- ⚠️ NC ACTION GRAL — 半中，FDA 批准係真，但 -11% sell-the-news（NC 自己都 flag 咗呢個風險）\n- ⚠️ NC WATCH WT — 監管里程碑真，但 -4.42% 被無視，證明 risk-off 日連 regulatory win 都唔理\n- ✅ NC WATCH MU 2028 記憶體價格警告 — setup 正確，等 Dec 17 業績驗證\n\n═══════════════════════════════════════\n🎯 Opportunities Carry Forward\n═══════════════════════════════════════\n1. MU（Dec 17 AMC 業績）— 本週最大 event-driven catalyst。懸頂嘅係「2028 記憶體價格警告 + 評級下調」，但 MU 今日 +0.49% 逆勢企穩。若 HBM/AI 記憶體指引夠硬，會係 semi 反彈嘅第一個 confirmation；若指引弱，NVDA + 成個 AI complex 再下一浪。呢個係 NVDA $119 失守後，semi 板塊嘅 make-or-break。\n\n2. ORCL 嘅「quality rotation」信號 — ORCL +9.86% vs NVDA -3.56% 係今日最值錢嘅 divergence。市場唔係放棄 AI trade，而係喺 AI 內部揀「有業績兌現」嘅贏家（AVGO/MU/ORCL 之前嘅「乾淨 AI 贏家」thesis 延伸）。若呢個 pattern 延續，AI infra 內部分化會係下一波 alpha 來源。\n\n3. GRAL post-selloff — FDA 廣泛批准 Galleri 多癌篩查係實質 catalyst（唔似 meme），Medicare 覆蓋 angle 未定價。-11% 係高 beta 流動性撤離，唔係 thesis break。等 -11% 消化後企穩先考慮。\n\n4. WT 監管里程碑（中長線）— SEC no-action 批准 tokenized 股指 ETF 係 $16T RWA 市場嘅結構性開門，短期被 risk-off 掩蓋，屬「right catalyst wrong tape」。\n\n═══════════════════════════════════════\n⚠️ Risks / Watchlist\n═══════════════════════════════════════\n- 今晚 9:30pm HKT Retail Sales MoM（Nov, HIGH）— 核心數據。強 = 「經濟過熱 → more hikes」→ risk-off 續；弱 = stagflation（增長弱 + 通脹黏）雙重打擊。兩個方向都唔利 risk assets。\n- 今晚 10:45pm S&P Global PMI Flash（MED）+ 10:15pm Industrial Production（MED）— 補充 growth 訊號\n- 聽日 9:30pm Housing Starts + Building Permits（HIGH）\n- 聽日 MU 業績（AMC）+ ACN（BMO）+ NKE（AMC）三連發 — semi/IT 服務/消費三條線嘅 demand 驗證\n- NVDA $119 失守後 — 下一個 support 區間，若續破會拖低成個 semi/AI complex\n- Core 通脹黏住（core PPI +4.9% YoY 續升）— Warsh Fed「inflation remains elevated」獲驗證，1/27-28 FOMC 前加息預期難降\n- BTC $44K 量子 fork 恐慌 — 30 日 -30%，若破 $40K 觸發 MSTR 槓桿平倉 hidden tail risk\n\n═══════════════════════════════════════\n💡 My Take\n═══════════════════════════════════════\n今日係「binary 拆錯」嘅一日：PPI headline 轉冷，但 core 加速，市場揀咗相信 core，Warsh Fed「inflation remains elevated」獲實證，加息預期重燃，Dow -800 抹去全年升幅。最重要嘅 takeaway — 喺 Warsh regime 下，能源驅動嘅 headline 通縮係陷阱，市場睇 core。\n\n但結構上呢次唔係「科技崩盤」：QQQ 只 -0.83%，mega-cap tech 相對抗跌，領跌嘅係利率敏感週期（XLE/XLB/XLI）同小型股（IWM -1.67%）。真正嘅 alpha 信號係 ORCL +9.86% vs NVDA -3.56% — AI trade 冇死，係喺「quality rotation」，資金揀有業績兌現嘅贏家。\n\n明日 bias：Bearish-to-Neutral。等今晚 Retail Sales + 聽日 MU 業績先定方向。MU 係 semi 板塊嘅 make-or-break — 若 HBM 指引硬，NVDA 帶動嘅 AI 恐慌先有資格見底；若指引弱，成個 complex 再插。現階段唔接半導體嘅刀，防禦 + 現金優先。",
+      "risks": [
+        "今晚 9:30pm Retail Sales（HIGH）— 強/弱都唔利 risk assets",
+        "聽日 MU/ACN/NKE 業績三連發 + Housing Starts",
+        "NVDA $119 失守，core 通脹黏住，加息預期難降",
+        "BTC $44K 量子恐慌，破 $40K 觸發 MSTR 槓桿風險"
+      ],
+      "my_take": "PPI headline 轉冷但 core 加速（+0.4% MoM / +4.9% YoY），市場信 core，Warsh Fed 加息預期重燃，Dow -800 抹去全年升幅。但結構係週期/小型股領跌（IWM -1.67%），mega-cap tech 相對抗跌（QQQ -0.83%），AI 內部 quality rotation（ORCL +9.86% vs NVDA -3.56%）。明日 bias Bearish-to-Neutral，等 Retail Sales + MU 業績。"
     }
   ],
   "news_curator": [
