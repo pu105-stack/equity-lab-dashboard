@@ -6609,6 +6609,67 @@
         "零售銷售轉弱加劇增長憂慮"
       ],
       "my_take": "Neutral-to-Bearish（防守）。龍頭失錨 + 鷹派 Fed 組合。NVDA 醜聞係個股層面（AMD/AVGO 綠盤證明資金未離場 AI），但 macro 逆風（10Y 4.86%、DXY 走強、VIX 24.5）對高估值 AI 算力鏈最不利。今日睇零售銷售 + NVDA 董事會回應 + 日圓干預風險。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-17",
+      "time": "08:05 HKT",
+      "status": "success",
+      "market_direction": "美股反彈（SPY +1.1%、QQQ +2.0%），半導體領漲（MU +7.9%），油價反彈（USO +3.9%），金價續弱（GLD -1.2%）",
+      "headlines": [
+        "[NEW] ACTION: MU — Apple $8.5B 記憶體大單，業績前夕 +8%",
+        "[NEW] WATCH: AI 監管 — 多州起訴 frontier AI labs",
+        "[NEW] WATCH: 金融股 — 銀行板塊入熊市",
+        "[RECENT] WATCH: BTC — 熊市深化 $40K 生死線",
+        "[NEW] WATCH: OIL — 油輪連續第二日遇襲"
+      ],
+      "opportunities": [
+        "MU: Apple $8.5B 記憶體訂單係結構性需求訊號，業績 Dec 17 前夕，仍低於 52 週高位 36%",
+        "半導體板塊: Apple-Micron 訂單帶動 SNDK +12%、NVDA +3.4%，板塊輪動反彈"
+      ],
+      "analysis": "風險偏好反彈日，主導 catalyst 係 Apple-Micron $8.5B 記憶體大單。兩條對抗線：AI 需求證據（Apple 落單、Nvidia $17B Anthropic 供貨）vs AI 監管/估值泡沫憂慮（多州起訴 + Fed 金融穩定警告）。",
+      "risks": [
+        "NVDA: NY AG 開調查，監管/法律 overhang 升溫",
+        "AI 監管: 多州起訴 frontier AI labs，州級法律戰線擴張",
+        "BTC: $40K 關鍵 support，跌穿觸發槓桿清算鏈",
+        "Fed 高層警告 AI 熱潮威脅金融穩定"
+      ],
+      "my_take": "反彈可 trade，勿當趨勢反轉。MU 業績係半導體方向盤；BTC $40K 生死線係風險偏好好壞嘅領先指標。",
+      "key_takeaways": [
+        "Apple-Micron $8.5B 記憶體大單係今日最強 catalyst（MU +7.9%）",
+        "AI 監管由國會辯論升級到州檢察長實戰",
+        "銀行板塊進入熊市，但 debanking 調查「無違法」移走法律 overhang",
+        "油價終於反彈（USO +3.9%），連續第二日油輪遇襲改變地緣溢價預期"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-17",
+      "time": "08:32 HKT",
+      "status": "success",
+      "market_direction": "半導體驅動嘅風險反彈（SPY +1.1% / QQQ +2.0% / XLK +3.0%），非 broad risk-on",
+      "headlines": [
+        "Apple $8.5B 記憶體大單點燃半導體反彈 — MU +7.9% / SNDK +11.9%",
+        "AMD +9.3% / SMCI +9.3% — NVDA 失錨輪動擴大到全 AI 鏈",
+        "NVDA 監管雙重奏：State Dept 電文警告晶片轉移 + Lutnick 國會作證",
+        "TSM $22B 德州擴建、GOOGL $1B FTC 和解",
+        "VIX -6.4% 至 23.8、10Y 企 4.89% — 風險反彈但 overhang 未除"
+      ],
+      "opportunities": [
+        "MU: Dec 17 業績係 semi 方向盤，Apple 大單已 front-run，睇 HBM guidance",
+        "SNDK: 記憶體結構性需求 ripple，Apple 大單唔止 MU 受惠",
+        "AMD: NVDA 失錨輪動擴大到全鏈，相對強勢可跟",
+        "ORCL: quality rotation 延續，AI 揀有業績兌現贏家"
+      ],
+      "analysis": "# 美股收市回顧 — 2026-12-16（美東）\n\n## 📊 Market Recap\n半導體驅動嘅風險反彈日，唔係 broad risk-on。分化係今日最關鍵 signal：\n- SPY +1.10% / QQQ +1.98% / DIA +0.39% / IWM +0.77%\n- XLK +2.99% 一枝獨秀，防禦板塊近乎冇跟（XLP -0.20%、XLY -0.29%、XLV +0.26%）\n- VIX -6.4% 至 23.77（仍高於 20，risk-off 未完全解除）\n- 10Y 債息 +1bp 至 4.89%（Warsh 鷹派 overhang 未走）\n\nDIA +0.39% vs QQQ +1.98% vs XLK +2.99% 嘅分化說明——呢個唔係 broad 風險偏好回暖，係一個 catalyst-driven 嘅半導體/記憶體 rally。\n\n## 🔥 Notable Movers\n- SNDK +11.9%、AMD +9.3%、SMCI +9.3%、MU +7.9%、TSM +5.0%、ORCL +3.8%、NVDA +3.4%、AVGO +3.1%\n- 記憶體鏈（MU + SNDK）受 Apple $8.5B 大單直接拉動\n- AMD +9.3% / SMCI +9.3% —— NVDA 失錨後資金輪動由 AMD/AVGO 擴大到成條 AI 供應鏈\n- USO +3.9%（油輪第二日遇襲）、GLD -1.2%、BTC 持平 $44,189\n\n## 📰 News That Mattered\n1. Apple-Micron $8.5B 記憶體大單 —— 今日唯一 confirmed catalyst，NC 精準捕捉（ACTION MU）✅\n2. NVDA 監管雙重奏：NY AG 調查（NC 捕捉）+ State Dept 電文警告「系統性」晶片轉移 + Lutnick 國會作證（raw headlines 先見到，NC 漏咗呢個角度）\n3. TSM $22B 德州擴建（NC NOTE 捕捉）、GOOGL $1B FTC 和解（NC NOTE 捕捉）\n4. 銀行板塊入熊市 + 多州起訴 frontier AI labs（NC WATCH 捕捉）\n\n## 🔍 Post-mortem（昨早 thesis 檢討）\n昨日 Morning Scan 定調 Neutral-to-Bearish（防守），watch 零售銷售 + NVDA 董事會 + 日圓干預。結果市場反彈 +1.1%/+2.0%，bearish lean 錯咗。但結構冇錯——前晚 Evening Review 已標記「MU: Dec 17 業績係 semi make-or-break」，只係 catalyst 提前一日以「需求新聞」（Apple 大單）出現，而唔係「業績數字」。教訓：semi 嘅方向盤係需求證據，唔係純技術位。\n\n## 🎯 Opportunities Carry Forward\n1. MU —— Dec 17 業績（今晚 after-hours）係半導體方向盤。Apple $8.5B 已 front-run +7.9%，業績後係 gap-and-hold 定 sell-the-news。HBM guidance 先係真章。\n2. SNDK —— Apple 大單係結構性需求訊號，唔止 MU 受惠，SNDK +11.9% 係 ripple。\n3. AMD —— +9.3%，NVDA 失錨輪動擴大到全鏈，相對強勢可跟。\n4. ORCL —— quality rotation 延續（昨日 +9.9%、今日 +3.8%），AI 內部揀有業績兌現贏家。\n\n## ⚠️ Risks / Watchlist\n1. MU 業績 after-hours —— 高事件風險。HBM 指引失望會反手打沉成條 semi 反彈。\n2. NVDA 監管三重奏（NY AG + State Dept 晶片轉移 + Lutnick 作證），任何 escalation 打 AI 龍頭。\n3. 今晚 macro：Housing Starts + Building Permits（HIGH 9:30pm HKT）+ Jobless Claims + Philly Fed，房市數據直接呼應「銀行板塊入熊市」。\n4. BTC $44K —— 247wallst 已 framing「2015 年以來最熊」，$40K 生死線，衍生品押更深跌。\n5. 油輪第二日遇襲 —— 地緣 tail risk，USO +3.9% 已反映部分。\n\n## 🏛️ Fed Context\nFOMC 已於 Dec 8-9 開完（Implementation Note 已出），下次係一月下旬，今週冇 FOMC。Dec 10 銀行資本框架最終規則落地，同「銀行板塊入熊市」相呼應。Warsh 鷹派 stance 未變（10Y 企 4.89%），冇新 press release 改變市場，但鷹派 overhang 係估值天花板。\n\n## 💡 My Take\n今日係「實質需求證據 vs 監管/估值憂慮」嘅正面交鋒，需求證據暫時贏（Apple $8.5B 大單點燃記憶體鏈 + AMD/SMCI 全鏈輪動）。但 VIX 仍 >23、10Y 企 4.89%、DIA 只 +0.39%，說明呢個反彈係 tradeable bounce、唔係趨勢反轉。明日 bias：semi 短線 cautiously bullish（MU 業績係裁判），broad market neutral。真正要盯嘅係 MU 業績後 HBM 指引——如果 AI 需求證據繼續累積（Apple 落單、NVDA Anthropic 供貨），semi 反彈有資格延伸；如果 HBM 指引失望，成條反彈鏈反手。BTC $40K 係風險偏好好壞嘅領先指標。",
+      "risks": [
+        "MU 業績 after-hours — HBM 指引失望會反手打沉 semi 反彈",
+        "NVDA 監管三重奏（NY AG + State Dept + Lutnick 作證）",
+        "今晚 Housing Starts/Building Permits（HIGH）+ Jobless Claims + Philly Fed",
+        "BTC $44K — 2015 年以來最熊 framing，$40K 生死線",
+        "油輪第二日遇襲 — 地緣 tail risk"
+      ],
+      "my_take": "需求證據暫時贏監管憂慮：Apple $8.5B 大單點燃記憶體鏈 + AMD/SMCI 全鏈輪動。但 VIX 仍 >23、10Y 企 4.89%、DIA 只 +0.39% —— 係 tradeable bounce、唔係趨勢反轉。明日 semi 短線 cautiously bullish，MU 業績 HBM 指引係裁判。"
     }
   ],
   "news_curator": [
