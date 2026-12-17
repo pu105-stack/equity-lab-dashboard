@@ -6611,38 +6611,6 @@
       "my_take": "Neutral-to-Bearish（防守）。龍頭失錨 + 鷹派 Fed 組合。NVDA 醜聞係個股層面（AMD/AVGO 綠盤證明資金未離場 AI），但 macro 逆風（10Y 4.86%、DXY 走強、VIX 24.5）對高估值 AI 算力鏈最不利。今日睇零售銷售 + NVDA 董事會回應 + 日圓干預風險。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-17",
-      "time": "08:05 HKT",
-      "status": "success",
-      "market_direction": "美股反彈（SPY +1.1%、QQQ +2.0%），半導體領漲（MU +7.9%），油價反彈（USO +3.9%），金價續弱（GLD -1.2%）",
-      "headlines": [
-        "[NEW] ACTION: MU — Apple $8.5B 記憶體大單，業績前夕 +8%",
-        "[NEW] WATCH: AI 監管 — 多州起訴 frontier AI labs",
-        "[NEW] WATCH: 金融股 — 銀行板塊入熊市",
-        "[RECENT] WATCH: BTC — 熊市深化 $40K 生死線",
-        "[NEW] WATCH: OIL — 油輪連續第二日遇襲"
-      ],
-      "opportunities": [
-        "MU: Apple $8.5B 記憶體訂單係結構性需求訊號，業績 Dec 17 前夕，仍低於 52 週高位 36%",
-        "半導體板塊: Apple-Micron 訂單帶動 SNDK +12%、NVDA +3.4%，板塊輪動反彈"
-      ],
-      "analysis": "風險偏好反彈日，主導 catalyst 係 Apple-Micron $8.5B 記憶體大單。兩條對抗線：AI 需求證據（Apple 落單、Nvidia $17B Anthropic 供貨）vs AI 監管/估值泡沫憂慮（多州起訴 + Fed 金融穩定警告）。",
-      "risks": [
-        "NVDA: NY AG 開調查，監管/法律 overhang 升溫",
-        "AI 監管: 多州起訴 frontier AI labs，州級法律戰線擴張",
-        "BTC: $40K 關鍵 support，跌穿觸發槓桿清算鏈",
-        "Fed 高層警告 AI 熱潮威脅金融穩定"
-      ],
-      "my_take": "反彈可 trade，勿當趨勢反轉。MU 業績係半導體方向盤；BTC $40K 生死線係風險偏好好壞嘅領先指標。",
-      "key_takeaways": [
-        "Apple-Micron $8.5B 記憶體大單係今日最強 catalyst（MU +7.9%）",
-        "AI 監管由國會辯論升級到州檢察長實戰",
-        "銀行板塊進入熊市，但 debanking 調查「無違法」移走法律 overhang",
-        "油價終於反彈（USO +3.9%），連續第二日油輪遇襲改變地緣溢價預期"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-17",
       "time": "08:32 HKT",
@@ -6670,6 +6638,67 @@
         "油輪第二日遇襲 — 地緣 tail risk"
       ],
       "my_take": "需求證據暫時贏監管憂慮：Apple $8.5B 大單點燃記憶體鏈 + AMD/SMCI 全鏈輪動。但 VIX 仍 >23、10Y 企 4.89%、DIA 只 +0.39% —— 係 tradeable bounce、唔係趨勢反轉。明日 semi 短線 cautiously bullish，MU 業績 HBM 指引係裁判。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-17",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "AI trade 現裂痕（債市+設備下調），油價地緣反彈成新催化",
+      "headlines": [
+        "[RECENT] ACTION: OIL — 霍爾木茲油輪遇襲升級，油價反彈",
+        "[RECENT] WATCH: NVDA — Lutnick 參院聽證會 live，市場 complacent",
+        "[NEW] WATCH: AI 基建 — Nscale 擱置 $45B 數據中心，債市裂痕",
+        "[NEW] WATCH: AMAT/LRCX/KLAC — Susquehanna 下調設備預測",
+        "[RECENT] WATCH: MU — 業績前夕 +8%，歷史慣性回吐"
+      ],
+      "opportunities": [
+        "OIL: 四艘油輪起火 + 航運管制係實質 supply catalyst，WTI 守穩 $78 上方能源股有追落後空間",
+        "NVDA: 聽證會 smoking gun vs $17B Anthropic 單 + <8x forward PE 反彈催化，兩面睇",
+        "AI 基建: 融資鏈裂痕 + 設備下調互相印證，AI 硬件鏈風險訊號",
+        "MU: 利好已反映，焦點轉業績 guidance，唔追高"
+      ],
+      "analysis": "AI trade 首次出現債市裂痕（Nscale 擱置 $45B、Anthropic 夥伴高息發債）同 Susquehanna 下調設備預測，兩者同源指向 AI capex 融資壓力浮面。另一邊廂，霍爾木茲油輪遇襲升級（四艘起火+航運管制）為油價提供非 AI 嘅新鮮催化，油價反彈。NVDA 聽證會係今日最大單一風險事件，市場以 complacent 態度對待（股價逆市反彈），若出 smoking gun 會有下行突襲。",
+      "risks": [
+        "NVDA 聽證會若出 smoking gun，$119 year low 未必守得住",
+        "AI 融資鏈裂痕擴散可拖累整個 AI 硬件鏈",
+        "油價反彈若被供過於求憂慮蓋過，地緣溢價快退"
+      ],
+      "my_take": "市場正處於十字路口：AI trade 首現裂痕（債市+設備），而油/地緣提供非 AI 催化。最大風險係市場對 NVDA 聽證會嘅 complacency — 股價逆市反彈反映「冇新料」預期，若落差會係突襲式下行。油價反彈係今日最乾淨嘅 fresh catalyst，但要注意地緣溢價向來快起快落。",
+      "key_takeaways": [
+        "AI trade 融資鏈首現裂痕（Nscale 擱置 + 高息發債）",
+        "霍爾木茲油輪遇襲升級，油價反彈係 fresh catalyst",
+        "NVDA 聽證會 complacent 定價，有下行突襲風險",
+        "MU 業績前夕 +8%，歷史慣性回吐"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-17",
+      "time": "20:34 HKT",
+      "status": "success",
+      "market_direction": "Neutral-to-cautious（反彈但 AI 裂痕未解）",
+      "headlines": [
+        "Lutnick 參院聽證會：受限 Nvidia 晶片流入中國（出口管制黑天鵝風險）",
+        "Amazon CEO：AWS 可成 $1T 但先要 $220B capex（AI capex 辯論）",
+        "債市：AI 債務市場 shaky、赤字風險收唔夠息",
+        "Cloudflare $8.6B AI 交易",
+        "S&P 500 力守 2026 漲幅，futures 反彈"
+      ],
+      "focus": [
+        "MU — 今晚業績，AI 硬件 trade 裁判",
+        "NVDA — Lutnick 聽證會 complacency 風險",
+        "XOM/CVX — Hormuz 油價 $78 breakout",
+        "Housing Starts/Permits — 加息傳導驗證"
+      ],
+      "analysis": "🌅 Morning Scan — 12月17日\n\n## Fed Context — 加息後靜默期，風險偏好未復原\n\n12月8-9日 FOMC 以 **12-0 全票加息 25bp**，聯邦基金利率升至 **4.00-4.25%**，statement 極度 hawkish（\"Inflation remains elevated\"、\"will deliver price stability\"）。呢個星期**冇新 FOMC statement**，唯一 Fed 動作係 Dec 10 銀行資本新規 + Dec 11 enforcement actions，對市場零影響。市場正處於加息後嘅消化期。\n\n**Macro 狀態：**\n- 10Y Treasury **~4.84%**（由 Dec 10 高位 4.93% 回落，但仲係高位）\n- VIX **~25.4**（elevated，risk-off 未散）\n- 下次 FOMC：**Jan 26-27, 2027**（下次加息前有 5 週靜默期，但要先過 Dec 23 Core PCE 呢關）\n\n**對今日嘅影響：** 加息 + 高 real yield 環境持續壓制高估值成長股，資金輪動入防守（昨 healthcare/REITs/utilities 領漲 +1.3-1.5%）係結構性趨勢，唔係一日 noise。黃金已錄 2013 年來最差年度，反映 real yield 壓力。任何 AI 成長股嘅反彈都要喺呢個 macro 框架下審視 — **反彈係 borrow 咗嘅時間，唔係新趨勢**。\n\n## 📰 今日重點頭條（Raw Headlines）\n\n1. **[NVDA] Lutnick 參院聽證會** — 點解受限 Nvidia 晶片流入中國（ABC）→ 出口管制升級風險，今日最大 single-stock 風險\n2. **[AMZN] Amazon CEO：AWS 可成 $1T 生意，但先要吞 $220B capex**（MarketWatch）→ AI capex 辯論白熱化\n3. **[宏觀] 債券投資者為赤字風險收唔夠息，AI 債務市場「shaky」**（MarketWatch）→ AI 融資鏈裂痕實證\n4. **[NET] Cloudflare $8.6B AI 交易**（Seeking Alpha）→ AI 需求另一面（仲有人肯俾大錢）\n5. **[宏觀] 美股指期貨上升，S&P 500 力守 2026 年漲幅**（CNBC）→ pre-market bounce\n6. **[監管] 歐盟罰 TikTok €1.9B**（ABC）→ digital 監管升溫\n7. **[GOOGL] Google 限制未登入用戶嘅 Search 結果**（The Verge）→ 免費流量收緊，AI 搜尋轉型訊號\n8. **[宏觀] 英國今日或加息**（Guardian）→ 全球緊縮同步\n9. **[NEM] Newmont 目標價達成，下調至 Hold**（Seeking Alpha）→ 金礦股隨黃金走弱\n10. **[政治] 眾院表決推翻 Trump 對 Epstein Files 法案否決權** → 政治噪音\n\n## 🌍 隔夜市場\n\n- **SPY $696.15**（-11% off 52w high $781.62）｜**QQQ $638.94**（-16% off $762.86）｜**DIA $479.43**（-12% off $546.75）\n- 三大指數全部深跌後喘定，futures 今日 pre-market 反彈，但只係「力守 2026 漲幅」唔係「重拾升勢」\n- **VIX ~25.4** 高企 — 市場仲係驚，反彈質素存疑\n- **10Y ~4.84%**，bond 未企穩，成長股估值承壓\n- 黃金弱（$3,3xx 區間，2013 最差年度）、油強（Hormuz 地緣，突破 $78）\n\n## 📈 昨日市場爆升／暴跌榜（Previous Session）\n\n**爆升榜（多數係 micro-cap 投機盤，非機構訊號）：**\n- AMOD +131.7%、CSAI +115.8%、SKIL +105.1%、LIDR +82.6%、OLB +78.6%\n- 呢啲係 penny stock 投機，AI 概念（Blaize BZAI +40%、Goodvision AI +51%、Hauchen AI +47%）炒味濃，**唔值得跟**，只反映市場仲有剩餘風險胃納喺度搵嘢賭\n\n**暴跌榜：**\n- FOFO -66.2%、TRIB -64.2%、CSTE -48.8%、ESYN -47.6%、ANNX -44.4%\n- 多數係 micro-cap + biotech（ANNX 疑似臨床失利）+ Morgan Stanley 基金除息（MSFLX/MSFBX/MSFAX 係配息唔係真跌），**冇系統性 signal**\n\n**活躍榜（真正 signal）：**\n- **NVDA +3.4%**（$123.28）— 喺 Lutnick 聽證會前逆市反彈 = complacency\n- **SOXL +19.3%** / SOXS -19.3% — 3x 半導體 ETF 大波動，資金一面倒賭半導體反彈\n- **SNDK +11.9%**（Sandisk $92）、**INTC +2.3%** — 記憶體/半導體全線反彈\n- **ANT（Anthropic）$131.4 +1.7%**、**SPCX（SpaceX）$147.2 -1.4%** — 2026 新上市巨頭\n\n**Sector theme：** 半導體係昨日主角 — NVDA/SOXL/SNDK/INTC 全線反彈，但**呢個反彈同基本面背馳**（Susquehanna 下調 AMAT/LRCX/KLAC 設備預測 + Nscale 擱置 $45B 數據中心）。呢個係 NC 講嘅「complacency 反彈」，唔係 AI 需求見底嘅證據。\n\n## 📡 今日重點事件（Source of Truth: macro_calendar.json）\n\n**今日（Dec 17）HIGH/MED：**\n- 🔴 **9:30PM HKT — Housing Starts（Nov）** prev 1.309M / fcast **1.254M**（-4.2%，加息傳導實證）\n- 🔴 **9:30PM HKT — Building Permits Prel（Nov）** prev 1.295M / fcast 1.31M\n- 🟡 9:30PM HKT — Initial Jobless Claims prev 193K / fcast 195K\n- 🟡 9:30PM HKT — Philadelphia Fed Manufacturing prev 6.3 / fcast 12\n- 🟡 11:00PM HKT — Pending Home Sales MoM prev -4.7% / fcast -0.1%\n\n**本週高位事件（next 7 days）：**\n- 🔴 **Dec 23 9:30PM — Core PCE Price Index MoM（Nov）** — Fed 最重視嘅通脹指標，加息後第一個驗證\n- 🔴 Dec 23 — GDP Growth Rate QoQ Final（Q3）、Durable Goods、Personal Spending/Income\n\n**今日冇 CPI、冇 FOMC。** 焦點係 housing（加息傳導）+ 今晚 MU/NKE 業績 + Lutnick 聽證會。\n\n## 🔥 Sector Watch\n\n- **🛢️ Energy（升）：** Hormuz 油輪遇襲升級，油價突破 $78，XOM $146.9 / CVX $192.6 受惠。地緣溢價 = 快起快落 momentum，唔係長線 thesis\n- **🔴 Semis（二元）：** MU 業績今晚 = 成個 AI/半導體 complex 嘅裁判；NVDA 聽證會 = 出口管制黑天鵝。昨日反彈 +3-19%，今日係 judgment day\n- **🛡️ Defense（風險）：** 眾院三度否決國防法案 + Sentinel ICBM $185B 超支，LMT/NOC/RTX 政策 overhang 未解\n- **🏠 Housing/REITs（跟數據）：** 今日 starts/permits 若如預期轉弱，印證加息傳導，REITs 防守邏輯加強\n- **🏥 防守輪動（持續）：** 昨日 healthcare +1.46% / REITs +1.46% / utilities +1.33% 領漲，喺 risk-off 框架下會繼續\n\n## 🎯 Pre-market Opportunities（From News Curator）\n\n- **🛢️ OIL（XOM/CVX）— ACTION：** Hormuz 四艘油輪起火 + 航運管制，油價突破 $78。今日最乾淨嘅 fresh catalyst，但地緣溢價向來快起快落，部署要快、止蝕要緊，唔好當長線\n- **NVDA — WATCH：** Lutnick 聽證會 live，市場 complacent 定價「冇新料」，昨日逆市 +3.4%。若聽證會爆出出口管制升級 → 突襲式下行，唔追高\n- **MU — WATCH：** 業績前夕 +8%，歷史慣性業績後回吐。$842B 記憶體巨頭今晚 AMC，等數字先部署，唔好喺前高接刀\n- **AMAT/LRCX/KLAC — WATCH：** Susquehanna 下調設備預測，AI 需求放緩 signal，做空或避開\n- **TSM/INTC — NOTE：** Samsung 加碼美國投資 $133B，半導體本土化長期利好，但短線被設備下調陰影蓋住\n\n## 📅 未來一個月業績重點\n\n**今晚（Dec 17）：**\n- 🎯 **MU（Micron）$842B — AMC，est $38.22** — 記憶體/AI HBM 巨頭，成個 AI 硬件 trade 嘅裁判\n- 🎯 **ACN（Accenture）$153B — BMO，est $3.90** — 企業 IT/AI 服務 bellwether，今日開市前出\n- 🎯 **NKE（Nike）$50B — AMC，est $0.36** — 消費 discretionary 指標\n- **CTAS（Cintas）$86B — BMO，est $1.36**\n\n**下星期（Dec 22）：** BHP $181B（礦業巨頭）\n\n**Impact：** MU 係今晚重頭戲 — HBM demand 有冇 intact 決定 AI 硬件嘅反彈係真定假。ACN 睇企業 AI spending 有冇放緩。兩者都係 AI 大 narrative 嘅關鍵節點。\n\n## 📋 Today's Agenda\n\n- **今晚 9:30PM HKT** — Housing Starts/Building Permits（加息傳導驗證）\n- **今晚（BMO）** — ACN 業績（企業 AI 花費風向）\n- **今晚（AMC）** — MU + NKE 業績（AI 硬件 + 消費雙裁判）\n- **Lutnick 參院聽證會** — NVDA 出口管制黑天鵝風險\n- **SPY 關鍵位：** 支撐 $688（昨日 low）→ $680 → $660；阻力 $700 → $720。守住 $688 反彈可持續，跌破 $680 重測前低\n- **Dec 23** — Core PCE（聖誕前最後一個大 macro）\n\n## 💡 My Take\n\n**Market bias：Neutral-to-cautious。** 短線有反彈（futures 升 + 半導體回補），但 medium-term 係 risk-off — 加息 25bp 後、VIX 25、10Y 4.84% 嘅框架下，成長股反彈係「借返嚟嘅時間」。\n\n**今日最緊要睇實兩件事：**\n1. **MU 業績（今晚 AMC）** — 呢個係 AI 硬件 trade 嘅裁判。MU 若 guide HBM 需求 intact，成個半導體反彈有咗基本面支撐；若 memory pricing 見頂，昨日 SOXL +19% 嘅反彈就係死貓彈，成個 complex 年尾前再落一浸。\n2. **Lutnick 聽證會** — NVDA 昨日喺聽證會前逆市 +3.4%，呢個 complacency 係最大風險。出口管制升級 = 半導體 gap down。\n\n**最乾淨嘅 trade 反而唔喺 AI：** 油（Hormuz $78 breakout）係今日唯一 fresh catalyst，但只係 momentum，唔係 thesis。\n\n**改變我 thesis 嘅條件：** 一個強勁嘅 MU guide（HBM demand 加速）+ 聽證會冇新料 → 我會轉向 cautiously constructive on semis into year-end。反之，任何一個爆雷都係減倉 AI 嘅確認訊號。\n",
+      "risks": [
+        "NVDA 聽證會爆出口管制升級 → 半導體突襲式下行",
+        "MU 業績後回吐（+8% run-up 慣性 fade）",
+        "地緣溢價快起快落，油價反彈脆弱",
+        "VIX 25 高企，反彈質素存疑"
+      ],
+      "my_take": "加息後消化期，market bias 中性偏謹慎。今日係「半導體裁判日」— MU 業績 + Lutnick 聽證會兩大二元事件決定 AI 反彈真偽。最乾淨嘅 fresh catalyst 係油（Hormuz $78），但係 momentum 唔係 thesis。最大風險係 NVDA 聽證會前嘅 complacency（逆市 +3.4%）。防守輪動（healthcare/REITs/utilities）會持續。"
     }
   ],
   "news_curator": [
