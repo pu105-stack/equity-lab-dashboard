@@ -6701,41 +6701,6 @@
       "my_take": "加息後消化期，market bias 中性偏謹慎。今日係「半導體裁判日」— MU 業績 + Lutnick 聽證會兩大二元事件決定 AI 反彈真偽。最乾淨嘅 fresh catalyst 係油（Hormuz $78），但係 momentum 唔係 thesis。最大風險係 NVDA 聽證會前嘅 complacency（逆市 +3.4%）。防守輪動（healthcare/REITs/utilities）會持續。"
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-18",
-      "time": "08:04 HKT",
-      "status": "success",
-      "market_direction": "風險偏好回歸 — AI 樂觀情緒回歸，Nasdaq 收復數週失地，NVDA +11.75%，晶片股進入新牛市",
-      "headlines": [
-        "[RECENT] ACTION NVDA — Lutnick 聽證會無新增出口管制，AI 樂觀回歸 +11.75%",
-        "[NEW] WATCH MU — 業績 beat + 營收增4倍，但出口管制/中國憂慮令股價逆市回落",
-        "[NEW] ACTION NVO — FDA 批准 Glemway，Novo 反擊戰",
-        "[NEW] WATCH NKE — 業績 miss，全線市場銷售下跌",
-        "[NEW] ACTION NFLX — 2030/2034 世界盃獨家串流",
-        "[NEW] WATCH TSLA — Cybercab 德州車禍"
-      ],
-      "opportunities": [
-        "NVDA: Lutnick 聽證會無新增出口管制，+11.75% 收 $137.77，AI 樂觀情緒回歸",
-        "MU: 業績 beat 但逆市回落，出口管制/中國憂慮蓋過 record earnings",
-        "NVO: FDA 批准 Glemway，Novo 由低位反擊 LLY 競爭",
-        "NFLX: FIFA 世界盃 2030/2034 獨家，sports streaming 長期佈局",
-        "半導體: 晶片股進入新牛市，Nasdaq 收復 AI 失地"
-      ],
-      "analysis": "Dec 17 美股係數週大跌後嘅強勁 risk-on 日。FT 形容「Nasdaq soars as traders pivot back into AI stocks」。核心催化劑係 Lutnick 參院聽證會冇推出新出口管制，NVDA 單日 +11.75%。但 MU 嘅 beat-and-drop 提醒市場：出口管制 + 中國需求 + 記憶體週期見頂憂慮並未消除。晶片股「進入新牛市」嘅說法要審慎 — 一係真轉勢，一係超跌反彈。",
-      "risks": [
-        "MU 逆市回落 — 記憶體/出口管制憂慮未消，或預示半導體反彈係死貓彈",
-        "NVDA +11.75% 單日已消化大量利好，追高風險高",
-        "TSLA Cybercab 車禍 — robotaxi 安全/監管風險"
-      ],
-      "my_take": "今日最大故事唔係任何單一催化劑，而係市場情緒嘅 pivot：數週 AI 拋售後，traders 重新轉入 AI。Lutnick 聽證會冇新出口管制 = 最壞情況暫時解除。但我會保持警惕 — MU 逆市回落係一個 warning，出口管制 + 中國需求嘅 fundamental 憂慮未解決。NVDA +11.75% 係 relief rally 定係 trend reversal，要睇未來幾日成交量同 follow-through。半導體「新牛市」若確認，會係 2027 開年最值得跟嘅主題。",
-      "key_takeaways": [
-        "AI 樂觀回歸：Nasdaq 收復數週失地，NVDA +11.75%",
-        "Lutnick 聽證會無新出口管制 = 最壞情況解除",
-        "MU beat-and-drop 係警號：fundamental 憂慮未消",
-        "晶片股進入新牛市 — 係轉勢定反彈待確認"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-18",
       "time": "08:33 HKT",
@@ -6762,6 +6727,61 @@
         "NKE turnaround 結構性停滯"
       ],
       "my_take": "AI 情緒 pivot：Lutnick 聽證會無新增出口管制，令數週 AI 拋售後嘅最壞情況暫時解除，SPY +3.3%、半導體 +8.3%、VIX -14%。但呢個係單一催化劑嘅 relief rally，唔係基本面翻轉 — 真正審判日係 12/23 Core PCE。明日 bias 中性偏謹慎，唔會喺四巫日追高。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-18",
+      "time": "20:04 HKT",
+      "status": "success",
+      "market_direction": "AI 反彈動能降溫，資金轉向歐亞國防主題 + 能源地緣溢價重估",
+      "headlines": [
+        "[NEW] ACTION: DEFENSE(LMT/NOC/RTX) — 日本 $410B + 德國 €20-22B 軍購",
+        "[RECENT] WATCH: OIL(XOM/CVX) — 伊朗襲擊蔓延至 Hormuz 以外，Brent 逼近 $90",
+        "[NEW] WATCH: AVGO/NVDA — 自訂晶片蠶食 GPU 份額",
+        "[NEW] WATCH: CYBERSECURITY(CRWD/PANW/FTNT) — AI 攻擊激增",
+        "[NEW] WATCH: LNG — 歐盟 1月1日切斷俄羅斯 LNG"
+      ],
+      "opportunities": [
+        "DEFENSE: 日本 $410B + 德國 €20-22B 軍購，歐亞國防支出結構性升溫",
+        "OIL: 伊朗襲擊蔓延至 Hormuz 以外，Brent 逼近 $90（已 +5% 本週）"
+      ],
+      "analysis": "AI 反彈後資金輪動：歐亞國防支出創紀錄、能源地緣溢價重估係兩大新主題。NVDA 醜聞後 custom silicon 論述浮面。",
+      "risks": [
+        "油價 +5% 已部分反映，追高風險",
+        "美國眾院否決 NDAA 對沖國防主題",
+        "NVDA 護城河受 custom silicon 侵蝕"
+      ],
+      "my_take": "市場焦點由 AI 反彈轉向兩個較落後主題：歐亞國防同能源地緣溢價。AVGO 係長期結構性贏家，但 NVDA 7.3x forward PE 已反映大量悲觀。",
+      "key_takeaways": [
+        "日本 $410B + 德國 €20-22B 軍購，國防主題結構性升溫",
+        "伊朗襲擊蔓延至 Hormuz 以外，油價結束數週跌勢",
+        "Broadcom custom chip 蠶食 NVDA GPU 份額"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-18",
+      "time": "20:32 HKT",
+      "status": "success",
+      "market_direction": "短期 risk-on 但反彈脆弱（NVDA 減壓反彈後動能降溫）",
+      "headlines": [
+        "NVDA +11.75%：Lutnick 聽證會無新增出口管制，減壓反彈",
+        "MU/NKE 業績後下跌，chip rally 短暫",
+        "Broadcom 自訂晶片蠶食 GPU 份額，NVDA 護城河受考驗",
+        "歐亞國防支出結構性升溫（日本 $410B + 德國 €20-22B）"
+      ],
+      "focus": [
+        "DEFENSE (LMT/NOC/RTX) — 結構性軍購",
+        "OIL (XOM/CVX) — 地緣溢價重估",
+        "NVDA/AVGO — custom silicon 論述"
+      ],
+      "analysis": "# Morning Scan — 2026-12-18\n\n## Fed Context\n12月 FOMC 已於 Dec 9 開完（press conference 已覆蓋），本周無新 statement。Fed 本周新聞全係 routine（銀行法規 threshold 更新、數單 enforcement action），零利率信號。下次 FOMC 要等到 1 月底，短期 macro 主導權交返數據——而數據關鍵喺下星期三（Dec 23）Core PCE。今朝焦點唔喺 Fed，喺 NVDA 減壓反彈能否持續。\n\n## 今日重點頭條\n1. 【NVDA +11.75%】Lutnick 參議院聽證會無宣布新增出口管制 → 市場最壞假設落空，NVDA 錄得 Huang 回歸後最大單日升幅。但股價仍低於 10 月高位 42%，50 日均線（$177.92）仲喺頭頂好遠。\n2. 【NVDA 醜聞未了】「多年醞釀」「唔可能冇 Trump 就發生」——Lutnick 被揭曾拖延晶片走私執法。兩間律所已提集體訴訟，deadline Jan 8 2027。聽證會曝露內閣對華晶片政策嚴重分歧。\n3. 【Broadcom 論述】Hock Tan 承認自訂 AI 晶片快速蠶食 GPU 份額，AVGO 長期結構性贏家 vs NVDA 護城河受考驗。\n4. 【MU/NKE 業績後下跌】Micron、Nike 出完業績即跌，chip rally 短暫。\n5. 【歐亞國防】日本 $410B + 德國 €20-22B 軍購；塞爾維亞炸藥廠爆炸後歐洲急擴 TNT 產能。\n6. 【能源地緣】伊朗油輪襲擊蔓延至 Hormuz 以外，Brent 逼近 $90（本週已 +5%）。\n7. 【BOJ 加息】日圓收窄升幅，美元企穩——BOJ 再度加息。\n\n## 隔夜市場（Dec 17 完整交易日）\n- SPY +3.30% → $719.14（prev $696.15）\n- QQQ +4.45% → $667.39\n- DIA +2.25% → $490.23\n- 全面 risk-on：Technology +2.95%、Utilities +2.74%、Communication Services +2.39%、Industrials +2.25%\n- NVDA +11.75%、SOXL（3x 半導體）+25.40%\n- Dec 18 pre-market：futures 轉跌，chip rally 暫停\n\n## 昨日爆升／暴跌榜\n爆升榜全部係 penny stock pump（WIMI +474%、SMJF +127%、LVWR +85%、VBIO +80%、BURU +76%）——唔係可投資標的，係散戶賭局。真正機構資金故事喺活躍榜：NVDA +11.75%（#1 成交）、SOXL +25.40%。暴跌榜同樣係 micro-cap（XHG -76%、WAEMX -60%）。結論：指數升幅係 broad-based 減壓反彈，唔係個別股造市。\n\n## 今日重點事件\n- 09:30PM HKT｜Current Account Q3（prev -246B，fcast -320B）🟡\n- 11:00PM HKT｜Michigan Consumer Sentiment Final Dec（prev 51.5，fcast 55.7）🟡\n- 03:00AM HKT｜Baker Hughes Gas Rig Count 🟡\n- 今日無 HIGH 事件，屬 quiet session。真正數據風暴喺 Dec 23。\n\n## Sector Watch\n- Momentum：半導體／科技（減壓反彈）＋國防（結構性軍購）＋能源（地緣溢價）\n- Risk：AI 反彈動能已降溫（futures 轉跌、MU/NKE 業績後走弱）——反彈質量存疑\n- Rotation signal：資金由 AI 主線轉向兩個較落後主題：歐亞國防 + 能源地緣溢價\n\n## Pre-market 機會（News Curator consolidate）\n- 🎯 DEFENSE（LMT/NOC/RTX）：日本 $410B + 德國 €20-22B 軍購，多源確認結構性升溫。今日部署：跟蹤 LMT/RTX 開盤強度，若指數回落而國防相對強，確認 rotation。\n- 👀 OIL（XOM/CVX）：Brent 逼近 $90 但本週已 +5%，追高風險。等回調先部署。\n- 👀 AVGO/NVDA：custom silicon 論述，AVGO 長期贏家；NVDA 7.3x forward PE 已反映大量悲觀，但反彈係 downtrend 內 bounce。\n- 👀 CYBERSECURITY（CRWD/PANW/FTNT）：AI 攻擊激增，網絡保險理賠創新高。\n- 👀 LNG：歐盟 1月1日切斷俄羅斯 LNG。\n\n## 未來一個月業績重點\n業績季已完，本周僅 1 間 notable：BHP（Tue Dec 22，$178B）。MU/NKE 已於 Dec 17 出業績並下跌。聖誕周極度淡靜，冇乜 earnings catalyst——焦點全喺 Dec 23 嘅 macro 數據 dump。\n\n## Agenda\n- Dec 18（今）：quiet session，僅 MED 數據\n- Dec 22（二）：BHP 業績\n- Dec 23（三）：數據風暴——Core PCE MoM、Personal Spending/Income、GDP Final、Durable Goods（全部 HIGH，09:30PM HKT）+ quad witching\n- Dec 25（五）：聖誕休市\n- 關鍵位：SPY 支持 $704（今朝 low）／$696（prev close），阻力 $719（今日 high）／50 日均線 $744\n\n## My Take\n市場 bias：短期 risk-on，但反彈脆弱。Dec 17 嘅 +3.3% 係 Lutnick 聽證會「無新增制裁」嘅減壓反彈，唔係基本面改善。NVDA 醜聞遠未了結（集體訴訟、內閣分歧、custom silicon 蠶食），+11.75% 只係 downtrend 內嘅 bounce——股價仲低於 10 月高位 42%、低於 50 日均線。今日最緊要睇實：(1) NVDA 能否企穩 $138 並守住反彈，定係回吐；(2) MU/NKE 業績後走弱會否擴散成科技回調；(3) 國防／能源係咪真正接力（rotation 定係一日遊）。Dec 23 Core PCE 係聖誕前最後一個真 catalyst，如果 PCE 高過預期，呢波反彈隨時被潑冷水。",
+      "risks": [
+        "NVDA 反彈係 downtrend 內 bounce，仍低於 10 月高位 42%，class action 待決",
+        "Dec 23 Core PCE 數據 dump + quad witching 波動",
+        "AI 反彈動能已降溫，futures 轉跌"
+      ],
+      "my_take": "短期 risk-on 但脆弱：Dec 17 +3.3% 係 Lutnick 聽證會減壓反彈，唔係基本面改善。NVDA 醜聞未了（集體訴訟＋custom silicon 蠶食），+11.75% 係 downtrend 內 bounce。今日睇實 NVDA 能否企穩、MU/NKE 弱勢會否擴散、國防能源係咪真 rotation。Dec 23 Core PCE 係聖誕前最後真 catalyst。"
     }
   ],
   "news_curator": [
