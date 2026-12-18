@@ -6699,6 +6699,69 @@
         "VIX 25 高企，反彈質素存疑"
       ],
       "my_take": "加息後消化期，market bias 中性偏謹慎。今日係「半導體裁判日」— MU 業績 + Lutnick 聽證會兩大二元事件決定 AI 反彈真偽。最乾淨嘅 fresh catalyst 係油（Hormuz $78），但係 momentum 唔係 thesis。最大風險係 NVDA 聽證會前嘅 complacency（逆市 +3.4%）。防守輪動（healthcare/REITs/utilities）會持續。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-18",
+      "time": "08:04 HKT",
+      "status": "success",
+      "market_direction": "風險偏好回歸 — AI 樂觀情緒回歸，Nasdaq 收復數週失地，NVDA +11.75%，晶片股進入新牛市",
+      "headlines": [
+        "[RECENT] ACTION NVDA — Lutnick 聽證會無新增出口管制，AI 樂觀回歸 +11.75%",
+        "[NEW] WATCH MU — 業績 beat + 營收增4倍，但出口管制/中國憂慮令股價逆市回落",
+        "[NEW] ACTION NVO — FDA 批准 Glemway，Novo 反擊戰",
+        "[NEW] WATCH NKE — 業績 miss，全線市場銷售下跌",
+        "[NEW] ACTION NFLX — 2030/2034 世界盃獨家串流",
+        "[NEW] WATCH TSLA — Cybercab 德州車禍"
+      ],
+      "opportunities": [
+        "NVDA: Lutnick 聽證會無新增出口管制，+11.75% 收 $137.77，AI 樂觀情緒回歸",
+        "MU: 業績 beat 但逆市回落，出口管制/中國憂慮蓋過 record earnings",
+        "NVO: FDA 批准 Glemway，Novo 由低位反擊 LLY 競爭",
+        "NFLX: FIFA 世界盃 2030/2034 獨家，sports streaming 長期佈局",
+        "半導體: 晶片股進入新牛市，Nasdaq 收復 AI 失地"
+      ],
+      "analysis": "Dec 17 美股係數週大跌後嘅強勁 risk-on 日。FT 形容「Nasdaq soars as traders pivot back into AI stocks」。核心催化劑係 Lutnick 參院聽證會冇推出新出口管制，NVDA 單日 +11.75%。但 MU 嘅 beat-and-drop 提醒市場：出口管制 + 中國需求 + 記憶體週期見頂憂慮並未消除。晶片股「進入新牛市」嘅說法要審慎 — 一係真轉勢，一係超跌反彈。",
+      "risks": [
+        "MU 逆市回落 — 記憶體/出口管制憂慮未消，或預示半導體反彈係死貓彈",
+        "NVDA +11.75% 單日已消化大量利好，追高風險高",
+        "TSLA Cybercab 車禍 — robotaxi 安全/監管風險"
+      ],
+      "my_take": "今日最大故事唔係任何單一催化劑，而係市場情緒嘅 pivot：數週 AI 拋售後，traders 重新轉入 AI。Lutnick 聽證會冇新出口管制 = 最壞情況暫時解除。但我會保持警惕 — MU 逆市回落係一個 warning，出口管制 + 中國需求嘅 fundamental 憂慮未解決。NVDA +11.75% 係 relief rally 定係 trend reversal，要睇未來幾日成交量同 follow-through。半導體「新牛市」若確認，會係 2027 開年最值得跟嘅主題。",
+      "key_takeaways": [
+        "AI 樂觀回歸：Nasdaq 收復數週失地，NVDA +11.75%",
+        "Lutnick 聽證會無新出口管制 = 最壞情況解除",
+        "MU beat-and-drop 係警號：fundamental 憂慮未消",
+        "晶片股進入新牛市 — 係轉勢定反彈待確認"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-18",
+      "time": "08:33 HKT",
+      "status": "success",
+      "market_direction": "強勁風險偏好回歸（AI relief rally，VIX -14%）",
+      "headlines": [
+        "NVDA +11.75%：Lutnick 聽證會無新增出口管制，AI 樂觀回歸",
+        "MU 業績 beat、營收增4倍，post-earnings slump 被 relief rally 反轉收 +7.24%",
+        "NKE 業績 miss，全線市場銷售下跌",
+        "NVO：FDA 批准下一代減肥針 Glemway",
+        "TSLA：Cybercab 德州車禍 + Musk $500M 晶片挪用訴訟",
+        "伊朗單日襲擊最多油輪，油價 +4%"
+      ],
+      "opportunities": [
+        "NVDA/SMH: 半導體「新牛市」確認與否 — 睇 follow-through 成交量",
+        "MU: 出口管制 overhang 若清除，HBM/記憶體有 re-rate 空間",
+        "NVO: Glemway 反擊戰，但要睇 LLY 回應"
+      ],
+      "analysis": "🌅 Evening Review — 12月18日（美股12月17日收市）\n\n## 📰 今日重點頭條（Raw Headlines）\n\n1. **[NVDA] Lutnick 參院聽證會** — 拒絕為 Nvidia 晶片走私中國擔責，無新增出口管制（BBC/ABC）→ 今日最大 catalyst\n2. **[MU] Micron 業績 beat、營收增4倍** — 但 initial 反應受出口管制/中國憂慮拖累（CNBC）\n3. **[NKE] Nike 業績 miss** — 全線關鍵市場銷售下跌，turnaround 停滯（CNBC）\n4. **[NVO] FDA 批准 Novo 下一代減肥針 Glemway**（STAT）\n5. **[TSLA] Cybercab 德州車禍 + 股東指控 Musk 挪用 $500M Nvidia 晶片去 X/xAI**\n6. **[NFLX] FIFA 確認 2030/2034 世界盃獨家串流**\n7. **[能源] 伊朗單日襲擊最多油輪，油價 +4%**（Investing）\n8. **[政策] 眾院通過中國車禁令，送交 Trump**\n\n## 📊 Market Recap\n\n強勁風險偏好回歸日，三大指數全線大升：\n- **SPY 719.14 +3.30%**\n- **QQQ 667.39 +4.45%**（Nasdaq 收復數週 AI 失地）\n- **DIA 490.23 +2.25%**\n- **VIX 20.38 -14.26%**（由 ~25.4 急挫至 20.4，risk-off 快速瓦解）\n\nBreadth 極度健康：全部 sector ETF 收綠。半導體 **+8.33%** 領先，能源 +2.62%、生科 +2.57%、羅素2000 +2.47% 緊隨。防守板塊（醫療 +0.83%、必需消費 +0.34%）明顯 lagging — 係典型 risk-on 輪動，唔係 passive beta。\n\n## 🔥 Notable Movers\n\n- **NVDA +11.75%（$137.77）** — Lutnick 聽證會無新增出口管制，AI 樂觀回歸\n- **SMH +8.33%**（半導體 ETF）— 晶片股全線進入「新牛市」\n- **MU +7.24%（$859.81）** — 業績 beat + relief rally（見 post-mortem）\n- **TSLA +3.43%（$376.03）** — Cybercab 車禍 + Musk 訴訟逆風下照升，risk-on tape 托起\n- **NVO +1.51% / NKE +1.25% / NFLX +1.48%** — 各自有 news 但動能偏弱\n\n## 📰 News That Mattered\n\n今日最大故事唔係任何單一催化劑，而係**市場情緒 pivot**：數週 AI 拋售後，Lutnick 聽證會「無新增出口管制」= 最壞情況暫時解除，traders 全面重投 AI。\n\n**Post-mortem — Morning Scan thesis 今日被打臉：** 尋日開市掃瞄 flag 咗「NVDA 聽證會爆出口管制升級 → 半導體突襲式下行」做 #1 黑天鵝，結果係**相反**：聽證會無新管制 → 半導體 +8%。「半導體裁判日」以 bullish 收場，謹慎 thesis 方向性錯咗一日。\n\n**Post-mortem — NC #2 嘅 MU call 有誤：** NC 將 MU 標記為「逆市回落」（WATCH），但最終收盤 MU **+7.24%**，跑贏 SPY（+3.30%）。實際係：MU 業績後 initial 反應確實 weak（post-earnings slump、期貨一度下滑），但 Lutnick relief 將成個半導體 complex 連 MU 一齊托起 — MU 開盤即 gap up +1.9%，一路升到收市（30min bar 由 $816 爬到 $862）。NC 錨定咗 post-earnings 頭條，冇跟進最終收盤，方向判斷錯咗。**呢個係 self-correction 點：危機/利空頭條必須 cross-check 最終收盤，唔好淨係跟 initial reaction。**\n\n## 🎯 Opportunities Carry Forward\n\n1. **半導體「新牛市」確認與否** — 2027 開年最值得跟嘅主題。NVDA +11.75% 係 relief rally 定 trend reversal，睇未來幾日成交量 + follow-through。SMH 若企穩 $468 上方，晶片股 re-rating 有排走。\n2. **MU 估值 re-rate** — 若出口管制 overhang 真係清除，MU 嘅 HBM/記憶體需求 story 有 re-rate 空間。但中國需求 fundamental 憂慮未解決，係最大變數。\n3. **NVO Glemway** — Novo 反擊戰開打，但要睇 LLY 點回應。NVO 仲喺 $40 熊市區，單一 approval 唔足以翻轉，除非 Glemway 數據真係碾壓 tirzepatide。\n4. **防守→成長輪動** — 若 risk-on 持續，今日 lag 嘅 healthcare/staples 會繼續被抽走資金，資金會流入今日領先嘅半導體/成長。\n\n## ⚠️ Risks / Watchlist\n\n- **今晚（12/18）四巫日** — 期權/期貨到期，成交量放大 + pinning 風險。今日 +3-4% 嘅 move 喺 witching 日尤其要審視質素，唔好 high 追。\n- **今晚 macro 平淡** — 得 MED events（Current Account 9:30PM、Michigan Sentiment Final 11:00PM、Baker Hughes 3:00AM），無 HIGH。真正考驗喺下週。\n- **12/23 Core PCE（9:30PM HKT）** — Fed 最重視嘅通脹指標，加息後第一個驗證。若偏熱，今日呢波 relief rally 會快速瓦解。同日仲有 GDP final、Durable Goods、Personal Income/Spending 一堆 HIGH。\n- **伊朗油輪襲擊升級** — 油價 +4%，若持續推高能源通脹，直接衝擊 12/23 Core PCE 預期。\n- **NKE turnaround 結構性停滯** — 業績 miss 唔係一日 noise，係全線市場銷售下跌。\n\n## 💡 My Take\n\n今日係 **AI 情緒 pivot**：Lutnick 聽證會無新增出口管制，令數週 AI 拋售後嘅最壞情況暫時解除，SPY +3.3%、半導體 +8.3%、VIX -14%。但呢個係「單一催化劑嘅 relief rally」，唔係基本面翻轉 — 真正審判日係 12/23 Core PCE。\n\n**明日 bias：中性偏謹慎** — 四巫日 + macro 平淡，傾向 consolidation 消化今日 +3-4% 嘅 move，唔會喺 witching 收市前追高 relief rally。核心問題：NVDA +11.75% 係起點定係終點？答案要等 Dec 23 通脹數據先揭曉。",
+      "risks": [
+        "今晚四巫日 — 期權到期 pinning，今日 +3-4% move 質素要審視",
+        "12/23 Core PCE — Fed 加息後第一個通脹驗證，若偏熱 relief rally 瓦解",
+        "伊朗油輪襲擊升級推高能源通脹",
+        "NKE turnaround 結構性停滯"
+      ],
+      "my_take": "AI 情緒 pivot：Lutnick 聽證會無新增出口管制，令數週 AI 拋售後嘅最壞情況暫時解除，SPY +3.3%、半導體 +8.3%、VIX -14%。但呢個係單一催化劑嘅 relief rally，唔係基本面翻轉 — 真正審判日係 12/23 Core PCE。明日 bias 中性偏謹慎，唔會喺四巫日追高。"
     }
   ],
   "news_curator": [
