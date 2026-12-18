@@ -1,4 +1,82 @@
 {
-  "decisions": [],
-  "last_synced": "2026-12-12T12:11:56.152031+08:00"
+  "decisions": [
+    {
+      "ticker": "NFLX",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "FIFA 確認 2030/2034 世界盃由 Netflix 獨家串流 —— 一個同 AI/Fed 完全無關嘅多年度 subscriber + 廣告雙引擎催化。喺成個星期 AI 反彈、鷹派 Fed 主導嘅市況下，NFLX 提供一個 clean、uncorrelated 嘅 alpha source。市場反應僅 +1.48% 反映催化遠未 fully priced：獨家世界盃係 Netflix 由「串流平台」轉型「全球體育內容龍頭」嘅結構性一步，長期 user growth + 廣告變現 + 定價權三者同時受惠。",
+      "source": "🎯 機會"
+    },
+    {
+      "ticker": "XOM",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "伊朗油輪襲擊蔓延至霍爾木茲以外，Brent 逼近 $90（本週 +5%），油價數週跌勢後終於 reprice 地緣溢價。但兩面都強：地緣 supply 風險溢價 vs 結構性 supply glut（OPEC 中東回復戰前產量 + Rystad 2027 過剩預測 + contango 拖累）。呢個係快起快落嘅 momentum trade，唔係長線 thesis —— 追高係逆風，等回調確認地緣持續（真封鎖）先部署。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "ORCL",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "AI「quality rotation」嘅核心：雲端 revenue +80%、AI revenue +146% 係真金白銀，Cramer 亦指 Wall Street 對 Oracle 太悲觀。但 backlog $664B→$638B 下滑係警號 —— 市場質疑 AI infra 需求嘅可持續性。呢個係「有業績兌現嘅 AI 贏家」vs「AI capex 融資鏈憂慮」嘅拉鋸，相對強度係資金揀「乾淨贏家」嘅實證，但估值受鷹派 Fed multiple 收縮壓制。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "NVO",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "FDA 批准下一代減肥針 Glemway，Novo 反擊戰開打 —— 對抗 LLY tirzepatide 嘅護城河。但 NVO 仲喺 $40 熊市區，單一 approval 唔足以翻轉，除非 Glemway 數據真係碾壓 tirzepatide（LLY 頭對頭 retatrutide 亦喺管線）。兩面：減肥藥賽道係少數有確定性 growth + M&A 溢價嘅領域（AZN $11.2B 收購 Rhythm 加碼），但 NVO 需要證明 Glemway 唔係 me-too 先有 re-rate 空間。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "NKE",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "業績 miss：全線關鍵市場銷售下跌，turnaround 停滯 —— 呢個唔係一日 noise，係結構性品牌力下滑（中國市場 appeal 流失 + 全線 demand 弱）。喺鷹派 Fed + 消費韌性受質疑嘅環境下，消費板塊嘅結構性弱者會被持續沽。NKE 需要證明 DTC 轉型見效 + 中國復甦先有 catalyst，短期冇。",
+      "source": "⚠️ 風險"
+    },
+    {
+      "ticker": "MU",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "12/17 業績出爐：營收增 4 倍、業績 beat，但 guidance 令市場失望，股價業績後逆市回落（拖累 Nasdaq 期貨）。Apple $8.5B 記憶體大單曾 front-run +7.9%，但出口管制/中國需求嘅 fundamental 憂慮未解決 —— 記憶體上行週期 intact，市場「唔信」。呢個係 AI 需求證據 vs 中國管制嘅正面交鋒，記憶體係 AI capex 最實質嘅基本面 proxy，等 HBM guidance 被市場消化先判斷。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "CRWV",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "CoreWeave 由高位跌逾 70%，媒體直問「AI boom 靠 CoreWeave 支撐，如果佢冧咗點算？」—— 呢個係 AI 融資鏈裂痕嘅第一手實證：Nscale 擱置 $45B 數據中心 + Anthropic 夥伴高息發債 + Fed 點名「AI 基建債務」為金融穩定風險。若 hyperscaler/neocloud 融資鏈斷裂，高槓桿 AI 算力供應商（CRWV 為首）首當其衝，冇 near-term catalyst。",
+      "source": "⚠️ 風險"
+    },
+    {
+      "ticker": "MSTR",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "BTC 跌穿 $44K，量子簽名遷移恐慌 + 5% 無風險美債收益直接抽走 crypto 需求。mNAV 跌破 1 令「發股買 BTC」accretion 引擎反轉成稀釋，Peter Schiff 更直言 MSTR 喺 BTC 低於 $20K 時無法存活。槓桿倉位若 BTC 再跌會觸發強制平倉形成負反饋，冇 near-term catalyst，只有 hidden tail risk。上週已 flag，本週 BTC 續跌破位再證。",
+      "source": "⚠️ 風險"
+    },
+    {
+      "ticker": "NVDA",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "本週最大二元賭注，risk 端仍主導但短線轉為 relief。Lutnick 聽證會「無新增出口管制」觸發 +11.75% 最大單日升幅（SPY +3.3%、SMH +8.3%），但股價仍低於 10 月高位 42%、低於 50 日均線。醜聞遠未了結：兩間律所集體訴訟（deadline Jan 8）、grand jury 傳票、custom silicon 蠶食護城河。呢個反彈係 borrow 咗嘅時間，唔係趨勢反轉 —— 唔接刀追高，等 Dec 23 Core PCE + 成交量 follow-through 確認係 bounce 定 reversal。",
+      "source": "📡 值得關注"
+    },
+    {
+      "ticker": "LMT",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "歐亞國防再武裝係今週最乾淨嘅結構性主題：日本軍費創紀錄 $410B + 德國 €20-22B 軍購，多源確認、政策驅動、同 AI/Fed 完全脫鈎。LMT 靠 F-35 獨家 + 機密許可 + backlog 新高做護城河，喺 risk-off 環境下係「防守 + 催化」雙重屬性。注意：呢個催化係外國（日/德）採購，結構上獨立於美國眾院國防法案拉鋸 —— 即使美國 funding 有噪音，歐亞 rearmament 嘅多年度 spending cycle 照行。",
+      "source": "🎯 機會"
+    },
+    {
+      "ticker": "AVGO",
+      "status": "deep_dive",
+      "updated_at": "2026-12-18",
+      "reasoning": "custom silicon 論述今週由「猜測」變「確認」：Hock Tan 公開承認自訂 AI 晶片正快速蠶食 GPU 份額 —— 即係 NVDA 喺醜聞 + 出口管制之外，仲要面對結構性份額流失。AVGO 係最直接受惠者：有真金白銀業績、相對強度跑贏（NVDA 崩時 AVGO 逆市企穩）。呢個唔係 trade NVDA 反彈，係 trade AI 硬件「份額轉移」：資金由「賣鏟」龍頭轉去 custom silicon 嘅乾淨贏家。",
+      "source": "🎯 機會"
+    }
+  ],
+  "last_synced": "2026-12-19T06:04:14.587464+08:00"
 }
