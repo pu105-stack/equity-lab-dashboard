@@ -6818,6 +6818,65 @@
         "能源地緣溢價: XOM",
         "風險源: MSTR, NKE, CRWV"
       ]
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-25",
+      "time": "08:03 HKT",
+      "status": "success",
+      "market_direction": "聖誕假期前市況混雜：中美貿易停火延長6個月係利多，但PCE核心通脹3.4%三年新高推高Fed加息預期，加上AI晶片出口管制Trump承諾簽署，科技/半導體短期偏壓。",
+      "headlines": [
+        "[RECENT] ACTION: AI晶片出口管制 Trump承諾簽署 — 記憶體相對受惠",
+        "[RECENT] ACTION: MU — AI Memory短缺加劇 最平AI chip",
+        "[RECENT] WATCH: 中美貿易停火延長6個月",
+        "[RECENT] WATCH: PCE核心通脹3.4%三年新高 Fed加息預期升溫",
+        "[RECENT] WATCH: GLD — 金價重返$3,600 美元回落"
+      ],
+      "opportunities": [
+        "MU: AI memory短缺加劇 + 晶片法案豁免記憶體 = 相對贏家",
+        "NVDA/AMD/AVGO: 出口管制壓力 vs SpaceX $250B AI開支 tailwind",
+        "GLD: 通脹避險 + 美元回落, 但hawkish Fed係headwind"
+      ],
+      "analysis": "今日最大主題係AI晶片出口管制。Trump由「暗示否決」轉為「承諾簽署」，係24小時內嘅實質發展。關鍵trade：記憶體(MU)相對受惠（法案針對GPU/加速器，唔係記憶體），NVDA/AMD直接曝險。另一主線係宏觀：PCE核心3.4%三年新高推高加息預期，但中美貿易停火延長6個月係counterweight。油價回吐戰爭溢價，黃金受惠美元回落。",
+      "risks": [
+        "NVDA證券集體訴訟(lead plaintiff deadline 1/8)",
+        "SMCI中國晶片走私後門 — 新法案執法風險",
+        "核心通脹持續走高 → Fed可能真係加息而非減息"
+      ],
+      "my_take": "市場喺兩股相反力量之間拉鋸：貿易停火(利多) vs 通脹/加息預期(利空)。半導體內部有明顯分化——記憶體(MU)係相對贏家，GPU曝險。等晶片法案細節出嚟，MU vs NVDA嘅pair trade係最清晰嘅機會。",
+      "key_takeaways": [
+        "AI晶片出口管制: Trump由暗示否決轉為承諾簽署 (24h實質發展)",
+        "記憶體(MU)相對受惠, GPU(NVDA/AMD)曝險",
+        "PCE核心3.4%三年新高 → Fed加息預期係主要headwind",
+        "中美貿易停火延長6個月 (利多)",
+        "油價回吐戰爭溢價 (伊朗/油輪事件已反映)"
+      ]
+    },
+    {
+      "pipeline": "美股收市回顧",
+      "date": "2026-12-25",
+      "time": "08:33 HKT",
+      "status": "success",
+      "market_direction": "聖誕前夕risk-on（貿易停火延長），但半導體因出口管制逆市下跌",
+      "headlines": [
+        "中美貿易停火延長至7月",
+        "Trump承諾簽署AI晶片出口管制法案",
+        "PCE核心通脹3.4%三年新高（鷹派）"
+      ],
+      "opportunities": [
+        "MU vs NVDA: 記憶體豁免 vs GPU曝險 pair trade（等法案全文）",
+        "XLF: 加息預期利好銀行NIM",
+        "XLE: 能源續強，油價企穩",
+        "GLD: 美元回落+通脹對沖"
+      ],
+      "analysis": "# 美股收市回顧 — 12月25日（檢討 12/24 聖誕前夕半日市）\n\n## 📰 今日重點頭條（Raw Headlines）\n**排序 = 市場影響力。✅ = News Curator 已捕捉；❌ = raw news 先見到**\n\n1. **中美貿易停火延長至7月**（NYTimes，12-24）— 今日反彈嘅主引擎。✅\n2. **Trump 會簽署 AI 晶片出口管制法案**（NBC/FT/CBS，12-24）— 半導體逆市下跌嘅元兇。✅\n3. **PCE 核心通脹 3.4% 三年新高 → Fed 加息預期升溫**（NC 收錄）— 被市場忽略嘅鷹派炸彈。✅\n4. **Wall Street ends higher on Christmas Eve on trade optimism, megacap gains**（Investing，12-24）— 確認半日市升勢。✅\n5. **Dollar eases as China trade truce lifts yuan**（Investing，12-24）— 美元回落，人民幣反彈。✅\n6. **Gold rises as dollar retreats**（Investing，12-24）— 金價受惠美元走弱。✅\n7. **烏克蘭前線聖誕停火開始**（BBC，12-24）— 地緣 de-escalation，但係「uneasy calm」。❌ NC 漏咗\n8. **UAE「間諜酋長」放棄 Trump 家族加密銀行 49% 股權**（CNBC，12-24）— 加密銀行變數。❌ NC 漏咗\n9. **AAPL held 342.43 by 17 cents, finished near the high**（TradingView，12-24）— megacap 強勢。❌ NC 漏咗\n\n## 1. 📊 Market Recap\n聖誕前夕半日市係一個「broad risk-on」嘅交易日，但內部分化明顯：\n\n| 指數 | 收市 | 日變幅 |\n|---|---|---|\n| DOW (DIA) | 504.53 | **+0.87%** 🥇 |\n| SPY | 740.23 | +0.79% |\n| QQQ | 680.84 | +0.53% |\n| IWM (中小) | 268.07 | +0.49% |\n\n**Sector 分化：**\n- 🟢 贏家：**XLF 金融 +1.04%**、**XLE 能源 +0.88%**、XLK 科技 +0.45%\n- 🔴 輸家：**SMH 半導體 -0.67%**（出口管制 overhang）\n\n**Breadth / Volume：** 半日市低成交量（SPY 僅 28M vs 正常 40-50M）。**VIX 跌至 14.82（-5.5%）** — 市場異常平靜，甚至算 complacent。\n\n**一句總結：** 指數靠貿易停火推升，但資金明顯由半導體流出，轉向金融/能源/藍籌。\n\n## 2. 🔥 Notable Movers\n- **MU -1.41%** — 最值得留意。NC 今日先 call 佢做「記憶體相對贏家」，但 tape 完全冇確認：MU 喺 risk-on 日跑輸成個半導體板塊（SMH -0.67%），而且自 12/18 高位 806 一路滑到 760。**呢個係 thesis，未係 trade。**\n- **NVDA +0.72%** — GPU 反而頂住，megacap 有承接。同 MU 嘅走勢背離，正正係 NC 提嘅 pair trade 核心。\n- **XLF +1.04%** — 加息預期升溫直接利好銀行 NIM，金融係最受惠嘅板塊。\n- **XLE +0.88%** — 油價企穩，能源悄悄領跑。\n- **GLD +0.34%** — 美元回落 + 通脹對沖，金價重上高位但動能溫和。\n- **BTC ~$49.1K** — 逼近 $50K 但受阻（NC 判斷正確）。\n\n## 3. 📰 News That Mattered\n**今日 confirmed catalysts：**\n1. **中美貿易停火延長至7月** — 今次反彈嘅根本原因。移除咗近月最尾一個關稅風險。\n2. **Trump 承諾簽署 AI 晶片出口管制法案** — 半導體嘅結構性利空。Trump 話「有保留但會簽」。\n3. **PCE 核心通脹 3.4%（三年新高）** — 鷹派信號，但半日市流動性低，市場直接無視。\n4. **烏克蘭聖誕停火** — 暫時性，未必持久。\n\n**News Curator calls 檢討：**\n- ✅ 中美停火延長6個月 — 中，仲帶動成個大盤\n- ✅ AI 晶片出口管制 — 中，SMH -0.67%\n- ✅ BTC $50K 受阻 — 中，$49.1K 未突破\n- ⚠️ MU「記憶體相對贏家」— **未中**。MU 反而跑輸板塊。等晶片法案細節出嚟先算。\n- ⚠️ PCE 3.4% 加息預期 — 中咗 headline，但市場當日未反應，要等流動性返嚟先見真章\n\n## 4. 🎯 Opportunities Carry Forward\n1. **MU vs NVDA pair trade（最重要）** — 如果出口管制法案確認「記憶體豁免、GPU 受限」，MU 應該 re-rate vs NVDA。但 MU 嘅 tape 未確認，星期一反應係關鍵。**做法：唔好急，等法案全文出嚟先落注。**\n2. **金融（XLF）** — 加息預期升溫嘅直接贏家。如果 PCE 鷹派信號持續，銀行 NIM 擴張邏輯最硬。\n3. **能源（XLE）** — 油價企穩 + 板塊領跑，值得 follow-through。\n4. **Gold（GLD）** — 美元回落 + 通脹對沖，金價有結構性支持。\n\n## 5. ⚠️ Risks / Watchlist\n- **出口管制法案細節 + 中國反制** — 星期一最大變數。如果中國報復，今日嘅貿易停火樂觀情緒會即時逆轉。\n- **PCE 3.4% 鷹派通脹** — 今日被無視，但呢個係三年新高。等流動性返嚟，呢個 bomb 會炸出嚟。\n- **假期低流動性** — 下星期仍然係 holiday week，薄盤容易放大波動。\n- **烏克蘭停火脆弱** — 臨時停火，隨時可以翻車。\n\n## 6. 💡 My Take\n聖誕前夕嘅升市係「貿易停火樂觀」驅動，但被「出口管制 + PCE 鷹派」兩股逆風夾住。表面 risk-on，實際係資金由半導體逃去金融/能源嘅結構性 rotation。\n\n**最重要 takeaway：** 半導體內部嘅分化（記憶體 vs GPU）係下星期最清晰嘅 alpha 來源，但 MU 嘅 tape 未確認，唔好追。\n\n**Tomorrow bias（星期一）：** 指數中性偏多（貿易停火支持），但半導體結構性偏空（出口管制未落地）。等我哋星期一睇出口管制法案全文 + 中國反應，先決定 MU vs NVDA 呢個 pair trade 係咪成立。",
+      "risks": [
+        "出口管制細節 + 中國反制",
+        "PCE 3.4%鷹派通脹被市場忽略",
+        "假期低流動性放大波動",
+        "烏克蘭停火脆弱"
+      ],
+      "my_take": "貿易停火延長至7月係今次反彈主因，但PCE核心3.4%三年新高係被市場忽略嘅鷹派炸彈。半導體內部分化係最清晰信號——MU記憶體 vs NVDA GPU嘅pair trade未確認，等晶片法案細節出嚟先落注。"
     }
   ],
   "news_curator": [
