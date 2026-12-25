@@ -6820,39 +6820,6 @@
       ]
     },
     {
-      "pipeline": "新聞分析-NewsCurator",
-      "date": "2026-12-25",
-      "time": "08:03 HKT",
-      "status": "success",
-      "market_direction": "聖誕假期前市況混雜：中美貿易停火延長6個月係利多，但PCE核心通脹3.4%三年新高推高Fed加息預期，加上AI晶片出口管制Trump承諾簽署，科技/半導體短期偏壓。",
-      "headlines": [
-        "[RECENT] ACTION: AI晶片出口管制 Trump承諾簽署 — 記憶體相對受惠",
-        "[RECENT] ACTION: MU — AI Memory短缺加劇 最平AI chip",
-        "[RECENT] WATCH: 中美貿易停火延長6個月",
-        "[RECENT] WATCH: PCE核心通脹3.4%三年新高 Fed加息預期升溫",
-        "[RECENT] WATCH: GLD — 金價重返$3,600 美元回落"
-      ],
-      "opportunities": [
-        "MU: AI memory短缺加劇 + 晶片法案豁免記憶體 = 相對贏家",
-        "NVDA/AMD/AVGO: 出口管制壓力 vs SpaceX $250B AI開支 tailwind",
-        "GLD: 通脹避險 + 美元回落, 但hawkish Fed係headwind"
-      ],
-      "analysis": "今日最大主題係AI晶片出口管制。Trump由「暗示否決」轉為「承諾簽署」，係24小時內嘅實質發展。關鍵trade：記憶體(MU)相對受惠（法案針對GPU/加速器，唔係記憶體），NVDA/AMD直接曝險。另一主線係宏觀：PCE核心3.4%三年新高推高加息預期，但中美貿易停火延長6個月係counterweight。油價回吐戰爭溢價，黃金受惠美元回落。",
-      "risks": [
-        "NVDA證券集體訴訟(lead plaintiff deadline 1/8)",
-        "SMCI中國晶片走私後門 — 新法案執法風險",
-        "核心通脹持續走高 → Fed可能真係加息而非減息"
-      ],
-      "my_take": "市場喺兩股相反力量之間拉鋸：貿易停火(利多) vs 通脹/加息預期(利空)。半導體內部有明顯分化——記憶體(MU)係相對贏家，GPU曝險。等晶片法案細節出嚟，MU vs NVDA嘅pair trade係最清晰嘅機會。",
-      "key_takeaways": [
-        "AI晶片出口管制: Trump由暗示否決轉為承諾簽署 (24h實質發展)",
-        "記憶體(MU)相對受惠, GPU(NVDA/AMD)曝險",
-        "PCE核心3.4%三年新高 → Fed加息預期係主要headwind",
-        "中美貿易停火延長6個月 (利多)",
-        "油價回吐戰爭溢價 (伊朗/油輪事件已反映)"
-      ]
-    },
-    {
       "pipeline": "美股收市回顧",
       "date": "2026-12-25",
       "time": "08:33 HKT",
@@ -6877,6 +6844,69 @@
         "烏克蘭停火脆弱"
       ],
       "my_take": "貿易停火延長至7月係今次反彈主因，但PCE核心3.4%三年新高係被市場忽略嘅鷹派炸彈。半導體內部分化係最清晰信號——MU記憶體 vs NVDA GPU嘅pair trade未確認，等晶片法案細節出嚟先落注。"
+    },
+    {
+      "pipeline": "新聞分析-NewsCurator",
+      "date": "2026-12-25",
+      "time": "20:05 HKT",
+      "status": "success",
+      "market_direction": "聖誕假期成交淡靜。焦點集中喺中美晶片管制升級 — 中國股市創兩個月最差一週，北京醞釀反制（稀土禁令），人行緊急維穩兼警告債市風險。避險資產（黃金守 $3,568、白銀跌64%後現沽壓耗盡跡象）技術位爭持。",
+      "headlines": [
+        "[NEW] 🎯 FXI/KWEB — 中國股市創兩個月最差一週（晶片管制打擊情緒）",
+        "[RECENT] 🎯 MP/USAR — 中國醞釀稀土出口禁令反制，稀土股反彈",
+        "[NEW] ⚠️ 人行維穩 + 警告債市風險 — 中國金融壓力信號",
+        "[NEW] 🎯 SLV — 白銀由高位跌64%，沽壓耗盡跡象",
+        "[NEW] 🎯 MRNA — 8日內第三個好消息，癌症疫苗工廠投產",
+        "[NEW] ⚠️ BTC-USD — 中國擬禁比特幣礦機生產/銷售/儲存",
+        "[NEW] ⚠️ 美國新屋銷售創四年最慢，Goldman 下調增長預測"
+      ],
+      "opportunities": [
+        "FXI/KWEB: 晶片管制打擊中國科技股情緒，反制（稀土）落實前係過渡期 — WATCH 等具體措施",
+        "MP/USAR: 稀土出口禁令係北京最有牙嘅反制工具，稀土股已反彈 — WATCH 等禁令確認",
+        "SLV: 白銀跌64%後現沽壓耗盡跡象，技術性底部候選 — WATCH 反彈確認",
+        "MRNA: 8日內三連勝（癌症疫苗），751% YTD 但估值已高 — WATCH 等回調"
+      ],
+      "analysis": "中美晶片管制升級嘅連鎖反應主導今日市場。中國股市創兩個月最差一週，人行緊急維穩並警告債市風險，反映北京感受到真壓力。反制焦點係稀土出口禁令，稀土股已開始反彈。避險資產方面，黃金守 $3,568 但受 Fed 鷹派壓制，白銀跌64%後現沽壓耗盡跡象。",
+      "risks": [
+        "中國反制升級 → 稀土/晶片供應鏈全面緊張，risk-off",
+        "中國債市/股市壓力外溢 → 全球 EM 風險情緒",
+        "高利率持續壓制美國房市（新屋銷售四年最慢）",
+        "北約東翼升溫（芬蘭擊落導彈）→ 地緣風險重估"
+      ],
+      "my_take": "今日係聖誕假期，成交淡靜，真正嘅 catalyst 只有一個：中美晶片管制升級嘅連鎖反應。朝早 NC 已經 cover 咗晶片法案簽署，今晚嘅新角度係【中國嘅反制 + 市場反應】—— 中國股市創兩個月最差一週，人行要出嚟維穩兼警告債市風險，呢個係北京感受到真壓力嘅信號。最有牙嘅反制工具係稀土出口禁令，稀土股（MP/USAR）已經開始反彈但仲未係恐慌級。另一個值得留意嘅係白銀跌咗 64% 之後出現沽壓耗盡跡象——呢個係 contrarian 嘅結構性買入候選，而唔係避險 trigger。宏觀上，Fed 加息預期（Warsh 鷹派）繼續壓住黃金同房市，新屋銷售四年最慢係高利率嘅直接後果。整體方向：中國 risk-off 短期主導，避險資產技術位爭持，等節後成交回復先有清晰方向。",
+      "key_takeaways": [
+        "中國股市創兩個月最差一週，人行維穩+警告債市風險 = 北京壓力信號",
+        "稀土出口禁令係北京最有牙反制，MP/USAR 已反彈待確認",
+        "白銀跌64%現沽壓耗盡跡象，contrarian 結構性買入候選",
+        "Fed 鷹派（Warsh）壓住黃金+房市，新屋銷售四年最慢"
+      ]
+    },
+    {
+      "pipeline": "開市掃瞄",
+      "date": "2026-12-25",
+      "time": "20:33 HKT",
+      "status": "success",
+      "market_direction": "Neutral — 聖誕休市，中國 risk-off 主導，等周一成交回復",
+      "headlines": [
+        "中美晶片管制升級，中國股市創兩個月最差一週，人行維穩+警告債市風險",
+        "中國醞釀稀土出口禁令反制，稀土股(MP/USAR)反彈",
+        "白銀由高位跌64%後出現沽壓耗盡跡象",
+        "俄烏聖誕停火持續但延長困難",
+        "VIX 14.82 極低，市場 complacent"
+      ],
+      "focus": [
+        "MP/USAR 稀土反制",
+        "SLV 白銀 contrarian",
+        "MRNA 癌症疫苗催化",
+        "MU AI Memory"
+      ],
+      "analysis": "聖誕節假期，美國市場休市。今日 Morning Scan 嘅本質係「假期 recap + 等周一成交回復」。\n\n【Fed Context】\n上次 FOMC 係 Dec 8-9（16 日前），無新 statement 需要 fetch。Fed 過去 7 日唯一 press release 係 Dec 21 宣布大型銀行額外資本要求維持 2026 水平至 2027 年底——非市場敏感。Kevin Warsh 鷹派 stance 無新 signal，但加息預期持續壓住黃金（GLD year high $509 → 現價 $332）同房市（新屋銷售四年最慢）。下次 FOMC 大概一月下旬，焦點係 dot plot 同會後 press conference。宏觀層面，呢啲利率 headwind 繼續係黃金同 rate-sensitive 板塊嘅長期壓力。\n\n【今日重點頭條】\n聖誕假期新聞 landscape 好薄，主要有：\n1. 中美晶片管制升級——中國股市創兩個月最差一週，人行緊急維穩兼警告債市風險（investing_com / bloomberg）\n2. 中國醞釀稀土出口禁令反制（News Curator ACTION 重點）\n3. 白銀由高位跌 64%，出現沽壓耗盡跡象（tradingview / SLV）\n4. 俄烏聖誕停火持續但延長困難（nbc / investing）\n5. 13 週貨幣供應增長 5.8%（seeking_alpha）\n6. BOJ 植田講話後 USDJPY order block 守住 161.57–161.95（tradingview）\n7. BTC 完成 50k 第一目標（tradingview）\n8. Fulgent Genetics 單日 +64%（investing_com）\n\n【隔夜市場】\n上一個交易日係 Dec 24 聖誕前夕半日市：SPY 收 $740、QQQ $681、DIA $505。VIX 14.82（-5.5%），低波動、市場 complacent。黃金守 $3,568 兩次，$3,678 阻力待破（GLD $332）。白銀 SLV $38.3，由 year high $110 跌 64% 後短期反彈 +1.2%。油價喺「失控通脹年」反而降溫（bloomberg）。\n\n【昨日爆升／暴跌榜（Dec 24 半日市）】\n全部係 penny / micro-cap，典型假期低成交量投機：爆升 SGLY +127%、CLRB +106%、XIFR +96%、WNW +82%、AXNX +81%；暴跌 RETO -94%、AXG -73%、NCI -52%、MIRA -39%；活躍 FBLG +58%、TEAD +70%、HCAI -25%。無 sector theme，純 event-driven + low float。呢啲 movers 喺假期成交淡靜下無跟進價值，唔建議追。\n\n【今日重點事件】\n宏觀日曆今日 0 個 US 經濟事件，未來 7 日 0 個 HIGH 事件——聖誕假期週無數據。唯一 macro 動態係中國 side：人行維穩 + 債市風險警告，非美元數據但主導 risk sentiment。\n\n【Sector Watch】\nMomentum：稀土（中國反制催化）、國防（日本破紀錄 $10B 駐軍分擔）、白銀（contrarian exhaustion）。Risk：中國股市（兩個月最差一週）、晶片供應鏈（管制升級）、黃金／房市（Warsh 鷹派加息壓制）。Rotation signal：中國 risk-off 短期主導，避險資產技術位爭持，但黃金白銀已分道揚鑣——金守、銀跌後反彈。\n\n【Pre-market Opportunities（周一部署）】\n• MP / USAR（稀土反制）：MP +3.7% 上 $41.56，成交 23M 顯著放量。中國若落實稀土出口禁令，呢個係最有牙嘅反制工具。周一跟 MP 突破 $42 前高。\n• SLV（白銀沽壓耗盡）：$38.3，由高位跌 64% 後現結構性 contrarian 買入候選，唔係避險 trigger。跟 $38 支撐。\n• MRNA（癌症疫苗）：8 日內第三個好消息、工廠投產，跟 catalyst 持續性。\n• MU（AI Memory 短缺）：短缺持續超預期係 tailwind，但晶片管制升級係 headwind，需兩面睇。\n\n【未來一個月業績重點】\n今週只有 BHP（Dec 29，$96B）一個 notable——資源股、受中國需求影響。下週起 Q4 業績季開鑼：Jan 12 BNY／DAL；Jan 14 JPM、WFC、C（tracked）；Jan 15 BAC、UNH；Jan 21 TSM、NFLX、MS、GS、BLK；Jan 22 PG、SLB。銀行業績係 Q4 季焦點——加息環境下 net interest income 同信貸質素係關鍵。TSM（Jan 21）直接受中美晶片管制影響，係半導體 sector 嘅信號事件。\n\n【Today's Agenda】\n今日美股休市，無 catalyst schedule，下一交易日 Monday Dec 28。周一要盯：中美晶片／稀土反制 headline、中國股市開盤、稀土股（MP/USAR）follow-through、白銀反彈持續性。SPY 支持 $736 / 阻力 $740（前收），假期成交下區間窄。",
+      "risks": [
+        "中國反制落實或推升假期後 volatility",
+        "Warsh 鷹派加息壓制黃金/房市",
+        "晶片管制升級打擊半導體供應鏈"
+      ],
+      "my_take": "中性偏防守。今日聖誕休市，真正方向要等周一成交回復。唯一活躍 catalyst 係中美晶片管制升級嘅連鎖反應——中國股市兩個月最差一週 + 人行維穩 = 北京感受到真壓力，稀土出口禁令係最有牙嘅反制。避險資產技術位爭持：黃金守 $3,568（Warsh 鷹派係長期 headwind），白銀跌 64% 後現沽壓耗盡，係 contrarian 結構性買入候選多過避險 trigger。VIX 14.82 極低、市場 complacent，呢個係最大隱憂——假期後如果中國反制落實，vol 好易彈。最值得跟嘅兩條線：稀土（MP/USAR）同白銀（SLV）。唔追 penny movers。"
     }
   ],
   "news_curator": [
