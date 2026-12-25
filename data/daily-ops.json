@@ -6907,6 +6907,39 @@
         "晶片管制升級打擊半導體供應鏈"
       ],
       "my_take": "中性偏防守。今日聖誕休市，真正方向要等周一成交回復。唯一活躍 catalyst 係中美晶片管制升級嘅連鎖反應——中國股市兩個月最差一週 + 人行維穩 = 北京感受到真壓力，稀土出口禁令係最有牙嘅反制。避險資產技術位爭持：黃金守 $3,568（Warsh 鷹派係長期 headwind），白銀跌 64% 後現沽壓耗盡，係 contrarian 結構性買入候選多過避險 trigger。VIX 14.82 極低、市場 complacent，呢個係最大隱憂——假期後如果中國反制落實，vol 好易彈。最值得跟嘅兩條線：稀土（MP/USAR）同白銀（SLV）。唔追 penny movers。"
+    },
+    {
+      "pipeline": "每週篩選",
+      "date": "2026-12-26",
+      "time": "06:03 HKT",
+      "status": "success",
+      "market_direction": "聖誕假期成交淡靜，中國 risk-off 主導：中美晶片管制升級 + 中國醞釀稀土反制 + 人行維穩。兩股逆風夾住 risk-on（貿易停火利多 vs PCE 3.4% 加息預期），資金由半導體逃去金融/能源/國防。",
+      "opportunities": [
+        "🎯 機會 MP: 中國醞釀稀土出口禁令反制，係北京對美國晶片管制最有牙嘅反制工具。MP 上週已 +3.7% 放量（23M），USAR 同步受惠。呢個係政策催化主導嘅純 bullish thesis：若禁令落實，稀土定價權即時重估；唯一變數係反制會唔會落實，但中美博弈升級嘅方向已經明確，MP 突破 $42 前高就係確認訊號。My view：放喺機會榜首，跟突破唔好急。",
+        "🎯 機會 LMT: 歐亞再武裝結構性 theme 延續，今週新催化係日本破紀錄 $10B 駐軍分擔 + 芬蘭擊落疑俄羅斯導彈（北約東翼升溫）。LMT 靠 F-35 獨家 + 機密許可 + $292B backlog（3.65x 年營收）做 wide moat，FCF 指引連續上調。呢個 theme 同 AI/Fed 完全脫鈎，喺 risk-off 環境下係「防守 + 催化」雙重屬性，係最乾淨嘅 uncorrelated alpha。",
+        "🎯 機會 SLV: 白銀由 year high $110 跌 64% 至 $38.3，出現沽壓耗盡跡象，係 contrarian 結構性買入候選，而唔係避險 trigger。同黃金分道揚鑣——金守、銀跌後反彈。呢個係超賣反彈嘅 bottom-fishing，跟 $38 支撐；重上 $40 確認反彈結構。風險係 Fed 加息預期壓制貴金屬，所以定位做技術性 contrarian，唔係基本面 bullish。",
+        "🎯 機會 MRNA: 8 日內第三個好消息 + 癌症疫苗工廠投產，catalyst 密度罕見。但 headline 同時警告「751% 年升幅」——估值 mean-reversion 風險真實存在。呢個係 momentum catalyst trade：跟 catalyst 持續性，若下一個好消息落空或數據不及預期，751% 升幅會反噬。My view：值得跟，但定位做 catalyst 交易，唔係長線持有。"
+      ],
+      "watches": [
+        "📡 值得關注 MU: AI Memory 短缺持續時間或超預期（87% 毛利率、$172B RPO），且晶片法案傳聞「記憶體豁免、GPU 受限」——MU 理應係相對贏家。但兩面都強：87% 毛利率係週期頂部特徵，且 Dec 24 tape 未確認（MU 喺 risk-on 日跑輸 SMH，自 $806 高位滑落）。thesis 未係 trade。My view：等晶片法案全文出嚟，MU vs NVDA 嘅 pair trade 先成立，而家係 WATCH 唔係 ACTION。",
+        "📡 值得關注 NVDA: CUDA 護城河 wide（74.9% 毛利率、62.8% ROIC、net cash $38B），但三重逆風夾擊：custom silicon（AVGO/Meta/Google）戰略性侵蝕定價權、Jensen Huang 辭任觸發治理風暴 + 集體訴訟、AI 晶片出口管制壓制中國需求。Deep dive 結論係「護城河仍寬但方向收窄」。My view：短線反彈係 borrow 嘅 relief，唔係翻轉；睇 custom silicon 份額數據 + 訴訟進展先算。",
+        "📡 值得關注 AVGO: custom ASIC 龍頭，Hock Tan 公開確認 custom silicon 蠶食 GPU 份額——thesis 由猜測變確認。asset-light 印鈔機（capex/rev 1.8%、ROIC 26.4%、net debt/EBITDA 0.45x），相對強度跑贏 NVDA。但兩面：客戶集中度高（Apple ~20% + 三大 hyperscaler）、估值高位、key-person 依賴 Hock Tan 一人。My view：AI 硬件「份額轉移」最直接贏家，但晶片出口管制若收緊中國需求一樣受波及。",
+        "📡 值得關注 GLD: 金價 $3,568 兩次守穩 + 美元回落 + 通脹對沖需求（PCE 3.4% 三年新高），有結構性支持；但 Warsh 鷹派加息預期持續壓制黃金（year high $509 → 現價 $332），$3,678 阻力待破。兩面拉鋸，方向未明。My view：金價係「通脹對沖」vs「加息壓制」嘅 classic 拉鋸，守 $3,568 係多頭，破 $3,678 先確認上行。"
+      ],
+      "risks": [
+        "⚠️ 風險 MSTR: BTC 國庫公司本質係 ~1.6x 槓桿 BTC 工具。mNAV 跌穿 1 令「發股買 BTC」accretion 引擎反轉成稀釋，每股 BTC 三年被稀釋近 3 倍；ROIC -4.5%、無自由現金流，盈利全靠 BTC 價格鏡像。BTC 雖回穩 $50K，但若再跌會觸發槓桿強平負反饋。My view：冇 near-term catalyst，只有 hidden tail risk，避免。",
+        "⚠️ 風險 NKE: 全線（所有地區/品類/渠道）營收下滑，中國兩年 -22.5%，品牌熱度衰退被迫加折扣攤薄毛利；股息 payout >100%，4.8% yield 喺 4% 無風險利率下係幻影。鷹派 Fed 高利率壓制長 duration 消費股，NKE 係板塊內結構性弱者。My view：turnaround 停滯，短期冇 catalyst，避開。",
+        "⚠️ 風險 CRWV: AI 原生 neocloud 本質係 commodity 算力中介，無護城河；客戶集中（Microsoft ~62%）、capex/rev 279%、interest expense $846M/季吞噬毛利。三支柱（Nvidia 優先供貨、中立算力、廉價資本）同時鬆動——Nvidia 自己下場租算力直接 counter-position，Fed 加息令「借平錢買 GPU」消失。My view：高槓桿 AI 算力供應商，融資鏈裂痕時首當其衝。"
+      ],
+      "analysis": "聖誕假期成交淡靜，本週真正嘅 catalyst 集中喺中美博弈升級：Trump 承諾簽署 AI 晶片出口管制法案，中國即時反制（稀土出口禁令醞釀 + 人行維穩 + 債市風險警告），中國股市創兩個月最差一週。同時中美貿易停火延長至 7 月，同 PCE 核心通脹 3.4%（三年新高）形成兩股相反力量拉鋸。\n\n半導體內部出現本週最清晰嘅結構性分化：晶片法案傳聞「記憶體豁免、GPU 受限」，MU vs NVDA 嘅 pair trade 係潛在 alpha 來源，但 MU 嘅 tape 未確認（Dec 24 跑輸 SMH），要等法案全文先落注。custom silicon 份額轉移（AVGO）繼續係結構性 theme，但晶片管制同樣波及佢嘅中國需求。\n\n同 AI/Fed 完全脫鈎嘅乾淨 alpha 有兩條：稀土反制（MP/USAR）同歐亞再武裝（LMT，日本 $10B 駐軍分擔）。contrarian 方面，白銀沽壓耗盡（SLV）同金價守穩（GLD）都係技術位爭持，方向未明。",
+      "my_take": "本週係假期 recap 週，冇新嘅 macro 數據，真正主線係中美晶片/稀土博弈嘅連鎖反應。我嘅排序：① 稀土反制（MP）係最有牙嘅政策催化，方向明確，放機會榜首；② 國防（LMT）係結構性 uncorrelated alpha，日本 $10B 駐軍分擔係新催化；③ 半導體分化（MU vs NVDA pair trade）係下星期最清晰嘅 alpha 來源，但未成立，等晶片法案全文。風險端 MSTR/NKE/CRWV 都係結構性 loser，冇 catalyst，避開。\n\n下星期要盯三樣：晶片出口管制法案全文（決定 MU vs NVDA 係咪成立）、中國稀土反制會唔會落實（MP follow-through）、以及 PCE 3.4% 鷹派通脹喺流動性回復後會唔會爆（金融 XLF 受惠、黃金/房市受壓）。整體方向：中國 risk-off 短期主導，等節後成交回復 + 晶片法案全文出嚟，先有清晰 tradeable 方向。",
+      "focus": [
+        "中美晶片/稀土博弈: MP, USAR, MU, NVDA, AVGO",
+        "國防再武裝: LMT",
+        "貴金屬技術位: GLD, SLV",
+        "生技催化: MRNA",
+        "風險規避: MSTR, NKE, CRWV"
+      ]
     }
   ],
   "news_curator": [
@@ -7166,7 +7199,7 @@
       "curated_count": 16
     }
   ],
-  "updated_at": "2026-06-25T20:10:33+08:00",
+  "updated_at": "2026-12-26 06:03 HKT",
   "news_curator_2": {
     "run_time": "2026-06-25T00:07:06.452879+00:00",
     "source_count": "50 RSS feeds + 5 FMP endpoints",
